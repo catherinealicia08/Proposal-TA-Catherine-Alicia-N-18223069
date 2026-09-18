@@ -18,37 +18,46 @@
 \renewcommand {\cftchappagefont }{\bfseries }
 \contentsline {chapter}{\numberline {I}PENDAHULUAN}{1}{chapter.1}%
 \contentsline {section}{\numberline {I.1}Latar Belakang}{1}{section.1.1}%
-\contentsline {section}{\numberline {I.2}Rumusan Masalah}{2}{section.1.2}%
-\contentsline {section}{\numberline {I.3}Tujuan}{3}{section.1.3}%
-\contentsline {section}{\numberline {I.4}Ruang Lingkup, Asumsi, dan Batasan Masalah}{3}{section.1.4}%
-\contentsline {section}{\numberline {I.5}Hipotugas akhir}{4}{section.1.5}%
-\contentsline {section}{\numberline {I.6}Metodologi}{4}{section.1.6}%
-\contentsline {section}{\numberline {I.7}Sistematika Penulisan}{6}{section.1.7}%
-\contentsline {chapter}{\numberline {II}STUDI LITERATUR}{7}{chapter.2}%
-\contentsline {section}{\numberline {II.1}Tentang Studi Literatur}{7}{section.2.1}%
-\contentsline {section}{\numberline {II.2}Format Penulisan Gambar, Tabel, Rumus, dan Kode Program}{8}{section.2.2}%
-\contentsline {subsection}{\numberline {II.2.1}Penulisan Gambar}{8}{subsection.2.2.1}%
-\contentsline {subsection}{\numberline {II.2.2}Penulisan Tabel}{10}{subsection.2.2.2}%
-\contentsline {subsubsection}{\numberline {II.2.2.1}Penulisan Tabel Pendek}{10}{subsubsection.2.2.2.1}%
-\contentsline {subsubsection}{\numberline {II.2.2.2}Mengimpor Tabel dari Berkas Eksternal}{11}{subsubsection.2.2.2.2}%
-\contentsline {subsubsection}{\numberline {II.2.2.3}Tabel yang Sangat Panjang}{11}{subsubsection.2.2.2.3}%
-\contentsline {subsection}{\numberline {II.2.3}Penulisan Rumus atau Persamaan Matematika Menggunakan {\LaTeX } dan Penomorannya}{13}{subsection.2.2.3}%
-\contentsline {subsection}{\numberline {II.2.4}Penulisan Kode Program, \textit {Script} atau \textit {Pseudocode}}{15}{subsection.2.2.4}%
-\contentsline {subsection}{\numberline {II.2.5}Penulisan Algoritma}{15}{subsection.2.2.5}%
-\contentsline {chapter}{\numberline {III}ANALISIS MASALAH}{19}{chapter.3}%
-\contentsline {section}{\numberline {III.1}Analisis Kondisi Saat Ini}{19}{section.3.1}%
-\contentsline {section}{\numberline {III.2}Analisis Kebutuhan}{19}{section.3.2}%
-\contentsline {subsection}{\numberline {III.2.1}Identifikasi Masalah Pengguna}{19}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {III.2.2}Kebutuhan Fungsional}{19}{subsection.3.2.2}%
-\contentsline {subsection}{\numberline {III.2.3}Kebutuhan Nonfungsional}{20}{subsection.3.2.3}%
-\contentsline {section}{\numberline {III.3}Analisis Pemilihan Solusi}{20}{section.3.3}%
-\contentsline {subsection}{\numberline {III.3.1}Alternatif Solusi}{20}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {III.3.2}Analisis Penentuan Solusi}{20}{subsection.3.3.2}%
-\contentsline {chapter}{\numberline {IV}DESAIN KONSEP SOLUSI}{23}{chapter.4}%
-\contentsline {chapter}{\numberline {V}RENCANA SELANJUTNYA}{25}{chapter.5}%
-\contentsline {chapter}{DAFTAR PUSTAKA}{27}{chapter*.20}%
+\contentsline {section}{\numberline {I.2}Rumusan Masalah}{3}{section.1.2}%
+\contentsline {section}{\numberline {I.3}Tujuan}{4}{section.1.3}%
+\contentsline {section}{\numberline {I.4}Ruang Lingkup, Asumsi, dan Batasan Masalah}{6}{section.1.4}%
+\contentsline {subsection}{\numberline {I.4.1}Ruang Lingkup}{6}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {I.4.2}Asumsi}{7}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {I.4.3}Batasan Masalah}{8}{subsection.1.4.3}%
+\contentsline {section}{\numberline {I.5}Hipotesis Tugas Akhir}{9}{section.1.5}%
+\contentsline {section}{\numberline {I.6}Metodologi}{10}{section.1.6}%
+\contentsline {subsection}{\numberline {I.6.1}Identifikasi Masalah dan Motivasi}{11}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {I.6.2}Penetapan Tujuan Solusi}{11}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {I.6.3}Perancangan dan Pengembangan}{11}{subsection.1.6.3}%
+\contentsline {subsection}{\numberline {I.6.4}Demonstrasi}{12}{subsection.1.6.4}%
+\contentsline {subsection}{\numberline {I.6.5}Evaluasi}{13}{subsection.1.6.5}%
+\contentsline {subsection}{\numberline {I.6.6}Komunikasi}{13}{subsection.1.6.6}%
+\contentsline {section}{\numberline {I.7}Sistematika Penulisan}{14}{section.1.7}%
+\contentsline {chapter}{\numberline {II}STUDI LITERATUR}{15}{chapter.2}%
+\contentsline {section}{\numberline {II.1}Tentang Studi Literatur}{15}{section.2.1}%
+\contentsline {section}{\numberline {II.2}Format Penulisan Gambar, Tabel, Rumus, dan Kode Program}{16}{section.2.2}%
+\contentsline {subsection}{\numberline {II.2.1}Penulisan Gambar}{16}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {II.2.2}Penulisan Tabel}{18}{subsection.2.2.2}%
+\contentsline {subsubsection}{\numberline {II.2.2.1}Penulisan Tabel Pendek}{18}{subsubsection.2.2.2.1}%
+\contentsline {subsubsection}{\numberline {II.2.2.2}Mengimpor Tabel dari Berkas Eksternal}{19}{subsubsection.2.2.2.2}%
+\contentsline {subsubsection}{\numberline {II.2.2.3}Tabel yang Sangat Panjang}{19}{subsubsection.2.2.2.3}%
+\contentsline {subsection}{\numberline {II.2.3}Penulisan Rumus atau Persamaan Matematika Menggunakan {\LaTeX } dan Penomorannya}{21}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {II.2.4}Penulisan Kode Program, \textit {Script} atau \textit {Pseudocode}}{23}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {II.2.5}Penulisan Algoritma}{23}{subsection.2.2.5}%
+\contentsline {chapter}{\numberline {III}ANALISIS MASALAH}{27}{chapter.3}%
+\contentsline {section}{\numberline {III.1}Analisis Kondisi Saat Ini}{27}{section.3.1}%
+\contentsline {section}{\numberline {III.2}Analisis Kebutuhan}{27}{section.3.2}%
+\contentsline {subsection}{\numberline {III.2.1}Identifikasi Masalah Pengguna}{27}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {III.2.2}Kebutuhan Fungsional}{27}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {III.2.3}Kebutuhan Nonfungsional}{28}{subsection.3.2.3}%
+\contentsline {section}{\numberline {III.3}Analisis Pemilihan Solusi}{28}{section.3.3}%
+\contentsline {subsection}{\numberline {III.3.1}Alternatif Solusi}{28}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {III.3.2}Analisis Penentuan Solusi}{28}{subsection.3.3.2}%
+\contentsline {chapter}{\numberline {IV}DESAIN KONSEP SOLUSI}{31}{chapter.4}%
+\contentsline {chapter}{\numberline {V}RENCANA SELANJUTNYA}{33}{chapter.5}%
+\contentsline {chapter}{DAFTAR PUSTAKA}{35}{chapter*.20}%
 \renewcommand {\cftchappresnum }{}
 \settowidth {\cftchapnumwidth }{A\hskip 1em\relax }
-\contentsline {chapter}{Lampiran \numberline {A}\textit {SOURCE CODE}}{29}{appendix.1.A}%
-\contentsline {section}{\numberline {A.1}Perangkat Lunak untuk Akuisisi Data dari Sensor Ultrasonik}{29}{section.1.A.1}%
-\contentsline {section}{\numberline {A.2}Perangkat Lunak untuk Pengolahan Data Akuisisi dan Visualisasi Hasil Pengukuran Jarak}{30}{section.1.A.2}%
+\contentsline {chapter}{Lampiran \numberline {A}\textit {SOURCE CODE}}{37}{appendix.1.A}%
+\contentsline {section}{\numberline {A.1}Perangkat Lunak untuk Akuisisi Data dari Sensor Ultrasonik}{37}{section.1.A.1}%
+\contentsline {section}{\numberline {A.2}Perangkat Lunak untuk Pengolahan Data Akuisisi dan Visualisasi Hasil Pengukuran Jarak}{38}{section.1.A.2}%

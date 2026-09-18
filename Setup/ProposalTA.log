@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.9.12)  12 SEP 2026 14:19
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.9.12)  18 SEP 2026 23:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1307,18 +1307,9 @@ Package datetime2 Warning: Region `bahasai' has ignored
 
 ]) (Bab/2 Lembar Pengesahan.tex [2
 
-]) (Bab/3 Pernyataan Orisinalitas.tex
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [3]
-[4
-
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 10--14
+LaTeX Font Info:    Trying to load font information for U+msa on input line 36.
 
- []
-
-LaTeX Font Info:    Trying to load font information for U+msa on input line 15.
 
 (C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -1326,7 +1317,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 15.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 36.
 
 
 (C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
@@ -1338,8 +1329,23 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 (C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
-))
-(Bab/3a Deklarasi Penggunaan AI.tex [5] [6
+)
+Overfull \hbox (64.45271pt too wide) in paragraph at lines 36--42
+ [][] 
+ []
+
+) (Bab/3 Pernyataan Orisinalitas.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [3]
+[4
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 10--14
+
+ []
+
+) (Bab/3a Deklarasi Penggunaan AI.tex [5] [6
 
 ]
 Overfull \hbox (3.43965pt too wide) in paragraph at lines 7--7
@@ -1430,16 +1436,20 @@ Underfull \hbox (badness 10000) in paragraph at lines 33--35
 ]
 (C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-1822
 3069\Setup\ProposalTA.toc
-Overfull \hbox (2.72296pt too wide) in paragraph at lines 35--35
+Overfull \hbox (2.72296pt too wide) in paragraph at lines 44--44
  [][] [][][]\TU/TimesNewRoman(0)/m/n/12 Penulisan Rumus atau Persamaan Matemati
 ka Menggunak- 
  []
 
-[9])
+
+Underfull \vbox (badness 4429) has occurred while \output is active []
+
+ [9])
 \tf@toc=\write5
 \openout5 = `ProposalTA.toc'.
 
-) (Bab/7 Daftar Gambar.tex [10]
+)
+(Bab/7 Daftar Gambar.tex [10]
 (C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-1822
 3069\Setup\ProposalTA.lof)
 \tf@lof=\write6
@@ -1516,31 +1526,27 @@ ignored error: Infinite glue shrinkage found in box being split [24]) [25]
 
 ] (Bab/Bab I - Pendahuluan.tex
 Bab I.
-
-Underfull \vbox (badness 1292) has occurred while \output is active []
-
- [1
+[1
 
 
 ]
-Overfull \hbox (1.58914pt too wide) in paragraph at lines 38--39
-\TU/TimesNewRoman(0)/m/n/12 aktivitas orang yang menggunakan teknologi tersebut
- untuk mendukung
+Overfull \hbox (3.39063pt too wide) in paragraph at lines 27--28
+\TU/TimesNewRoman(0)/m/n/12 yang menangkap kilat melalui kamera 360 derajat dan
+ guruh melalui mikrofon, meng-
  []
 
-[2]
-Overfull \hbox (6.8829pt too wide) in paragraph at lines 67--69
-\TU/TimesNewRoman(0)/m/n/12 yang harus dilakukan dalam pelaksanaan tugas akhir,
- sehingga pertanyaan-pertanyaan
- []
+[2] [3] [4] [5] [6]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[3]
-Overfull \hbox (2.76456pt too wide) in paragraph at lines 104--106
-[]\TU/TimesNewRoman(0)/m/n/12 Secara umum, metodologi pengerjaan tugas akhir me
-liputi tahapan, langkah-langkah,
- []
+ [7]
+Underfull \vbox (badness 2608) has occurred while \output is active []
 
-[4] [5]) (Bab/Bab II - Studi.tex [6]
+ [8]
+[9] [10] [11]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [12]
+[13]) (Bab/Bab II - Studi.tex [14]
 Bab II.
 
 Overfull \hbox (1.26251pt too wide) in paragraph at lines 5--8
@@ -1548,36 +1554,36 @@ Overfull \hbox (1.26251pt too wide) in paragraph at lines 5--8
 pustaka, landasan teori, dan penelitian-
  []
 
-[7
+[15
 
 
 ]
 File: images/gambar1.png Graphic file (type bmp)
 <images/gambar1.png>
- [8]
+ [16]
 File: images/gambar1.png Graphic file (type bmp)
 <images/gambar1.png>
- [9]
+ [17]
 
-LaTeX Warning: Reference `tab:tabel3' on page 10 undefined on input line 83.
+LaTeX Warning: Reference `tab:tabel3' on page 18 undefined on input line 83.
 
 
-LaTeX Warning: Reference `tab:tabel3' on page 10 undefined on input line 97.
+LaTeX Warning: Reference `tab:tabel3' on page 18 undefined on input line 97.
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [10]
+ [18]
 (tables/tabel1.tex
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 ) (tables/longtable1.tex
-ignored error: Infinite glue shrinkage found in box being split [11]
-ignored error: Infinite glue shrinkage found in box being split [12]) [13]
+ignored error: Infinite glue shrinkage found in box being split [19]
+ignored error: Infinite glue shrinkage found in box being split [20]) [21]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [14]
+ [22]
 (listings/binary-search-python.tex
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
 nput line 7.
@@ -1592,40 +1598,34 @@ put line 4.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [15]))
-(Bab/Bab III - Analisis-Masalah.tex [16] [17] [18
+ [23]))
+(Bab/Bab III - Analisis-Masalah.tex [24] [25] [26
 
 ]
 Bab III.
-[19]) (Bab/Bab IV - Desain-Konsep-Solusi.tex
+[27]) (Bab/Bab IV - Desain-Konsep-Solusi.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [20]
-[21] [22
+ [28]
+[29] [30
 
 ]
 Bab IV.
-) (Bab/Bab V - Rencana-Selanjutnya.tex [23] [24
+) (Bab/Bab V - Rencana-Selanjutnya.tex [31] [32
 
 ]
 Bab V.
-) [25] [26
+) [33] [34
 
-]
-Overfull \hbox (4.20627pt too wide) in paragraph at lines 61--61
-\TU/TimesNewRoman(0)/m/it/12 Proceedings 20th IEEE Real-Time Systems Symposium 
-(Cat. No.99CB37054)\TU/TimesNewRoman(0)/m/n/12 .
- []
+] (Lampiran/Lampiran-A.tex [35
 
-(Lampiran/Lampiran-A.tex [27
-
-] [28
+] [36
 
 ]
 Lampiran A.
-(listings/binary-search-python.tex [29
+(listings/binary-search-python.tex [37
 
-])) [30]
+])) [38]
 (C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-1822
 3069\Setup\ProposalTA.aux)
  ***********
@@ -1637,19 +1637,19 @@ L3 programming layer <2025-12-24>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `ProposalTA.out' has not changed.
-(rerunfilecheck)             Checksum: 77F754383F2EEBB0F1F2D68F72BC9E1D;8079.
+(rerunfilecheck)             Checksum: 8DF64F0E8DAFF89F657BB51B16CE8645;9432.
 Package logreq Info: Writing requests to 'ProposalTA.run.xml'.
 \openout1 = `ProposalTA.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33169 strings out of 402987
- 638286 string characters out of 5449145
- 1976733 words of memory out of 5000000
- 61429 multiletter control sequences out of 15000+600000
- 634673 words of font info for 98 fonts, out of 8000000 for 9000
+ 33160 strings out of 402987
+ 638097 string characters out of 5449145
+ 1978089 words of memory out of 5000000
+ 61419 multiletter control sequences out of 15000+600000
+ 634681 words of font info for 99 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 90i,12n,141p,2307b,7223s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,12n,141p,1205b,7223s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Cather
-ine-Alicia-N-18223069\Setup\ProposalTA.xdv (56 pages, 516200 bytes).
+ine-Alicia-N-18223069\Setup\ProposalTA.xdv (64 pages, 733012 bytes).
