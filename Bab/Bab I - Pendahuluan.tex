@@ -4,211 +4,126 @@
 % --- Latar Belakang ---
 \section{Latar Belakang}
 
-*\textit{Disclaimer}: Hanya pokok-pokok kalimat saja, belum menggunakan jurnal atau paper.
+Indonesia terletak di wilayah tropis Benua Maritim dengan suhu tinggi sepanjang tahun, kelembapan udara yang tinggi, dan pasokan uap air yang melimpah dari laut di sekitarnya \autocite{denov2025review}. Kondisi ini sangat mendukung pembentukan awan konvektif \textit{cumulonimbus} (Cb), yaitu awan tempat sebagian besar petir terbentuk \autocite{mangili2026analisis}. Pemanasan permukaan yang kuat pada siang hari, ditambah sirkulasi angin laut yang membawa uap air ke daratan, memicu aktivitas konveksi yang intens, dengan puncak sambaran umumnya terjadi pada sore hingga malam hari \autocite{shubri2023seasonal}. Akibatnya, Indonesia termasuk wilayah dengan aktivitas petir yang tinggi, dengan rata-rata lebih dari 200 hari guruh per tahun \autocite{mangili2026analisis}.
 
-Petir bersumber dari awan \textit{Cumulonimbus} yang terbentuk melalui proses konveksi, dan Indonesia sebagai wilayah maritim tropis memiliki kondisi suhu muka laut, kelembapan, serta penyinaran matahari yang mendukung pembentukan awan tersebut sepanjang tahun, sehingga kawasan Benua Maritim termasuk salah satu kawasan dengan kerapatan sambaran petir tertinggi di dunia.
+Di tengah kondisi meteorologis yang ekstrem ini, Indonesia mengoperasikan berbagai infrastruktur strategis penggerak ekonomi negara yang berstatus sebagai Objek Vital Nasional (Obvitnas). Dari berbagai sektor yang ada, lapangan migas termasuk objek vital nasional dengan kategori sebagai area berbahaya zona 1 dan zona 2 karena terdapat banyak sumber yang berpotensi menimbulkan bahaya \autocite{siswanto2022analisis}. Oleh karena itu, diperlukan pengendalian yang tepat dengan instalasi proteksi petir. Hal ini untuk mencegah pembakaran terhadap gas atau uap yang mudah terbakar karena sambaran petir pada area berbahaya \autocite{siswanto2022analisis}.
 
-Paparan tersebut tidak tersebar merata secara spasial. Pemetaan kerapatan sambaran menunjukkan bagian barat Pulau Jawa sebagai salah satu titik dengan kerapatan sambaran tertinggi di kawasan Asia Tenggara ekuatorial, yang mencakup kawasan pesisir Banten tempat terminal studi kasus tugas akhir ini berada, dengan pola kerapatan yang juga menunjukkan variasi musiman dan variasi harian.
+Dalam praktiknya, perlindungan terhadap sambaran petir di sektor industri vital seperti migas masih bergantung pada \textit{Lightning Protection System} (LPS) atau instalasi penangkal petir konvensional yang sifatnya reaktif. Berdasarkan standar internasional IEC 62305, fungsi utama instalasi LPS dirancang khusus untuk menangkap dan mengalirkan arus petir ke sistem perbumian hanya setelah sambaran tersebut mengenai struktur bangunan \autocite{furse_iec62305}. Karena sifat reaktifnya, sistem LPS tidak mampu memberikan peringatan bagi operator untuk mengambil tindakan mitigasi atau intervensi operasional. Mitigasi sambaran petir masih sering mengandalkan pengamatan visual atau pendengaran manusia yang rawan bias dan terlambat.
 
-Bahaya petir bagi fasilitas penanganan hidrokarbon di Indonesia bukan risiko teoretis, sebagaimana terlihat pada kebakaran Kilang Balongan tahun 2021, kebakaran tangki Kilang Cilacap tahun 2021, dan kebakaran Depot Plumpang tahun 2023 yang menewaskan lima belas orang.
+Industri minyak dan gas di Indonesia telah mencatat rekam jejak insiden kebakaran berulang pada fasilitas tangki penyimpanan hidrokarbon yang bersifat sangat mudah terbakar (\textit{highly flammable}). Salah satu preseden paling signifikan adalah insiden kebakaran yang melanda fasilitas tangki 36 T-102 Kilang Pertamina RU IV Cilacap pada 13 November 2021. Berdasarkan investigasi insiden tersebut, pemicu utama dari bencana ini teridentifikasi berasal dari kilatan cahaya petir \autocite{utama2022analisis}. Risiko ini diperbesar oleh dinamika operasional di dalam tangki. Muatan elektrostatik dapat terbangkit ketika bahan bakar cair bergerak dan bergesekan dengan material lain, misalnya saat pencampuran (\textit{mixing}), penuangan (\textit{pouring}), pemompaan (\textit{pumping}), penyaringan (\textit{filtering}), dan pengadukan (\textit{agitating}) \autocite{utama2019dampak}.
 
-Data sambaran petir beserta radiusnya sebenarnya sudah tersedia dan sudah digunakan, sebagaimana pada kasus Balongan yang memakai catatan BMKG mengenai sambaran dalam radius 17 km dan data sistem deteksi petir PLN, namun data tersebut baru digunakan setelah kejadian berlangsung sebagai bahan investigasi, bukan pada saat kejadian sebagai dasar pengambilan keputusan operasional.
+Bersamaan dengan pergerakan fluida yang membangkitkan muatan elektrostatik tersebut, uap hidrokarbon juga terus terlepas secara masif. Aktivitas ini menyebabkan tangki penyimpanan yang sedang beroperasi memiliki potensi tinggi untuk mencapai kondisi \textit{stoichiometric} \autocite{utama2019dampak}. Kondisi \textit{stoichiometric} merupakan suatu keadaan di mana campuran antara udara dan uap bahan bakar cair telah mencapai rasio yang sempurna untuk terbakar dan hanya tinggal menunggu pemicu berupa percikan api \autocite{utama2019dampak}. Apabila jentik api dari sambaran petir menyambar struktur tangki dan bertemu dengan celah udara yang sudah dalam keadaan \textit{stoichiometric} serta sarat akan muatan elektrostatik, rentetan reaksi inilah yang membuat tangki meledak \autocite{utama2019dampak}.
 
-Operasi transfer kargo pada terminal curah cair merupakan kegiatan yang berlangsung di area terbuka dengan penanganan material mudah terbakar, sehingga standar internasional tidak menyerahkan penanganan bahaya petir pada penilaian di lapangan, melainkan mensyaratkan batas lingkungan dan kriteria penghentian yang terdefinisi dan terdokumentasi sebelum operasi dimulai. Hal ini tercermin pada ISGOTT mengenai penghentian transfer kargo saat badai petir, serta kerangka OCIMF mengenai \textit{environmental limits}, \textit{stop criteria}, dan tanggap darurat cuaca ekstrem.
+Kondisi ini menegaskan perlunya melengkapi proteksi struktural yang reaktif dengan mitigasi proaktif berupa sistem peringatan dini. Sistem ini mendeteksi aktivitas petir yang masih berada di kejauhan dan memberi jeda waktu (\textit{lead time}) sebelum badai memasuki radius bahaya fasilitas. Jeda waktu tersebut dimanfaatkan operator untuk menghentikan transfer fluida dan menurunkan konsentrasi uap hidrokarbon ke tingkat aman. Pendekatan ini telah diakomodasi dalam standar internasional. Standar IEC 62793 secara spesifik mengatur penerapan \textit{Thunderstorm Warning Systems} (TWS) atau sistem peringatan dini badai petir sebagai instrumen wajib untuk memberikan \textit{lead time} evakuasi dan penghentian operasi \autocite{iec62793_2020}. Di sektor migas, pedoman keselamatan dari \textit{American Petroleum Institute} (API RP 2003) dan \textit{National Fire Protection Association} (NFPA 780) juga menggarisbawahi keharusan untuk menghentikan seketika aktivitas transfer fluida seperti \textit{loading}, \textit{unloading}, dan \textit{venting} apabila badai petir terdeteksi berada dalam radius bahaya dari fasilitas kilang \autocite{apirp2003}. Sistem peringatan dini menjadi krusial karena proteksi struktural saja tidak dapat menghilangkan risiko percikan api akibat induksi elektromagnetik saat kondisi \textit{stoichiometric} tercapai di area berbahaya \autocite{cooper2019reducing}.
 
-Kriteria tersebut perlu ditetapkan lebih awal karena keputusan melanjutkan operasi bersifat mengikat, yaitu begitu kapal tertambat dan transfer berlangsung, kegiatan tidak dapat dihentikan seketika melainkan memerlukan urutan penghentian yang membutuhkan waktu hingga kondisi dinyatakan aman, sehingga peringatan harus tersedia sebelum pilihan berhenti secara aman tertutup.
+Meskipun standar internasional telah mewajibkan penghentian operasi saat terjadi badai, implementasinya di lapangan memunculkan urgensi baru terkait akurasi pengambilan keputusan. Saat ini, keputusan \textit{Stop}/\textit{Start} operasi di fasilitas kilang masih sangat bergantung pada observasi manual dan insting operator yang dapat menjadi bias. Operator K3 sering kali mengandalkan metode konvensional seperti melihat kilat dan menghitung jeda waktu datangnya suara guruh (\textit{flash to bang method}) untuk memperkirakan jarak badai \autocite{murphy2005warnings}. Kesalahan estimasi radius ini dapat menyebabkan dua konsekuensi fatal. Pertama, jika operator terlalu lambat merespons karena mengira jarak petir masih jauh, risiko ledakan kilang menjadi sangat nyata. Sebaliknya, jika sistem peringatan terlalu sensitif dan menghasilkan peringatan palsu (\textit{false alarm}), kilang akan terlalu sering mengalami \textit{shutdown} yang memicu kerugian ekonomi operasional yang sangat besar \autocite{roeder2014cost}.
 
-Pedoman keselamatan petir bagi publik bersifat biner karena tidak menuntut alat ukur, tetapi pada operasi industri yang menanggung konsekuensi dari penghentian dan terikat kewajiban menetapkan batas yang terukur, kriteria yang dibutuhkan adalah kriteria berbasis jarak yang bertingkat, yang hanya dapat diterapkan apabila jarak sambaran diketahui secara objektif. Kaidah 30/30 menjadi ilustrasi keterbatasan pendekatan yang mensyaratkan waktu tunggu sebelum melanjutkan aktivitas, sementara praktik berbasis keterdengaran guruh sebenarnya sudah merupakan bentuk ambang jarak, hanya saja tidak terkalibrasi dan berubah menurut kebisingan lingkungan.
+Celah operasional tersebut berakar pada permasalahan di ranah Sistem Informasi, khususnya ketiadaan \textit{Decision Support System} (DSS) yang objektif. Secara teknis, data prediksi pergerakan awan konvektif dan pelacakan titik sambaran petir (\textit{strike location}) saat ini sudah dapat disediakan oleh pihak ketiga, seperti layanan antarmuka pemrograman aplikasi (API) dari BMKG maupun sensor pemantau cuaca. Namun, data eksternal tersebut mayoritas masih terfragmentasi dan berupa data mentah yang sulit diterjemahkan dengan cepat oleh pekerja lapangan di tengah situasi kritis \autocite{sattele2015reliability}. Belum ada aplikasi atau \textit{dashboard} peringatan dini terpusat yang mampu menarik data mentah tersebut secara \textit{real-time} dan memvisualisasikan radius ancaman secara spasial. Selain itu, sistem yang ada saat ini belum menerapkan klasifikasi tingkat peringatan secara berjenjang (\textit{alarm states}) yang merepresentasikan radius ancaman secara visual, sebagaimana yang diamanatkan dalam standar sistem peringatan badai petir internasional \autocite{iec62793_2020}. Ketiadaan klasifikasi visual dari fase \textit{All Clear} hingga \textit{Alarm} ini membuat sistem belum mampu menyajikan antarmuka berbasis aturan (\textit{rule-based}) yang dapat mengeluarkan instruksi status operasional secara tegas kepada operator \autocite{sattele2016quantifying}.
 
-Kemampuan tersebut belum tersedia pada terminal studi kasus, dan hasil \textit{self assessment} berbasis kerangka OCIMF \textit{Marine Terminal Management and Self Assessment} (MTMSA) mencatat bahwa batas lingkungan operasional yang ditetapkan baru mencakup parameter kecepatan angin, sementara \textit{electrical storm} belum didefinisikan sebagai parameter operasional. Keputusan penghentian dan pelanjutan operasi masih bersandar pada pengamatan visual dan pendengaran, tanpa kriteria tertulis maupun rekaman kejadian, sehingga bervariasi antarpetugas maupun antargiliran kerja.
+Salah satu sumber data yang dapat mengisi celah tersebut adalah THOR. THOR bekerja dengan prinsip yang sama seperti metode \textit{flash to bang}, tetapi seluruh prosesnya diotomatisasi oleh instrumen. Kamera 360° berbasis \textit{AI vision} mengenali kilatan petir dan mencatat waktu kemunculannya ($T_1$), sedangkan mikrofon luar ruang mencatat waktu datangnya suara guruh ($T_2$). Unit komputer berbasis \textit{edge processing} kemudian menghitung jarak sambaran dari selisih kedua waktu tersebut dikalikan kecepatan rambat suara di udara. THOR juga dilengkapi IMU/kompas dan GPS, sehingga arah kilatan relatif terhadap posisi sensor dapat ditentukan. Dengan jarak dan arah, lokasi sambaran dapat dipetakan secara spasial. Rangkaian sambaran yang terekam dari waktu ke waktu juga dapat menunjukkan apakah badai sedang mendekat atau menjauhi fasilitas. Karena dipasang langsung di lokasi fasilitas, data THOR merepresentasikan ancaman terhadap fasilitas tersebut secara spesifik, berbeda dari data regional pihak ketiga. Namun, keluaran THOR masih berupa data per kejadian sambaran, dan komponen \textit{dashboard} serta sistem alarm yang seharusnya menerjemahkan data tersebut menjadi status peringatan dan instruksi operasional belum tersedia. Tanpa komponen ini, data THOR belum dapat dimanfaatkan secara langsung oleh operator untuk mendukung keputusan \textit{Stop}/\textit{Start} operasi.
 
-Tanpa ukuran yang objektif, terminal berada pada posisi harus memilih di antara dua kesalahan yang sama merugikannya, yaitu menghentikan operasi terlalu lambat yang memaparkan personel pada risiko keselamatan, dan menghentikan terlalu dini atau melanjutkan terlalu lama yang menimbulkan \textit{downtime} serta kerugian operasional, sementara temuan audit tetap belum tertutup.
-
-Kebutuhan tersebut menjadi dasar pengembangan THOR, sebuah sistem berlapis yang menangkap kilat melalui kamera 360 derajat dan guruh melalui mikrofon, menghitung jarak dari selisih waktu keduanya, melengkapinya dengan arah dan posisi, lalu menerjemahkannya menjadi status \textit{Danger}, \textit{Warning}, atau \textit{Safe} melalui kriteria operasional yang dikaji pada modul tersendiri.
-
-Status bahaya yang benar tidak dengan sendirinya menghasilkan tindakan yang benar, karena di antara keduanya terdapat lapisan penyampaian yang menentukan apakah peringatan sampai tepat waktu, disadari di tengah kesibukan operasi, dipahami sebagai tindakan yang harus diambil, dipercaya ketika kualitas datanya tidak diketahui, dan tercatat sebagai bukti setelah kejadian, sementara perhatian penelitian maupun produk yang ada selama ini berhenti pada akurasi deteksi dan ketepatan ambang.
-
-Tugas akhir ini mengerjakan lapisan penyampaian tersebut dalam bentuk \textit{dashboard} dan sistem alarm THOR yang bersifat \textit{safety critical}, dengan perangkat keras, pengolahan citra dan akustik, model zona bahaya, serta penetapan kriteria operasional berada di luar lingkup dan dikonsumsi sebagai masukan melalui antarmuka data yang disepakati, dan dengan keberhasilannya diukur melalui waktu tanggap serta hasil uji kebergunaan.
+Berdasarkan kekosongan sistem pendukung keputusan tersebut, terdapat urgensi yang tinggi untuk menjembatani kapabilitas deteksi perangkat keras dengan kebutuhan operasional K3 di fasilitas kilang. Oleh karena itu, penelitian ini bertujuan untuk merancang dan mengembangkan aplikasi \textit{dashboard} \textit{Early Warning System} (EWS) sambaran petir. Sistem ini akan difokuskan pada integrasi data secara \textit{real-time} dari instrumen sensor THOR, sebuah perangkat keras yang secara presisi menangkap parameter visual dan suara (akustik) dari kejadian petir. Melalui sistem informasi ini, aliran data tangkapan sensor THOR akan diolah dan divisualisasikan menjadi pemetaan radius bahaya spasial pada antarmuka \textit{dashboard}. Integrasi langsung antara sensor fisik dan \textit{dashboard} interaktif ini ditujukan untuk mengubah keputusan \textit{Stop}/\textit{Start} operasi yang sebelumnya mengandalkan observasi subjektif indra manusia menjadi keputusan yang objektif, cepat, dan berbasis data aktual. Pengembangan sistem EWS ini diharapkan mampu menerjemahkan data mentah sensor ke dalam visualisasi peringatan yang akurat sesuai standar keselamatan, meminimalisir bias observasi manual, dan memfasilitasi pengambilan keputusan penghentian operasional yang objektif pada saat radius bahaya tercapai secara faktual.
 % --- Rumusan Masalah ---
 \section{Rumusan Masalah}
-Sebagian besar terminal maritim di Indonesia saat ini menetapkan batas lingkungan operasi bongkar muat hanya berdasarkan kecepatan angin, sedangkan badai petir belum menjadi parameter operasional yang terukur. Keputusan menghentikan dan melanjutkan operasi saat petir bergantung pada pengamatan visual dan penilaian masing-masing petugas, sehingga kejadian yang sama dapat dinilai berbeda antarpetugas maupun antarwaktu kerja. Sistem THOR dirancang menghasilkan estimasi jarak, arah, dan status ancaman secara otomatis, tetapi keluaran tersebut belum berdampak pada keselamatan operasional selama belum ada lapisan perangkat lunak yang menyampaikannya kepada petugas secara objektif.
-
-Penyampaian peringatan saat ini masih mengandalkan komunikasi lisan, yang kemampuannya menurun pada kondisi hujan deras, kebisingan tinggi, dan area dermaga dengan jangkauan komunikasi terbatas. Selain itu belum ada mekanisme yang membedakan kondisi aman dari kondisi data yang tidak tersedia akibat gangguan perangkat atau jaringan. Keduanya sama-sama tampak sebagai ketiadaan peringatan, padahal makna operasionalnya berbeda. Pencatatan kejadian dan keputusan juga belum memadai sebagai bukti kepatuhan terhadap rekomendasi ISGOTT Ch.6, OCIMF Marine Terminal Information System, dan SIGTTO sebagaimana tercermin pada temuan Marine Terminal Management and Self Assessment (MTMSA).
-
-Berdasarkan kondisi tersebut, rumusan masalah tugas akhir ini adalah sebagai berikut.
+Berdasarkan latar belakang tersebut, penelitian ini merumuskan masalah-masalah utama sebagai berikut.
 \begin{enumerate}
-    \item Bagaimana merancang dan membangun perangkat lunak dashboard dan sistem alarm THOR berbasis arsitektur event-driven yang menerima aliran event dari edge device melalui antarmuka komunikasi yang telah ditetapkan, menerjemahkannya menjadi status Danger, Warning, dan Safe menggunakan kriteria yang dapat dikonfigurasi, lalu menyajikannya kepada petugas terminal dalam bentuk status ancaman, peringatan, dan histori kejadian?
-    \item Bagaimana hasil pengujian fungsionalitas, ketepatan waktu penyampaian peringatan, dan penanganan kondisi terdegradasi menggunakan Black-Box Testing dan pemutaran berkas event replay, khususnya dalam memastikan peringatan tersampaikan pada ambang waktu yang ditetapkan dan terhentinya pasokan data ditampilkan secara eksplisit dan bukan sebagai kondisi Safe?
-    \item Sejauh mana antarmuka sistem dapat digunakan petugas terminal untuk membaca status ancaman dan mencatat keputusan penghentian serta pelanjutan operasi?
+    \item Bagaimana merancang arsitektur integrasi data \textit{real-time} dari sensor THOR, berupa waktu kejadian, jarak, dan arah sambaran petir, ke dalam \textit{dashboard} \textit{Early Warning System} (EWS) di fasilitas kilang migas?
+    \item Bagaimana merancang antarmuka (UI/UX) dan visualisasi spasial pada \textit{dashboard} EWS untuk menyajikan lokasi sambaran, radius bahaya, dan status peringatan berjenjang (\textit{alarm states}) yang mengacu pada IEC 62793?
+    \item Bagaimana mengimplementasikan logika berbasis aturan (\textit{rule-based logic}) untuk mengklasifikasikan data sambaran dari THOR ke dalam status peringatan berjenjang dan menerjemahkannya menjadi instruksi operasional \textit{Stop}/\textit{Start} yang tegas bagi petugas K3?
+    \item Bagaimana fungsionalitas dan tingkat kegunaan (\textit{usability}) antarmuka \textit{dashboard} EWS yang dikembangkan dalam menyajikan visualisasi peringatan petir dan instruksi operasional bagi pengguna?
 \end{enumerate}
 
 % --- Tujuan ---
 \section{Tujuan}
-Tugas akhir ini bertujuan mengembangkan perangkat lunak \textit{dashboard} dan sistem alarm THOR yang informatif, responsif, dan mudah digunakan petugas terminal. Perangkat lunak ini mengubah aliran \textit{event} dari \textit{edge device} menjadi status ancaman \textit{Danger}, \textit{Warning}, dan \textit{Safe} yang seragam, menyampaikannya kepada petugas melalui dua kanal peringatan, lalu merekamnya sebagai histori kejadian dan jejak keputusan operasi. Dengan adanya lapisan ini, keluaran THOR dapat dipakai sebagai dasar keputusan operasi dan tidak berhenti sebagai data di sisi perangkat.
+Secara umum, penelitian ini bertujuan untuk merancang dan mengembangkan komponen \textit{dashboard} \textit{Early Warning System} (EWS) sambaran petir sebagai lapisan sistem pendukung keputusan pada ekosistem THOR, guna mengubah proses pengambilan keputusan \textit{Stop}/\textit{Start} operasi di fasilitas kilang migas dari yang sebelumnya bersifat subjektif menjadi objektif, cepat, konsisten, dan berbasis data.
 
-Secara terperinci, tujuan yang hendak dicapai dalam tugas akhir ini adalah sebagai berikut:
+Tujuan khusus dari penelitian ini adalah sebagai berikut.
 \begin{enumerate}
-    \item Merancang dan membangun perangkat lunak \textit{dashboard} dan sistem alarm berbasis arsitektur \textit{event-driven} yang menerima aliran \textit{event} dari \textit{edge device} melalui kontrak antarmuka terdefinisi, mengeksekusi kriteria operasional \textit{Danger}, \textit{Warning}, dan \textit{Safe} secara \textit{konfigurabel}, serta menyajikan status ancaman, arah relatif, estimasi jarak, peringatan pada dua kanal, dan histori kejadian yang dapat di\textit{filter}.
-    \item Menguji fungsionalitas, ketepatan waktu penyampaian peringatan, dan penanganan kondisi terdegradasi menggunakan \textit{Black-Box Testing} dan pemutaran berkas \textit{event replay}.
-    \item Menilai kebergunaan antarmuka melalui pengujian berbasis tugas bersama petugas terminal, mencakup keberhasilan membaca status ancaman dan mencatat keputusan penghentian serta pelanjutan operasi.
-\end{enumerate}
-
-Dalam tugas akhir ini, penanganan kondisi terdegradasi diartikan secara sempit sebagai dua kemampuan yang dapat diamati, yaitu sistem tidak kehilangan \textit{event} selama pemutaran berkas \textit{event replay}, dan sistem menandai terhentinya pasokan data sebagai kondisi tersendiri. Pengertian yang lebih luas seperti ketersediaan layanan jangka panjang dan pemulihan setelah kegagalan \textit{server} tidak diuji pada tugas akhir ini.
-
-Keberhasilan tugas akhir ini dinilai melalui dua tingkat kriteria. Kriteria wajib merupakan kondisi minimum yang harus dipenuhi agar tugas akhir dinyatakan selesai. Kriteria tambahan menunjukkan kualitas solusi yang dinilai pada tahap evaluasi dan tidak menggugurkan keberhasilan apabila belum sepenuhnya tercapai.
-
-\textbf{Kriteria Wajib.}
-\begin{enumerate}
-    \item \textit{Dashboard} dan sistem alarm berjalan sebagai satu rangkaian utuh, mulai dari \textit{event} yang diterima melalui kontrak antarmuka, yang disimulasikan menggunakan berkas \textit{event replay}, sampai status ancaman tampil pada \textit{dashboard} dan peringatan terkirim ke petugas.
-    \item Kontrak antarmuka data antara \textit{edge device} dan \textit{dashboard} terdefinisi dan terdokumentasi, memuat dua jenis pesan. Pesan pertama berupa \textit{event} sambaran yang sekurang-kurangnya memuat \textit{event ID}, waktu kejadian, estimasi jarak, arah, dan tingkat keyakinan. Pesan kedua berupa pesan tanda aktif (\textit{heartbeat}) yang dikirim berkala untuk menyatakan \textit{edge device} masih terhubung.
-    \item Tingkat keyakinan ditampilkan sebagai informasi pendamping pada \textit{dashboard} dan tidak memengaruhi penentuan status.
-    \item Nilai ambang jarak, beda ambang antara saat status naik dan saat status turun (\textit{histeresis}), serta lama waktu tunggu sebelum status diturunkan (tunda waktu), yang seluruhnya ditetapkan topik TL-2, disimpan pada berkas konfigurasi sehingga dapat diubah tanpa mengubah kode program.
-    \item Lama waktu tanpa pesan tanda aktif yang menentukan kapan sistem menyatakan kondisi terdegradasi disimpan pada berkas konfigurasi yang sama. Nilai ini merupakan parameter rekayasa pada tugas akhir ini, bukan ketetapan topik TL-2, dan nilai awal yang digunakan adalah 60 detik.
-    \item Berkas \textit{event replay} yang sama menghasilkan urutan status yang identik pada sekurang-kurangnya lima kali pengulangan.
-    \item Jumlah \textit{event} yang tersimpan sama dengan jumlah \textit{event} pada berkas \textit{event replay} yang dijalankan.
-    \item Apabila pesan tanda aktif dari \textit{edge device} tidak diterima melebihi lama waktu yang dikonfigurasi, kondisi tersebut terdeteksi dan ditampilkan sebagai kondisi terdegradasi tersendiri, sehingga tidak terbaca sebagai kondisi \textit{Safe}.
-    \item Histori kejadian tersimpan dan dapat ditelusuri menggunakan \textit{filter} waktu dan status.
-    \item Setiap keputusan penghentian dan pelanjutan operasi tercatat lengkap dengan waktu kejadian, status sistem saat itu, dan petugas yang bertanggung jawab, serta dapat diekspor menjadi berkas laporan kejadian.
-\end{enumerate}
-
-\textbf{Kriteria Tambahan.}
-\begin{enumerate}
-    \item Pengujian \textit{Black-Box} mencakup seluruh transisi status dan seluruh fungsi utama \textit{dashboard}, masing-masing dengan kasus uji pada kondisi normal, kondisi batas, dan kondisi gagal.
-    \item Pengujian kebergunaan bersama petugas terminal menunjukkan antarmuka dapat dipakai membaca status ancaman dan mencatat keputusan tanpa pelatihan panjang.
+    \item Merancang arsitektur integrasi data \textit{real-time} dari sensor THOR, berupa waktu kejadian, jarak, dan arah sambaran petir, ke dalam \textit{dashboard} EWS di fasilitas kilang migas.
+    \item Merancang antarmuka (UI/UX) dan visualisasi spasial pada \textit{dashboard} EWS untuk menyajikan lokasi sambaran, radius bahaya, dan status peringatan berjenjang (\textit{alarm states}) yang mengacu pada IEC 62793.
+    \item Mengimplementasikan logika berbasis aturan (\textit{rule-based logic}) untuk mengklasifikasikan data sambaran dari THOR ke dalam status peringatan berjenjang dan menerjemahkannya menjadi instruksi operasional \textit{Stop}/\textit{Start} yang tegas bagi petugas K3.
+    \item Mengevaluasi fungsionalitas dan tingkat kegunaan (\textit{usability}) antarmuka \textit{dashboard} EWS yang dikembangkan dalam menyajikan visualisasi peringatan petir dan instruksi operasional bagi pengguna.
 \end{enumerate}
 
 % --- Batasan Masalah ---
-\section{Ruang Lingkup, Asumsi, dan Batasan Masalah}
-Tugas akhir ini merupakan topik STI-1 dalam rangkaian tugas akhir kolaboratif THOR dan termasuk kategori proyek akhir. Fokus pekerjaan berada pada lapisan perangkat lunak, yaitu bagian sistem yang mengubah aliran \textit{event} dari \textit{edge device} menjadi status ancaman, peringatan, dan rekam jejak yang dapat ditindaklanjuti petugas terminal. Ruang lingkup pekerjaan mencakup hal-hal berikut.
-
-\subsection{Ruang Lingkup}
+\section{Batasan Masalah}
+Untuk menjaga agar ruang lingkup penelitian dan perancangan sistem tetap terfokus dan selaras dengan kerangka waktu penyelesaian tugas akhir, ditetapkan beberapa batasan pengembangan sebagai berikut.
 \begin{enumerate}
-    \item Merancang dan mendokumentasikan format data untuk komunikasi antara \textit{edge device} dan \textit{dashboard}, yang mencakup \textit{event} sambaran dan pesan tanda aktif (\textit{heartbeat}) pada topik E-3 dan TL-2.
-    \item Mengembangkan \textit{dashboard} pemantauan \textit{real-time} berbasis arsitektur \textit{event-driven} yang menampilkan status operasional, arah relatif, estimasi jarak sambaran, tingkat keyakinan, dan waktu kejadian.
-    \item Mengembangkan modul yang mengubah \textit{event} menjadi status \textit{Danger}, \textit{Warning}, atau \textit{Safe} berdasarkan aturan yang dapat dikonfigurasi, termasuk ambang batas perubahan status dan waktu tunggu sebelum status diturunkan.
-    \item Mengembangkan mekanisme untuk memantau pesan \textit{heartbeat} dan mendeteksi terhentinya pasokan data, sehingga kondisi tersebut dapat ditampilkan sebagai status tersendiri pada \textit{dashboard}.
-    \item Mengembangkan sistem peringatan melalui dua kanal, yaitu alarm visual dan audio pada \textit{dashboard} ruang kontrol serta notifikasi pada peramban petugas lapangan.
-    \item Mengembangkan penyimpanan histori kejadian yang dapat di\textit{filter} berdasarkan waktu dan status, dilengkapi pencatatan jejak keputusan operasi serta fitur ekspor laporan untuk kebutuhan audit.
-    \item Menguji fungsionalitas sistem, ketepatan waktu penyampaian peringatan, kemampuan menangani gangguan pasokan data menggunakan \textit{Black-Box Testing} dan \textit{event replay}, serta melakukan pengujian kebergunaan bersama petugas terminal.
-\end{enumerate}
-
-\subsection{Asumsi}
-Karena tugas akhir ini merupakan bagian dari sistem terpadu yang dikerjakan bersama enam topik lain, pelaksanaannya bertumpu pada sejumlah asumsi yang berada di luar kendali penulis. Asumsi tersebut adalah sebagai berikut.
-\begin{enumerate}
-    \item Aliran \textit{event} dan pesan tanda aktif (\textit{heartbeat}) dari \textit{edge device} tersedia dalam format data yang telah disepakati bersama topik E-3. Selama prototipe perangkat keras belum tersedia, data tersebut disimulasikan menggunakan berkas \textit{event replay} dengan format yang sama.
-    \item Akurasi deteksi kilatan, estimasi jarak dan arah, serta tingkat keyakinan merupakan tanggung jawab topik E-1, E-2, dan E-3. Perangkat lunak hanya menggunakan nilai tersebut sebagai data masukan tanpa mengubah atau mengoreksinya.
-    \item Kriteria operasional \textit{Danger}, \textit{Warning}, dan \textit{Safe}, termasuk ambang batas perubahan status dan waktu tunggunya, ditentukan oleh topik TL-1 dan TL-2. Perangkat lunak menerapkan kriteria tersebut sebagai konfigurasi, dengan nilai awal 5 km dan 10 km.
-    \item Validasi hasil deteksi THOR terhadap kondisi lapangan dan kajian risiko terminal merupakan tanggung jawab topik TL-3. Oleh karena itu, kebenaran fisik setiap \textit{event} berada di luar ruang lingkup tugas akhir ini.
-    \item Jaringan di area terminal diasumsikan mampu mendukung pengiriman data dan notifikasi secara \textit{real-time}. Jika pasokan data terhenti, sistem akan menampilkannya sebagai kondisi tersendiri.
-    \item Petugas penerima notifikasi telah membuka aplikasi \textit{web} pada perangkatnya dan memberikan izin untuk menerima notifikasi.
-    \item Sedikitnya lima petugas terminal bersedia mengikuti satu sesi demonstrasi dan pengujian kebergunaan sistem.
-    \item Keputusan untuk menghentikan atau melanjutkan operasi tetap menjadi kewenangan petugas terminal. Sistem hanya menyediakan informasi sebagai pendukung pengambilan keputusan.
-\end{enumerate}
-
-\subsection{Batasan Masalah}
-Batasan masalah dituliskan secara eksplisit karena THOR merupakan sistem terpadu yang dikerjakan tujuh mahasiswa lintas program studi. Tanpa batasan yang tegas, cakupan pekerjaan berpotensi dipahami mencakup modul yang menjadi tanggung jawab topik lain. Batasan tugas akhir ini adalah sebagai berikut.
-\begin{enumerate}
-    \item Sistem dikembangkan sebagai aplikasi \textit{web} responsif yang dapat diakses melalui peramban pada \textit{desktop} ruang kontrol maupun perangkat bergerak petugas lapangan. Pengembangan aplikasi Android atau iOS tidak termasuk dalam ruang lingkup penelitian ini.
-    \item Penelitian ini tidak mencakup pengembangan perangkat keras THOR, yaitu kamera 360° dengan \textit{AI Vision} (E-1), deteksi akustik dan estimasi jarak (E-2), serta \textit{edge device}, \textit{data fusion}, GPS, dan IMU (E-3).
-    \item Penelitian ini tidak mencakup pengembangan model \textit{machine learning} maupun model probabilistik zona bahaya yang menjadi tanggung jawab topik E-1 dan TL-1.
-    \item Penentuan nilai ambang, kriteria operasional, validasi lapangan, \textit{lightning risk assessment}, analisis meteorologi, dan kajian fisika petir berada di luar ruang lingkup penelitian ini karena merupakan tanggung jawab topik TL-2 dan TL-3.
-    \item Status \textit{Danger}, \textit{Warning}, dan \textit{Safe} ditentukan oleh perangkat lunak berdasarkan konfigurasi yang telah ditetapkan. \textit{Edge device} hanya mengirimkan hasil deteksi dan pesan \textit{heartbeat}, bukan status operasional.
-    \item Waktu penyampaian peringatan diukur hingga status ditampilkan pada \textit{dashboard} dan notifikasi dikirim ke layanan pengiriman. Waktu pengiriman melalui layanan pihak ketiga maupun jaringan seluler tidak termasuk dalam pengukuran.
-    \item Pengujian dilakukan menggunakan \textit{event replay} dan skenario sintetis, bukan kejadian petir nyata. Pengujian terintegrasi dengan seluruh perangkat keras dilakukan pada tahap uji integrasi bersama di luar penelitian ini.
-    \item Pengujian dibatasi pada laju kedatangan hingga 6 \textit{event} per menit sesuai skenario yang disepakati. Kinerja sistem pada laju yang lebih tinggi tidak dievaluasi.
-    \item Evaluasi pengguna hanya mencakup pengujian kebergunaan berbasis tugas. Perbandingan kuantitatif dengan prosedur manual yang digunakan saat ini tidak dilakukan.
-    \item Implementasi dan pengujian dilakukan pada satu terminal sebagai studi kasus, sehingga hasilnya tidak dimaksudkan untuk mewakili seluruh terminal.
-    \item Sistem tidak diintegrasikan dengan sistem operasional terminal lain, seperti \textit{Terminal Management System} atau \textit{Cargo Operation System}. Keluaran sistem berupa informasi dan peringatan, bukan kendali otomatis terhadap peralatan operasional.
-    \item Pembahasan mengenai penerapan sistem pada lingkungan \textit{on-premise} maupun \textit{cloud} disajikan pada Bab V sebagai rencana pengembangan selanjutnya.
+    \item Penelitian ini berfokus pada perancangan dan pengembangan komponen \textit{dashboard} \textit{Early Warning System} (EWS) beserta antarmuka penggunanya (UI/UX). Perancangan perangkat keras sensor THOR, algoritma \textit{AI vision} untuk mengenali kilatan, perhitungan jarak di unit \textit{edge processing}, serta instalasi fisik dan jaringan sensor di lapangan tidak termasuk dalam cakupan penelitian ini.
+    \item \textit{Dashboard} hanya menerima data keluaran sensor THOR yang telah diolah, yaitu waktu kejadian, jarak, dan arah sambaran, serta posisi sensor. Akurasi deteksi dan perhitungan jarak oleh THOR diasumsikan sesuai spesifikasi perangkat dan tidak dievaluasi dalam penelitian ini. Integrasi dengan sumber data pihak ketiga (seperti BMKG) serta pemodelan prediksi cuaca berbasis \textit{Machine Learning} tidak dibahas.
+    \item Implementasi sistem dilakukan dalam bentuk prototipe \textit{dashboard} dan pengujian difokuskan pada skenario penggunaan terbatas untuk menilai fungsionalitas integrasi data, penerapan aturan logika (\textit{rule-based logic}) status peringatan berjenjang (\textit{alarm states}), serta evaluasi kegunaan (\textit{usability}). Proses \textit{deployment} ke lingkungan produksi industri skala penuh dan operasionalisasi darurat secara langsung di area berbahaya kilang tidak termasuk dalam cakupan penelitian ini.
 \end{enumerate}
 % --- Hipotesis Tugas Akhir ---
 \section{Hipotesis Tugas Akhir}
-Hipotesis tugas akhir ini diturunkan dari premis yang telah diuraikan pada Subbab I.1 dan Subbab I.2. Inti premis tersebut adalah bahwa keluaran THOR baru berdampak pada keselamatan operasi apabila ada lapisan perangkat lunak yang menerjemahkannya menjadi status, peringatan, dan rekam jejak dengan kriteria yang sama bagi seluruh petugas. Dari premis itu muncul dugaan bahwa satu lapisan perangkat lunak dengan kriteria terkonfigurasi akan menghasilkan status yang konsisten, peringatan yang tepat waktu, dan rekam jejak keputusan yang terbentuk otomatis sebagai konsekuensi penggunaan sistem.
+Berdasarkan permasalahan subjektivitas operator dan ketiadaan sistem pendukung keputusan yang teridentifikasi pada latar belakang, hipotesis atau asumsi pengujian yang diajukan dalam penelitian ini adalah sebagai berikut.
 
-Berdasarkan dugaan tersebut, hipotesis tugas akhir dinyatakan sebagai berikut.
-
-\textbf{Hipotesis.} Perangkat lunak \textit{dashboard} dan sistem alarm THOR berbasis arsitektur \textit{event-driven} mampu mengubah aliran \textit{event} dari \textit{edge device} menjadi status ancaman \textit{Danger}, \textit{Warning}, dan \textit{Safe} yang konsisten dan dapat direproduksi, menyajikan terhentinya pasokan data sebagai kondisi terdegradasi alih-alih kondisi \textit{Safe}, menyampaikan peringatan dalam ambang waktu yang ditetapkan, serta dapat digunakan petugas terminal untuk membaca status dan mencatat keputusan operasi.
-
-Hipotesis tersebut diuraikan menjadi tiga pernyataan yang dapat diuji pada tahap evaluasi. Masing-masing menjawab satu rumusan masalah pada Subbab I.2 dan mengacu pada kriteria wajib pada Subbab I.3.
-
-\textbf{H1. Keterpaduan sistem, \textit{konfigurabilitas} kriteria, dan konsistensi status.} Perangkat lunak berjalan sebagai satu rangkaian utuh, mulai dari \textit{event} yang diterima melalui kontrak antarmuka sampai status ancaman tampil pada \textit{dashboard} dan peringatan terkirim kepada petugas, dan dapat diuji menggunakan berkas \textit{event replay} tanpa bergantung pada kesiapan perangkat keras. Nilai ambang jarak, beda ambang naik dan turun, serta lama waktu tunggu sebelum status diturunkan yang ditetapkan topik TL-2, beserta lama waktu tanpa pesan tanda aktif yang ditetapkan sebagai parameter rekayasa pada tugas akhir ini, dapat diubah melalui berkas konfigurasi tanpa mengubah kode program. Berkas \textit{event replay} yang sama menghasilkan urutan status yang identik pada lima kali pengulangan, dan jumlah \textit{event} yang tersimpan sama dengan jumlah \textit{event} pada berkas tersebut.
-
-\textbf{H2. Penanganan kondisi terdegradasi dan ketepatan waktu penyampaian.} Ketika pengiriman pesan tanda aktif dari \textit{edge device} dihentikan, kondisi tersebut terdeteksi dalam waktu tidak lebih dari 60 detik dan ditampilkan sebagai kondisi terdegradasi tersendiri, tanpa satu kali pun menampilkan status \textit{Safe} selama kondisi tersebut berlangsung. Pada berkas pengujian yang memuat sekurang-kurangnya 100 \textit{event}, dengan laju kedatangan sampai 6 \textit{event} per menit, status tampil pada \textit{dashboard} ruang kontrol dan notifikasi diserahkan kepada layanan pengiriman dalam waktu di bawah 5 detik pada sekurang-kurangnya 95 persen \textit{event}.
-
-\textbf{H3. Kebergunaan antarmuka.} Pada pengujian berbasis tugas bersama sekurang-kurangnya lima petugas terminal, tingkat keberhasilan menyelesaikan tugas membaca status ancaman dan mencatat keputusan penghentian serta pelanjutan operasi mencapai sekurang-kurangnya 80\%, dan skor rata-rata \textit{System Usability Scale} mencapai sekurang-kurangnya 68. Mengingat jumlah peserta yang terbatas, hasil ini dilaporkan sebagai indikasi awal kebergunaan pada satu lokasi studi kasus dan tidak digeneralisasi.
-
-Metode pengujian ketiga hipotesis tersebut diuraikan pada Subbab I.6.
-
-
+``Penerapan prototipe \textit{dashboard} \textit{Early Warning System} (EWS) mampu menerjemahkan data \textit{input} sensor ke dalam visualisasi fase peringatan petir dengan tingkat kesesuaian 100\% terhadap parameter aturan (\textit{rule based logic}) standar IEC 62793, serta dapat diterima secara fungsionalitas dan kegunaan antarmuka oleh pengguna berdasarkan evaluasi kelayakan sistem.''
 
 % --- Metodologi Pengerjaan TA ---
 \section{Metodologi}
-Metodologi pelaksanaan tugas akhir ini mengadopsi kerangka kerja \textit{Design Science Research Methodology} (DSRM) untuk tahapan perancangan, pembangunan, dan evaluasi artefak perangkat lunak. Pendekatan ini dipilih agar proses pengerjaan berjalan iteratif, terstruktur, dan tetap dapat dipertanggungjawabkan dalam menyelesaikan permasalahan pada Subbab I.2.
+Dalam penelitian ini, perancangan sistem informasi \textit{dashboard} \textit{Early Warning System} (EWS) sambaran petir mengacu pada kerangka kerja \textit{Design Science Research Methodology} (DSRM) \autocite{peffers2007design} sebagai kerangka kerja utama. DSRM dipilih karena karakteristiknya yang berfokus pada siklus pemecahan masalah praktis melalui penciptaan dan evaluasi artefak teknologi informasi \autocite{peffers2007design}.
 
-DSRM menyediakan pendekatan terstruktur dalam enam aktivitas utama, yaitu identifikasi masalah dan motivasi, penetapan tujuan solusi, perancangan dan pengembangan, demonstrasi, evaluasi, dan komunikasi (Peffers dkk., 2007). Metodologi ini bersifat iteratif, sehingga aktivitas perancangan dapat diulang apabila hasil evaluasi belum memenuhi kriteria. Titik masuk yang digunakan adalah \textit{problem centered initiation}, karena pengerjaan berangkat dari permasalahan operasional nyata di terminal maritim. DSRM dipilih karena tugas akhir ini menghasilkan artefak perangkat lunak sekaligus menuntut pembuktian klaim kinerja artefak tersebut terhadap hipotesis pada Subbab I.5. Pengembangan perangkat lunak secara iteratif dan inkremental diposisikan sebagai praktik kerja di dalam aktivitas perancangan dan pengembangan.
+Meskipun DSRM menyediakan siklus pemecahan masalah yang sistematis, kerangka kerja ini bersifat konseptual dan tidak secara rinci mendefinisikan tahapan rekayasa perangkat lunak untuk membangun artefaknya. Oleh karena itu, penelitian ini mengintegrasikan model pengembangan perangkat lunak \textit{Waterfall} \autocite{sommerville2011software} yang diletakkan secara spesifik di dalam fase \textit{Artifact Design and Development}. Kombinasi ini memastikan bahwa proses pembangunan aplikasi, mulai dari analisis kebutuhan, perancangan sistem, hingga implementasi prototipe, dieksekusi secara terstruktur dan terstandarisasi.
 
-\subsection{Identifikasi Masalah dan Motivasi}
-Tahapan ini mengumpulkan data dan informasi faktual sebagai landasan perumusan masalah. Kegiatan yang dilakukan meliputi hal-hal berikut.
+Perancangan sistem juga berlandaskan pada standar keselamatan operasional internasional IEC 62793 terkait sistem peringatan badai petir (\textit{Thunderstorm Warning Systems}) dan pedoman API RP 2003, guna memastikan parameter fisik tangkapan sensor THOR diterjemahkan menjadi status peringatan berjenjang secara objektif untuk mendukung keputusan \textit{Stop}/\textit{Start} operasi di fasilitas kilang migas.
+
+Gambar \ref{fig:dsrm} menampilkan model tahapan DSRM secara utuh \autocite{peffers2007design}, sedangkan Gambar \ref{fig:dsrm-waterfall} mengilustrasikan bentuk adaptasi metodologi pada penelitian ini, di mana model \textit{Waterfall} dijabarkan secara operasional di dalam fase \textit{Artifact Design and Development}.
+
+\begin{figure}[h]
+  \caption{\textit{Design Science Research Methodology} \autocite{peffers2007design}}
+  \label{fig:dsrm}
+  \includegraphics[width=0.8\textwidth]{images/DSRM.jpeg}
+\end{figure}
+
+\begin{figure}[h]
+  \caption{Adaptasi Metodologi Penelitian}
+  \label{fig:dsrm-waterfall}
+  \includegraphics[width=0.8\textwidth]{images/DSRM Waterfall.jpeg}
+\end{figure}
+
+Penerapan tahapan penelitian ini dijabarkan ke dalam enam fase utama DSRM sebagai berikut.
+
+\subsection{Problem Identification and Motivation}
+Tahap ini bertujuan mengidentifikasi dan mendefinisikan permasalahan operasional terkait mitigasi sambaran petir di fasilitas kilang migas. Identifikasi dilakukan melalui kajian standar internasional IEC 62793 dan API RP 2003, studi literatur mengenai kelemahan metode observasi manual (\textit{flash to bang method}), serta analisis konteks subjektivitas operator dalam menentukan keputusan \textit{Stop}/\textit{Start} operasi. Keluaran tahap ini adalah rumusan masalah, batasan sistem, dan definisi ruang lingkup artefak berupa kebutuhan perancangan \textit{dashboard} EWS yang objektif.
+
+\subsection{Objective for a Solution}
+Berdasarkan permasalahan yang telah diidentifikasi, ditetapkan tujuan solusi berupa perancangan aplikasi \textit{dashboard} EWS yang mampu (1) mengintegrasikan data parameter visual dan akustik dari sensor THOR secara \textit{real-time}, (2) menyajikan visualisasi spasial radius bahaya serta klasifikasi tingkat peringatan berjenjang (\textit{alarm states}), dan (3) menerapkan aturan logika (\textit{rule-based logic}) untuk mengeluarkan instruksi operasional \textit{Stop}/\textit{Start} secara tegas.
+
+\subsection{Artifact Design and Development}
+Fase ini merupakan inti pengembangan sistem, dilaksanakan menggunakan model \textit{Waterfall} dengan tiga tahapan berikut.
+
+\textbf{Analisis Kebutuhan.} Kebutuhan sistem diturunkan dari standar keselamatan IEC 62793 dan kebutuhan operasional K3 kilang migas, dikombinasikan dengan prinsip rekayasa kebutuhan (\textit{requirements engineering}) sebagaimana diuraikan oleh \textcite{sommerville2011software}. Keluaran tahap ini adalah spesifikasi kebutuhan sistem yang mencakup kebutuhan fungsional dan nonfungsional.
+
+\textbf{Perancangan Sistem.} Perancangan sistem dilakukan secara terstruktur pada lima aspek berikut.
 \begin{enumerate}
-    \item Observasi prosedur yang berjalan, yaitu pengamatan terhadap praktik penghentian dan pelanjutan operasi bongkar muat saat terjadi petir serta alur penyampaian peringatan pada area dermaga.
-    \item Wawancara semi terstruktur bersama petugas ruang kontrol, petugas lapangan, dan penyelia operasi untuk menggali kebutuhan fungsional dan ekspektasi terhadap sistem.
-    \item Telaah dokumen dan standar, yaitu prosedur operasi baku terminal, temuan MTMSA, serta rekomendasi ISGOTT Ch.6, OCIMF \textit{Marine Terminal Information System}, dan SIGTTO.
-    \item Studi literatur, dilakukan melalui pencarian pada basis data akademik, penapisan berdasarkan relevansi dan kualitas sumber, lalu sintesis untuk membangun kerangka teoretis dan menyusun tinjauan pustaka pada Bab II.
+    \item Proses, yaitu pemodelan alur kerja sistem dan penentuan status peringatan menggunakan \textit{Business Process Model and Notation} (BPMN).
+    \item Sistem, yaitu pemodelan interaksi aktor (operator K3, sistem) dan fungsionalitas menggunakan \textit{Use Case Diagram} (UML).
+    \item Data, yaitu pemodelan relasi entitas data sensor, parameter radius, dan status operasional menggunakan \textit{Entity Relationship Diagram} (ERD).
+    \item Arsitektur, yaitu pendefinisian struktur modul sistem yang mencakup modul integrasi data sensor THOR, modul \textit{rule-based logic}, dan modul \textit{dashboard} visualisasi spasial.
+    \item Antarmuka Pengguna \textit{UI/UX}, yaitu perancangan wireframe dan \textit{mockup} prototipe interaktif untuk memvisualisasikan dashboard peringatan dini, tata letak pemetaan spasial radius bahaya, serta penyajian instruksi operasional \textit{Stop}/\textit{Start} bagi pengguna.
 \end{enumerate}
 
-\subsection{Penetapan Tujuan Solusi}
-Tahapan ini menerjemahkan masalah menjadi sasaran solusi yang terukur dan dapat diuji. Kegiatan yang dilakukan meliputi hal-hal berikut.
-\begin{enumerate}
-    \item Analisis kebutuhan, yaitu penetapan kebutuhan fungsional beserta kebutuhan nonfungsional yang dinyatakan dalam angka terukur, antara lain waktu penyampaian peringatan di bawah 5 detik, waktu deteksi hilangnya detak tidak lebih dari 60 detik, dan kemampuan menangani laju kedatangan sampai 6 \textit{event} per menit.
-    \item Penetapan kontrak antarmuka data bersama topik E-3 sebagai penyedia aliran \textit{event} dan pesan detak, serta bersama topik TL-2 sebagai penetap kriteria operasional.
-    \item Penetapan metrik evaluasi dan nilai targetnya untuk menguji H1, H2, dan H3 sesuai kriteria keberhasilan pada Subbab I.3.
-\end{enumerate}
+\textbf{Implementasi.} Sistem dikembangkan sebagai prototipe aplikasi \textit{dashboard} berbasis \textit{web} yang mampu menerima data sensor secara \textit{real-time}, memetakan radius bahaya, dan menyajikan status \textit{Stop}/\textit{Start} operasi. Sesuai batasan penelitian, prototipe tidak di-\textit{deploy} ke lingkungan produksi industri skala penuh.
 
-\subsection{Perancangan dan Pengembangan}
-Tahapan ini meliputi perancangan sistem, dilanjutkan pembangunan artefak secara iteratif dan inkremental. Kegiatan yang dilakukan meliputi hal-hal berikut.
-\begin{enumerate}
-    \item Perancangan arsitektur dan perilaku sistem menggunakan \textit{C4 model} pada tingkat \textit{system context} dan \textit{container}, dilanjutkan \textit{use case diagram}, \textit{sequence diagram} untuk alur dari penerimaan \textit{event} sampai terkirimnya peringatan, dan \textit{state machine diagram} untuk transisi \textit{Danger}, \textit{Warning}, \textit{Safe}, dan kondisi terdegradasi berikut \textit{histeresis} dan tunda waktunya.
-    \item Perancangan basis data dan antarmuka pengguna, yaitu \textit{entity relationship diagram} untuk penyimpanan \textit{event}, konfigurasi kriteria, dan jejak keputusan, disertai \textit{wireframe} dan prototipe antarmuka dengan penekanan pada pembedaan yang tegas antara kondisi \textit{Safe} dan kondisi terdegradasi.
-    \item Inkremen pertama, yaitu implementasi modul penerimaan \textit{event} dan pesan detak sesuai kontrak antarmuka, penyimpanan \textit{event}, dan pembangkit berkas \textit{event replay} yang menggantikan \textit{edge device} selama prototipe perangkat keras belum tersedia.
-    \item Inkremen kedua, yaitu implementasi modul eksekusi kriteria operasional yang \textit{konfigurabel} tanpa mengubah kode program, beserta pemantauan detak dan penyajian kondisi terdegradasi.
-    \item Inkremen ketiga, yaitu implementasi \textit{dashboard} pemantauan waktu nyata berikut visualisasi arah relatif dan estimasi jarak, alarm pada \textit{dashboard} dan notifikasi pada perangkat petugas, histori kejadian dengan fungsi \textit{filter}, pencatatan jejak keputusan, dan ekspor laporan kejadian. Rincian teknologi dan lingkungan penempatan dibahas pada Bab V.
-\end{enumerate}
+\subsection{Demonstration}
+Artefak yang telah dibangun diuji cobakan melalui simulasi penggunaan sistem menggunakan skenario data tangkapan sensor THOR. Skenario penggunaan (\textit{use case}) disimulasikan untuk memverifikasi kemampuan sistem dalam memproses data visual dan akustik, menampilkan visualisasi spasial, serta mengeksekusi aturan logika \textit{alarm states} dari kondisi aman hingga bahaya.
 
-\subsection{Demonstrasi}
-Tahapan ini menunjukkan bahwa artefak yang dibangun dapat digunakan untuk menyelesaikan masalah pada konteks nyata. Kegiatan yang dilakukan meliputi hal-hal berikut.
-\begin{enumerate}
-    \item Penyusunan skenario demonstrasi, mencakup skenario badai mendekat yang memicu transisi dari \textit{Safe} menuju \textit{Warning} dan \textit{Danger}, skenario badai menjauh yang menguji \textit{histeresis} dan tunda waktu, skenario badai beruntun dengan laju sampai 6 \textit{event} per menit, serta skenario gangguan berupa terhentinya pengiriman detak dari \textit{edge device}. Seluruh skenario dijalankan menggunakan berkas \textit{event replay} dengan konfigurasi ambang 5 km dan 10 km sesuai ketetapan topik TL-2.
-    \item Peragaan sistem secara utuh bersama petugas terminal pada satu lokasi studi kasus, dijalankan dalam satu sesi yang sama dengan pengujian kebergunaan pada Subbab I.6.5 agar keterlibatan petugas tidak terpecah. Peragaan berada pada tingkat uji individual. Uji integrasi bersama perangkat keras dan uji lapangan berada di luar kendali tugas akhir ini sesuai Subbab I.4.
-\end{enumerate}
+\subsection{Evaluation}
+Evaluasi dilakukan untuk mengukur sejauh mana artefak yang dirancang memenuhi tujuan solusi. Penelitian ini memvalidasi akurasi penerjemahan data pada \textit{dashboard} melalui dua metode utama. Pertama, pengujian kotak hitam (\textit{Black Box Testing}) digunakan untuk mensimulasikan data tangkapan sensor THOR dan memvalidasi apakah algoritma penentuan status peringatan (\textit{alarm states}) sudah seratus persen selaras dengan aturan baku standar IEC 62793. Kedua, evaluasi kegunaan sistem diukur menggunakan metode \textit{System Usability Scale} (SUS) untuk menilai tingkat penerimaan (\textit{usability}) dari antarmuka sistem yang dikembangkan saat digunakan secara fungsional.
 
-\subsection{Evaluasi}
-Tahapan ini menilai kinerja sistem menggunakan skenario yang disiapkan pada Subbab I.6.4. Kegiatan yang dilakukan meliputi hal-hal berikut.
-\begin{enumerate}
-    \item Pengujian fungsionalitas menggunakan \textit{Black-Box Testing} dengan teknik \textit{equivalence partitioning}, \textit{boundary value analysis}, dan \textit{state transition testing}, dengan kasus uji pada kondisi normal, kondisi batas, dan kondisi gagal untuk setiap fungsi utama dan setiap transisi status.
-    \item Pengujian keterulangan dan \textit{konfigurabilitas} untuk menilai H1, dengan menjalankan berkas \textit{event replay} yang sama sebanyak lima kali lalu membandingkan urutan status dan jumlah \textit{event} tersimpan, serta dengan mengubah nilai ambang, \textit{histeresis}, tunda waktu, dan ambang waktu tanpa detak melalui konfigurasi tanpa mengubah kode program.
-    \item Pengujian ketepatan waktu dan kondisi terdegradasi untuk menilai H2, dengan mengukur selisih waktu dari saat \textit{event} diterima sampai status tampil pada \textit{dashboard} dan notifikasi diterima petugas, dilaporkan dalam nilai rata-rata dan persentil ke-95, disertai pengukuran waktu deteksi terhentinya pasokan data dan verifikasi bahwa status \textit{Safe} tidak muncul selama kondisi tersebut berlangsung.
-    \item Pengujian kebergunaan bersama petugas terminal untuk menilai H3, berupa pengujian berbasis tugas dengan metrik tingkat keberhasilan tugas, waktu penyelesaian tugas, dan skor \textit{System Usability Scale}, dianalisis menggunakan statistik deskriptif.
-\end{enumerate}
-Seluruh hasil pengujian dibandingkan terhadap kriteria wajib dan kriteria tambahan pada Subbab I.3. Apabila ada kriteria yang belum terpenuhi, dilakukan iterasi kembali ke tahapan perancangan dan pengembangan, kemudian evaluasi diulang pada bagian yang terdampak.
-
-\subsection{Komunikasi}
-Tahapan akhir meliputi penarikan kesimpulan dan penyampaian hasil kepada pihak yang berkepentingan. Kegiatan yang dilakukan meliputi hal-hal berikut.
-\begin{enumerate}
-    \item Penarikan kesimpulan yang menjawab setiap rumusan masalah pada Subbab I.2, beserta saran pengembangan lanjutan termasuk butir yang berada di luar batasan tugas akhir ini.
-    \item Penyusunan dokumentasi teknis berupa spesifikasi kontrak antarmuka data dan panduan pengguna, yang diserahkan kepada topik lain dalam rangkaian THOR dan kepada pihak terminal.
-    \item Penyusunan laporan tugas akhir sesuai format yang ditetapkan serta pemaparan hasil pada seminar dan sidang tugas akhir.
-\end{enumerate}
-Seluruh proses metodologi didokumentasikan untuk menjaga keterbukaan, kemampuan direproduksi, dan akuntabilitas pelaksanaan tugas akhir.
+\subsection{Communication}
+Tahap akhir berupa pendokumentasian seluruh proses riset mulai dari identifikasi masalah, tujuan solusi, rancangan artefak, hingga hasil evaluasi ke dalam format penulisan akademis yang diwujudkan sebagai Laporan Tugas Akhir.
 
 % --- Sistematika Penulisan ---
 \section{Sistematika Penulisan}
-Sistematika penulisan memberikan gambaran umum isi setiap bab beserta alur pembahasan dalam proposal tugas akhir ini. Berikut sistematika yang digunakan.
+Laporan tugas akhir ini disusun ke dalam beberapa bab utama untuk memberikan alur pembahasan yang runtut dan sistematis. Adapun rincian isi dari setiap bagian adalah sebagai berikut.
 \begin{enumerate}
-    \item Bab I Pendahuluan, berisi latar belakang, rumusan masalah, tujuan beserta kriteria keberhasilan, ruang lingkup, asumsi, dan batasan masalah, hipotesis tugas akhir, metodologi, serta sistematika penulisan.
-    \item Bab II Studi Literatur, berisi kajian pustaka yang relevan dengan topik tugas akhir, mencakup pengetahuan mengenai kasus yang dikaji, teori dan konsep pendukung, serta penelitian dan sistem terdahulu yang menjadi acuan solusi.
-    \item Bab III Analisis Masalah, berisi analisis kondisi saat ini, analisis kebutuhan pengguna yang mencakup kebutuhan fungsional dan nonfungsional, serta analisis pemilihan solusi dari berbagai alternatif yang tersedia.
-    \item Bab IV Desain Konsep Solusi, berisi model konseptual solusi yang diusulkan beserta penjelasan ringkas perbedaannya dengan kondisi sistem dan prosedur yang berjalan saat ini.
-    \item Bab V Rencana Selanjutnya, berisi rencana implementasi, desain pengujian dan evaluasi solusi, serta analisis risiko dan rencana mitigasinya.
-    \item Daftar Pustaka, berisi daftar referensi yang digunakan dalam penyusunan proposal tugas akhir.
-    \item Lampiran, berisi dokumen pendukung seperti panduan dan rekaman wawancara, dokumentasi observasi, spesifikasi kontrak antarmuka data, serta berkas skenario pengujian.
+    \item \textbf{Bab I Pendahuluan:} Memuat uraian mengenai latar belakang masalah, perumusan masalah, tujuan penelitian, batasan masalah, metodologi yang digunakan, serta sistematika penulisan laporan tugas akhir.
+    \item \textbf{Bab II Studi Literatur:} Berisi kajian pustaka yang relevan dengan topik tugas akhir, mencakup landasan teori, konsep dasar, serta berbagai referensi penelitian sebelumnya yang mendukung pelaksanaan penelitian.
+    \item \textbf{Bab III Analisis Masalah:} Menjelaskan proses identifikasi permasalahan di lapangan, analisis kebutuhan pengguna, serta penjabaran terkait alternatif solusi yang diusulkan.
+    \item \textbf{Bab IV Perancangan:} Memaparkan rancangan teknis dari solusi yang dikembangkan, meliputi arsitektur sistem, pemodelan data, perancangan antarmuka pengguna, dan komponen pendukung lainnya.
+    \item \textbf{Bab V Implementasi:} Menguraikan proses realisasi rancangan sistem menjadi bentuk prototipe aplikasi, termasuk tahapan pengerjaan, teknologi yang digunakan, serta hasil pembuatan artefak.
+    \item \textbf{Bab VI Evaluasi:} Menyajikan analisis dan pengujian terhadap sistem yang telah diimplementasikan, mencakup metode pengujian, persiapan teknis, hasil uji coba, serta penilaian kinerja artefak.
+    \item \textbf{Bab VII Penutup:} Berisi kesimpulan dari seluruh rangkaian pelaksanaan tugas akhir serta saran konstruktif untuk pengembangan penelitian di masa mendatang.
+    \item \textbf{Daftar Pustaka:} Memuat kumpulan referensi, jurnal, buku, dan dokumen standar yang dijadikan acuan dalam penyusunan laporan tugas akhir.
 \end{enumerate}

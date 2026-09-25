@@ -1,7 +1,7 @@
-PWD C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069
+PWD c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069
 INPUT C:\Users\Hp\AppData\Local\MiKTeX\miktex\data\le\xetex\xelatex.fmt
-INPUT ProposalTA.tex
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.log
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\ProposalTA.tex
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.log
 INPUT .\ta-sti.cls
 INPUT ta-sti.cls
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\base\book.cls
@@ -266,23 +266,23 @@ INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\blx-case-expl
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\listings\lstlang1.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\listings\lstlang1.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\listings\lstlang1.sty
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\graphics\color.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\graphics\color.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\floatrow\fr-longtable.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\floatrow\fr-longtable.sty
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex-apa\english-apa.lbx
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex-apa\english-apa.lbx
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex-apa\english-apa.lbx
@@ -297,19 +297,19 @@ INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\lbx\american.
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex-apa\english-apa.lbx
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\lbx\american.lbx
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\lbx\english.lbx
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bcf
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bcf
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.bbl
 INPUT .\Bab\1 Halaman Judul.tex
 INPUT .\Bab\1 Halaman Judul.tex
 INPUT Bab\1 Halaman Judul.tex
 INPUT .\images\ganesha.jpg
 INPUT .\images\ganesha.jpg
 INPUT .\images\ganesha.jpg
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.xdv
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.xdv
 INPUT .\Bab\2 Lembar Pengesahan.tex
 INPUT .\Bab\2 Lembar Pengesahan.tex
 INPUT Bab\2 Lembar Pengesahan.tex
@@ -355,45 +355,45 @@ INPUT Bab\3a Deklarasi Penggunaan AI.tex
 INPUT .\Bab\6 Daftar Isi.tex
 INPUT .\Bab\6 Daftar Isi.tex
 INPUT Bab\6 Daftar Isi.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.toc
 INPUT .\Bab\7 Daftar Gambar.tex
 INPUT .\Bab\7 Daftar Gambar.tex
 INPUT Bab\7 Daftar Gambar.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lof
 INPUT .\Bab\8 Daftar Tabel.tex
 INPUT .\Bab\8 Daftar Tabel.tex
 INPUT Bab\8 Daftar Tabel.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
 INPUT .\Bab\9 Daftar Persamaan.tex
 INPUT .\Bab\9 Daftar Persamaan.tex
 INPUT Bab\9 Daftar Persamaan.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
 INPUT .\Bab\10 Daftar Algoritma.tex
 INPUT .\Bab\10 Daftar Algoritma.tex
 INPUT Bab\10 Daftar Algoritma.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
 INPUT .\Bab\11 Daftar Listing.tex
 INPUT .\Bab\11 Daftar Listing.tex
 INPUT Bab\11 Daftar Listing.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
 INPUT .\Bab\12 Daftar Singkatan.tex
 INPUT .\Bab\12 Daftar Singkatan.tex
 INPUT Bab\12 Daftar Singkatan.tex
@@ -403,6 +403,12 @@ INPUT Bab\13 Daftar Simbol.tex
 INPUT .\Bab\Bab I - Pendahuluan.tex
 INPUT .\Bab\Bab I - Pendahuluan.tex
 INPUT Bab\Bab I - Pendahuluan.tex
+INPUT .\images\DSRM.jpeg
+INPUT .\images\DSRM.jpeg
+INPUT .\images\DSRM.jpeg
+INPUT .\images\DSRM Waterfall.jpeg
+INPUT .\images\DSRM Waterfall.jpeg
+INPUT .\images\DSRM Waterfall.jpeg
 INPUT .\Bab\Bab II - Studi.tex
 INPUT .\Bab\Bab II - Studi.tex
 INPUT Bab\Bab II - Studi.tex
@@ -441,8 +447,8 @@ INPUT .\Lampiran\Lampiran-A.tex
 INPUT .\Lampiran\Lampiran-A.tex
 INPUT Lampiran\Lampiran-A.tex
 INPUT listings\binary-search-python.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.run.xml
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.run.xml
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
+INPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.run.xml
+OUTPUT c:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.run.xml
