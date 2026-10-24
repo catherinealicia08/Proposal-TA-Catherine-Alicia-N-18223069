@@ -1,0 +1,35 @@
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{} >{\raggedright\arraybackslash}p{0.11\textwidth}
+                  >{\raggedright\arraybackslash}p{0.10\textwidth}
+                  >{\raggedright\arraybackslash}p{0.13\textwidth}
+                  >{\raggedright\arraybackslash}p{0.13\textwidth}
+                  >{\raggedright\arraybackslash}p{0.13\textwidth}
+                  >{\raggedright\arraybackslash}p{0.12\textwidth}
+                  >{\raggedright\arraybackslash}p{0.15\textwidth} @{}}
+\caption{Perbandingan Penelitian Terdahulu} \label{tab:perbandingan} \\
+\toprule
+\textbf{Penelitian} & \textbf{Domain} & \textbf{Sumber data} & \textbf{Penentuan peringatan} & \textbf{Penyajian dan penyampaian} & \textbf{Penyim\-panan data} & \textbf{Hasil utama} \\
+\midrule
+\endfirsthead
+
+\multicolumn{7}{c}{\tablename\ \thetable\ Perbandingan Penelitian Terdahulu (lanjutan)} \\
+\toprule
+\textbf{Penelitian} & \textbf{Domain} & \textbf{Sumber data} & \textbf{Penentuan peringatan} & \textbf{Penyajian dan penyampaian} & \textbf{Penyim\-panan data} & \textbf{Hasil utama} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{7}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textcite{wandi2023} & Banjir & Sensor ketinggian air dan curah hujan berbasis IoT & Batas ketinggian air dan curah hujan, tiga jenis peringatan & \textit{Dashboard} dan \textit{chatbot} Telegram kepada warga & Data sensor di basis data \textit{cloud} & Rata-rata waktu tunda notifikasi 0,561 detik \\
+\textcite{wan2023} & Petir pada jaringan distribusi listrik & Medan listrik atmosfer dan data radar meteorologi & Indeks ambang gabungan beberapa faktor dengan bobot entropi & Tidak dibahas & Tidak dibahas & Keberhasilan 0,91, \textit{false alarm} 0,11, indeks keberhasilan kritis 0,80 \\
+\textcite{bagby2022} & Petir di fasilitas industri & \textit{Electric field mill}, NLDN, dan GLM & Ambang medan listrik 500 V/m, dengan rencana peringatan dua tingkat & Tidak dibahas & Tidak dibahas & \textit{Lead time} minimal 6 menit pada 95\% kejadian, rata-rata 55,8 menit, \textit{false alarm} 23\% dan 34\% \\
+\textcite{nugraha2025} & Petir di area terbuka & Sensor GPS dan MPU & Zona aman dan zona bahaya statis dari metode \textit{rolling sphere} & Notifikasi \textit{smartphone} kepada individu & Tidak dibahas & Notifikasi berhasil pada 80\% skenario, waktu tunda 2 hingga 4 detik \\
+\textcite{hoang2025} & Petir di wilayah perkotaan & Strike Guard dan EFM-100C & Gabungan pengukuran medan listrik dan \textit{alert states} & Tidak dibahas & Tidak dibahas & \textit{Lead time} rata-rata 15 menit, tingkat deteksi 82,22\%, \textit{false alarm} 8,26\% \\
+\end{longtable}
+}

@@ -1,22 +1,22 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
-[1] Config.pm:331> INFO - Logfile is 'Setup/ProposalTA.blg'
-[220] biber-MSWIN64:342> INFO - === 
-[290] Biber.pm:421> INFO - Reading 'Setup/ProposalTA.bcf'
-[577] Biber.pm:1002> INFO - Found 18 citekeys in bib section 0
-[618] Biber.pm:4487> INFO - Processing section 0
-[640] Biber.pm:4678> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
-[709] bibtex.pm:1713> INFO - LaTeX decoding ...
-[754] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
-[1025] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1025] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1025] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
-[1025] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
-[1113] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1113] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1113] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
-[1113] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
-[1177] bbl.pm:676> INFO - Writing 'Setup/ProposalTA.bbl' with encoding 'UTF-8'
-[1222] bbl.pm:779> INFO - Output to Setup/ProposalTA.bbl
-[1222] Biber.pm:132> WARN - I didn't find a database entry for 'laudon2020' (section 0)
-[1222] Biber.pm:132> WARN - I didn't find a database entry for 'pressman2019' (section 0)
-[1223] Biber.pm:134> INFO - WARNINGS: 2
+[0] Config.pm:331> INFO - Logfile is 'Setup/ProposalTA.blg'
+[304] biber-MSWIN64:342> INFO - === 
+[407] Biber.pm:421> INFO - Reading 'Setup/ProposalTA.bcf'
+[825] Biber.pm:1002> INFO - Found 36 citekeys in bib section 0
+[876] Biber.pm:4487> INFO - Processing section 0
+[903] Biber.pm:4678> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
+[998] bibtex.pm:1713> INFO - LaTeX decoding ...
+[1105] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
+[1753] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1753] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1753] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[1753] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[1955] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1955] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1956] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[1956] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[2077] bbl.pm:676> INFO - Writing 'Setup/ProposalTA.bbl' with encoding 'UTF-8'
+[2197] bbl.pm:779> INFO - Output to Setup/ProposalTA.bbl
+[2198] Biber.pm:132> WARN - I didn't find a database entry for 'laudon2020' (section 0)
+[2198] Biber.pm:132> WARN - I didn't find a database entry for 'pressman2019' (section 0)
+[2198] Biber.pm:134> INFO - WARNINGS: 2

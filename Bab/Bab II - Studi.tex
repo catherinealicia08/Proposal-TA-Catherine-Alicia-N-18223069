@@ -1,233 +1,177 @@
 \cleardoublepage % memastikan bab baru dimulai di halaman ganjil (kanan)
 \chapter{STUDI LITERATUR}
 \label{chap:studi-literatur}
-\section{Tentang Studi Literatur}
-Studi literatur biasanya berisi tentang tinjauan pustaka, landasan teori, dan penelitian-penelitian terdahulu yang relevan dengan topik tugas akhir yang dikerjakan.
-Dalam subbab ini, penulis diharapkan dapat menjelaskan:
+
+% =====================================================================
+\section{Ancaman Petir dan Kebutuhan Peringatan di Fasilitas Kilang}
+\label{sec:ancaman-petir}
+
+\subsection{Ancaman Petir pada Fasilitas Kilang}
+Aktivitas petir di Indonesia tergolong tinggi karena iklim tropisnya sangat mendukung terbentuknya awan \textit{cumulonimbus}. Petir di wilayah ini juga berbeda dari petir di wilayah subtropis. Muatan yang dipindahkan dalam satu sambaran cenderung besar, sehingga sambaran mampu melelehkan logam pada titik yang dikenainya \autocite{denov2025review}. Padahal, standar proteksi yang banyak dipakai kilang di Indonesia, seperti NFPA 780, API 650, dan API 2003, sebagian besar disusun berdasarkan kondisi subtropis. NFPA 780, misalnya, menganggap tangki logam dengan tebal dinding minimal 4,8 mm sudah mampu melindungi dirinya sendiri dari sambaran langsung. Kenyataannya, sejak 1995 tercatat 31 kejadian tangki migas di Indonesia yang tersambar petir lalu terbakar \autocite{denov2025review}. Artinya, kepatuhan terhadap standar belum cukup untuk menjamin keselamatan tangki.
+
+\textcite{denov2025review} menjelaskan bahwa kebakaran tangki dapat dipicu melalui dua jalur. Jalur pertama adalah sambaran langsung yang melelehkan dinding atau atap tangki, sehingga uap mudah terbakar keluar lalu tersulut. Jalur kedua adalah sambaran tidak langsung yang jatuh di sekitar tangki. Pada salah satu kasus di Cilacap, petir menyambar objek sekitar 460 m dari tangki atap apung, lalu pulsa elektromagnetiknya memicu percikan pada \textit{seal} atap. \textcite{utama2022analisis} juga menyimpulkan bahwa kebakaran tangki 36 T-102 kemungkinan dipicu oleh sambaran induksi dalam jarak ratusan meter. Jadi, sambaran yang tidak mengenai tangki pun tetap berbahaya. Karena itu, jarak sambaran terhadap fasilitas menjadi informasi kunci dalam pengambilan keputusan.
+
+\subsection{Pendekatan Struktural dan Pendekatan Operasional}
+Mitigasi petir di kilang dapat dilakukan melalui dua pendekatan. Pendekatan struktural diatur dalam seri IEC 62305, yang memuat prinsip umum perlindungan struktur beserta instalasi, isi, dan orang di dalamnya terhadap petir \autocite{iec62305_2024}. Sistem proteksi petir (\textit{Lightning Protection System} atau LPS) pada pendekatan ini bekerja dengan menangkap dan menyalurkan arus sambaran. Dengan begitu, LPS baru berperan ketika sambaran sudah terjadi. Hal yang sama berlaku pada \textit{Extended Mast Terminal} (EMT) yang diusulkan \textcite{denov2025review} untuk kilang di Indonesia. EMT memang dilengkapi \textit{lightning event counter} dan pita magnetik untuk mencatat jumlah sambaran beserta arus puncaknya. Namun, data tersebut dipakai untuk mengevaluasi kinerja proteksi, bukan untuk memberi peringatan kepada operator.
+
+Pendekatan operasional hadir untuk menutup kekurangan tersebut. Aktivitas petir di sekitar fasilitas dipantau lebih awal, lalu kegiatan berisiko seperti transfer fluida dihentikan sebelum badai mendekat. Langkah ini penting karena risiko terbesar muncul ketika badai bertepatan dengan transfer fluida. Pada saat itu, uap hidrokarbon sedang terlepas dan muatan elektrostatik sedang terbangkit \autocite{utama2019dampak}. Dari sisi sistem informasi, pendekatan operasional inilah yang membutuhkan dukungan data, aturan, dan antarmuka.
+
+\subsection{Standar IEC 62793 dan SOP Fasilitas}
+Standar IEC 62793 mengatur \textit{Thunderstorm Warning System} (TWS), yaitu sistem yang memanfaatkan informasi aktivitas listrik atmosfer secara \textit{real-time} untuk menjalankan langkah pencegahan bahaya petir \autocite{iec2020thunderstorm}. Standar ini membedakan area target, yaitu wilayah yang dilindungi, dari area sekitar dan area pemantauan yang dipakai untuk mengantisipasi ancaman. Standar ini juga mengatur mekanisme pemicuan dan pencabutan alarm. Pembagian area inilah yang menjadi dasar konsep radius bahaya pada penelitian ini. Fasilitas diposisikan sebagai pusat, sedangkan cincin di sekelilingnya menjadi zona dengan tingkat kewaspadaan yang berbeda. IEC 62793 juga menegaskan bahwa tindakan yang diambil berdasarkan informasi pemantauan menjadi tanggung jawab pengguna sistem.
+
+Di sektor migas, API RP 2003 membahas pencegahan penyalaan yang bersumber dari listrik statis, petir, dan arus liar \autocite{apirp2003}. Standar seperti ini bersifat umum. Setiap fasilitas kemudian menurunkannya ke dalam \textit{Standard Operating Procedure} (SOP) yang memuat radius bahaya dan instruksi operasional yang berlaku. Dari sudut pandang sistem informasi, SOP adalah sumber parameter yang harus diterjemahkan menjadi aturan yang dapat dijalankan oleh sistem. Cara penerjemahan ini sangat menentukan kualitas peringatan. Di Savannah River Site, misalnya, pekerja baru menerima peringatan setelah tiga sambaran terkonfirmasi terjadi di dalam batas lokasi beserta area penyangganya \autocite{bagby2022}. Aturan seperti ini mudah dijalankan, tetapi membuat peringatan baru muncul ketika ancaman sudah dekat.
+
+Tabel \ref{tab:parameter-sop} merangkum parameter minimal yang perlu diperoleh dari SOP agar sistem peringatan berjenjang dapat dibangun. Sesuai batasan masalah pada Bab I, nilai setiap parameter mengikuti SOP fasilitas dan tidak ditetapkan oleh penelitian ini.
+
+\input{tables/bab2-parameter-sop.tex}
+
+\subsection{Sumber Data: dari \textit{Flash to Bang} Manual ke Sensor THOR}
+Metode \textit{flash to bang} memperkirakan jarak sambaran dari selisih waktu antara kilat terlihat dan guruh terdengar. Prinsipnya, cahaya tiba hampir seketika, sedangkan bunyi merambat jauh lebih lambat \autocite{santis1989lightning}. Jika dijalankan secara manual, metode ini sepenuhnya bergantung pada pengamatan dan penilaian operator. \textcite{santis1989lightning} mencatat tiga kelemahan cara pengamatan seperti ini. Kriteria peringatannya subjektif, waktu peringatannya bisa tidak cukup untuk evakuasi, dan sambaran di dekat lokasi dapat terjadi tanpa tanda yang sempat teramati.
+
+Sensor THOR menjalankan prinsip yang sama secara otomatis. Kamera 360° berbasis \textit{AI vision} mencatat waktu kilatan, mikrofon luar ruang mencatat waktu datangnya guruh, lalu unit \textit{edge processing} menghitung jarak sambaran. IMU/kompas menentukan arah kilatan relatif terhadap sensor, sedangkan GPS menentukan posisi sensor. Hasilnya, setiap kejadian sambaran menghasilkan satu rekaman data berisi waktu kejadian, jarak, arah, dan posisi sensor. Rekaman inilah yang menjadi masukan sistem informasi pada penelitian ini. Proses deteksi dan pengukuran di dalam sensor berada di luar cakupan penelitian.
+
+\subsection{Celah yang Diisi oleh Sistem Informasi}
+Dari uraian di atas terlihat bahwa solusi yang tersedia belum menjawab kebutuhan keputusan \textit{Stop}/\textit{Start} secara terpadu. LPS dan EMT bekerja setelah sambaran terjadi. Standar dan SOP menetapkan apa yang harus dilakukan, tetapi tidak menyediakan alat untuk menjalankannya secara konsisten. Sensor THOR sudah menyediakan data yang spesifik untuk lokasi fasilitas. Namun, keluarannya masih berupa rekaman per kejadian, tanpa \textit{dashboard}, peringatan berjenjang, notifikasi, maupun pencatatan keputusan. Celah inilah yang diisi oleh sistem informasi pada penelitian ini. Konsep yang mendasarinya dibahas pada subbab berikutnya.
+
+% =====================================================================
+\section{\textit{Early Warning System} dan Sistem Pendukung Keputusan}
+\label{sec:ews-dss}
+
+\subsection{Konsep dan Kinerja \textit{Early Warning System}}
+\textit{Early Warning System} (EWS) adalah sistem yang menyediakan informasi peringatan tepat waktu agar pihak yang terancam dapat bertindak sebelum bahaya terjadi. Inisiatif \textit{Early Warnings for All} menetapkan empat pilar EWS \autocite{wmo2022}. Keempat pilar itu adalah pengetahuan risiko bencana, deteksi dan pemantauan bahaya, diseminasi dan komunikasi peringatan, serta kesiapsiagaan dan kemampuan respons. Keempatnya harus berjalan bersama. Peringatan yang akurat tidak ada gunanya jika tidak sampai kepada pihak yang harus bertindak, atau jika pihak tersebut tidak tahu tindakan apa yang harus diambil. Tabel \ref{tab:pilar-ews} memetakan keempat pilar tersebut ke dalam konteks penelitian ini.
+
+\input{tables/bab2-pilar-ews.tex}
+
+Kinerja sistem peringatan petir umumnya dinilai melalui \textit{lead time} dan tingkat \textit{false alarm}. \textit{Lead time} adalah selisih waktu antara peringatan pertama dan sambaran di area target. \textcite{hoang2025} melaporkan \textit{lead time} rata-rata 15 menit, dengan tingkat deteksi 82,22\% dan \textit{false alarm} 8,26\%. \textcite{bagby2022} mencatat \textit{false alarm} sebesar 23\% dan 34\% pada dua tahun pengamatan. Metrik-metrik tersebut mengukur lapisan deteksi, yaitu sensor beserta metode peringatannya.
+
+Pada penelitian ini, akurasi data THOR diasumsikan sesuai spesifikasi perangkat. Karena itu, evaluasi diarahkan pada lapisan sistem informasi. Ada lima aspek yang dinilai, yaitu kecepatan data tampil, ketepatan pemetaan posisi, kesesuaian status dengan aturan SOP, tersampaikannya notifikasi, dan kelengkapan catatan. Kelima aspek ini sesuai dengan kriteria penerimaan $H_1$ pada Bab I.
+
+\subsection{Sistem Pendukung Keputusan}
+Sistem pendukung keputusan (\textit{Decision Support System} atau DSS) adalah sistem interaktif berbasis komputer yang membantu pengambil keputusan menyelesaikan masalah semi-terstruktur maupun tidak terstruktur. Untuk itu, DSS memanfaatkan data dan model \autocite{atif2025rethinking}. Komponen utamanya meliputi manajemen data, manajemen model, subsistem berbasis pengetahuan yang memuat aturan dan praktik terbaik, basis pengetahuan organisasi seperti kebijakan dan pedoman, serta antarmuka pengguna yang umumnya berbentuk \textit{dashboard}. Pada tahap pelaksanaan keputusan, DSS membantu pengguna melalui \textit{dashboard}, pemantauan \textit{real-time}, dan peringatan ketika kondisi menyimpang dari rencana \autocite{atif2025rethinking}.
+
+Pada penelitian ini, komponen tersebut dipetakan sebagai berikut.
 \begin{enumerate}
-  \item Landasan teori yang diperoleh dari literatur yang akan digunakan untuk menyelesaikan persoalan TA;
-  \item Pengetahuan tentang kasus yang akan dikaji; dan
-  \item Penelitian atau solusi terkait untuk mengetahui posisi persoalan dan berbagai solusi yang memungkinkan untuk diterapkan berdasarkan hasil studi literatur ini.
+    \item Manajemen data menyimpan rekaman kejadian sambaran dari THOR serta riwayat status dan keputusan.
+    \item Manajemen model mengolah rekaman THOR menjadi posisi sambaran dan jaraknya terhadap fasilitas.
+    \item Basis pengetahuan organisasi berisi parameter SOP fasilitas.
+    \item Subsistem berbasis pengetahuan berupa basis aturan yang menerjemahkan parameter SOP menjadi status peringatan.
+    \item Antarmuka pengguna berupa \textit{dashboard} dengan peta radius bahaya, status yang menonjol, dan notifikasi.
 \end{enumerate}
-Jadi, studi literatur ini bukan sekadar rangkuman dari berbagai sumber referensi, tetapi harus diolah dan disajikan secara sistematis sehingga dapat memberikan gambaran yang jelas tentang landasan teori dan penelitian-penelitian terdahulu yang relevan dengan topik tugas akhir.
+Sesuai batasan masalah pada Bab I, keputusan akhir \textit{Stop}/\textit{Start} tetap berada pada operator K3.
 
-Penulisan studi literatur yang baik dimulai dari penjelasan tentang kasus yang akan dikaji, kemudian diikuti dengan penjelasan tentang teori-teori yang relevan, dan diakhiri dengan tinjauan terhadap penelitian-penelitian terdahulu yang berkaitan dengan topik tugas akhir.
-Misalnya, jika topik tugas akhir adalah tentang masalah klasifikasi biji kopi berdasarkan citra kopi, 
-penulis dapat memulai dengan menjelaskan terlebih dahulu tentang karakteristik biji kopi, masalah dalam melakukan klasifikasi biji kopi, 
-kemudian menjelaskan tentang berbagai metode berbasis komputer yang dapat digunakan untuk mengklasifikasikan biji kopi berdasarkan citranya, 
-metode terbaik yang memungkinkan untuk diterapkan, teori-teori dasar tentang metode tersebut, dan diakhiri dengan tinjauan terhadap penelitian-penelitian terdahulu yang menggunakan metode untuk klasifikasi citra.
+\subsection{Sistem Berbasis Aturan untuk Klasifikasi Peringatan}
+Metode \textit{rule-based} mengambil keputusan dengan membandingkan data masukan terhadap aturan berbentuk IF-THEN yang sudah ditetapkan, lalu menghasilkan keluaran sesuai kondisi yang terpenuhi \autocite{wicaksana2026}. Pada EWS banjir, metode ini menggabungkan data tinggi air dan kondisi hujan untuk menghasilkan status Aman, Waspada, dan Bahaya. Pengujiannya dilakukan dengan membandingkan status keluaran sistem dengan status yang seharusnya menurut aturan pada setiap skenario. Hasilnya, seluruh skenario menghasilkan status yang sesuai \autocite{wicaksana2026}.
 
-Dalam studi literatur, biasanya banyak penjelasan tentang teori-teori yang disertai dengan rumus atau persamaan matematika, gambar, tabel, algoritma, pseudocode, atau kode program.
-Oleh karena itu, pada subbab berikut akan dijelaskan beberapa hal teknis terkait format penulisan dokumen tugas akhir.
+Sistem berbasis aturan memiliki dua sifat yang penting bagi keputusan keselamatan. Pertama, sistem ini deterministik, artinya masukan yang sama selalu menghasilkan keluaran yang sama. Dengan begitu, status peringatan tidak bergantung pada penilaian subjektif. Kedua, setiap keluaran dapat ditelusuri ke aturan yang memicunya, sehingga setiap status dapat dijelaskan kembali dengan merujuk pada parameter SOP.
 
-\section{Format Penulisan Gambar, Tabel, Rumus, dan Kode Program}
-Berikut adalah beberapa contoh penulisan gambar, tabel, rumus, dan kode program yang sesuai dengan format penulisan tugas akhir.
-\subsection{Penulisan Gambar}
-Contoh gambar dapat dilihat pada Gambar \ref{fig:jaringan} dan Gambar \ref{fig:jaringan2}.
-Secara vertikal, gambar biasanya diletakkan di bagian atas halaman (\textit{top}) atau di bagian bawah halaman (\textit{bottom}).
-Gambar tidak harus diletakkan tepat di tempat gambar tersebut disebutkan pertama kali dalam teks,
-tetapi dapat diletakkan di halaman berikutnya jika tidak muat di halaman yang sama. Pada contoh ini, kedua gambar diletakkan di bagian atas halaman 
-menggunakan opsi \texttt{[t]} pada lingkungan \texttt{figure}, namun pada halaman yang berbeda, meskipun disebutkan di halaman yang sama akibat ruang yang terbatas. 
-
-Penyebutan judul gambar dalam teks menggunakan perintah \texttt{ref}, misalnya Gambar \texttt{\\ref\{fig:jaringan\}}.
-Gunakan huruf kapital pada kata "Gambar" saat menyebutkan gambar dalam teks.
-
-\begin{figure}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \caption{Contoh peletakan gambar di bagian atas halaman} 
-	\label{fig:jaringan}
-    	\includegraphics[width=0.7\textwidth]{images/gambar1.png}
-\end{figure}
-
-Gambar, grafik, atau ilustrasi harus memiliki keterangan atau judul (\textit{caption}) yang menjelaskan isi gambar tersebut. 
-Secara horisontal, gambar dan judulnya diposisikan di tengah. Nomor gambar tidak diakhiri tanda baca.
-Judul gambar diletakkan di bawah gambar dan ditulis dengan huruf kecil kecuali huruf pertama pada kalimat judul. 
-Kalimat judul yang panjang dapat ditulis dalam beberapa baris seperti pada Gambar \ref{fig:jaringan2}.
-
-Ukuran gambar yang ditampilkan dapat diatur dengan mengubah nilai \textit{width} dalam sintaks \textit{includegraphics}. 
-Gambar \ref{fig:jaringan} memiliki lebar 70\% dari lebar teks, sedangkan Gambar \ref{fig:jaringan2} memiliki lebar 90\% dari lebar teks.
-
-
-\begin{figure}[t]
-  
-  \includegraphics[width=0.9\textwidth]{images/gambar1.png}
-  
-  \caption{Contoh peletakan gambar dengan judul yang panjang sehingga ditulis dalam beberapa baris dengan menggunakan gambar yang sama dengan Gambar~\ref{fig:jaringan} dengan hanya memodifikasi ukuran gambarnya saja} 
-	\label{fig:jaringan2} 
-    	
-\end{figure}
-
-Pastikan gambar yang digunakan memiliki resolusi yang cukup tinggi agar tidak pecah atau buram saat dicetak. 
-Gambar umumnya tidak tajam dan tulisan tidak jelas atau kabur jika gambar tersebut:
-\begin{enumerate}[a.]
-  \item diperoleh dari hasil cropping pada suatu halaman buku atau situs web;
-  \item hasil pembesaran gambar yang gambar aslinya sebenarnya berukuran kecil; atau
-  \item disimpan dalam resolusi kecil
+Pada peringatan petir, aturan disusun dari dua besaran, yaitu jarak sambaran terdekat terhadap fasilitas dan waktu sejak sambaran terakhir di dalam radius waspada. Aturan tersebut bekerja sebagai berikut.
+\begin{enumerate}
+    \item Sambaran di dalam radius alarm menghasilkan status Alarm dengan instruksi \textit{Stop}.
+    \item Sambaran di antara radius alarm dan radius waspada menghasilkan status Waspada.
+    \item Status kembali ke \textit{All Clear} setelah waktu tunggu berlalu tanpa sambaran di dalam radius waspada.
 \end{enumerate}
-Ketidakjelasan gambar ini dapat dilihat pada garis-garis diagram yang tidak tegas dan tulisan-tulisan dalam gambar yang tampak kabur dan kurang jelas terbaca.
+Aturan waktu tunggu mencegah status berganti-ganti ketika sambaran muncul secara terputus-putus. Pola berjenjang seperti ini juga direncanakan \textcite{bagby2022} untuk fasilitas industri. Peringatan tingkat pertama berupa pengumuman risiko ketika ambang medan listrik terlampaui, sedangkan tingkat kedua berupa pengumuman ancaman setelah satu sambaran terkonfirmasi di sekitar lokasi. Jumlah tingkat dan nama status pada penelitian ini akan disesuaikan dengan SOP fasilitas.
 
-Untuk mendapatkan gambar yang tidak kabur (\textit{blur}), langkah-langkah berikut dapat digunakan:
-\begin{enumerate}[(a)]
-\item Hindari \textit{screenshot}. Gambar yang didapat di suatu pustaka atau referensi sebaiknya digambar ulang (tidak perlu sama persis), misalnya menggunakan PowerPoint, Canva, Figma, draw.io, atau yang lainnya.
-\item Jika diagram atau ilustrasi digambar menggunakan draw.io, saat gambar disimpan ke format PNG atau JPG (\textit{export as}), lakukan \textit{zoom} ke minimal 300\% (\textit{the default value is} 100\%). 
-\item Jika diagram digambar dengan menggunakan \texttt{PowerPoint} atau aplikasi yang mengolah gambar vektor lainnya, gambar dapat langsung disimpan asalkan resolusinya tinggi.
-\end{enumerate}
+% =====================================================================
+\section{Fitur Sistem Informasi pada \textit{Dashboard} EWS}
+\label{sec:fitur-dashboard}
+Subbab ini menguraikan fitur yang dibutuhkan \textit{dashboard} EWS berdasarkan literatur. Pembahasannya dimulai dari cara data diterima, lalu cara peringatan disampaikan, cara informasi disajikan, dan cara keputusan dicatat. Rangkuman seluruh fitur disajikan di akhir subbab.
 
-\subsection{Penulisan Tabel}
-Format penulisan tabel hampir sama dengan format penulisan gambar. Bedanya adalah judul tabel diletakkan di atas tabel, bukan di bawah tabel seperti pada gambar.
-Ada tabel yang bisa dimuat dalam satu halaman (tabel pendek) dan ada tabel panjang yang yang tidak muat dalam satu halaman. Kedua jenis tabel tersebut disusun dengan cara yang berbeda.
-Jika tabel sangat panjang, gunakan paket \textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya.
-Namun, jika tabel dapat dimuat dalam satu halaman, gunakan lingkungan \textit{table} biasa, tidak menggunakan \textit{longtable}.
-Usahakan tabel dapat ditulis dalam satu halaman, tidak terpotong ke halaman berikutnya, jika memungkinkan.
+\subsection{Penerimaan Data \textit{Real-Time}}
+Sistem peringatan dini hanya bermanfaat jika informasi sampai kepada pengambil keputusan dalam batas waktu tertentu. Ada dua pola umum pengiriman data dari \textit{server} ke antarmuka \textit{web}. Pada pola \textit{polling}, klien meminta data baru secara berkala, sehingga keterlambatan terburuknya setidaknya sama dengan selang waktu permintaan. Pada pola \textit{push}, \textit{server} langsung mengirim data kepada klien begitu data baru tersedia. Protokol WebSocket termasuk pola \textit{push}. Protokol ini menyediakan komunikasi dua arah melalui koneksi TCP yang tetap terbuka, tanpa perlu membuka banyak koneksi HTTP \autocite{fette2011websocket}. Pemilihan teknologi untuk penelitian ini akan dianalisis pada Bab III.
 
-\subsubsection{Penulisan Tabel Pendek}
-Contoh tabel pendek dapat dilihat pada Tabel \ref{tab:tabel1}, \ref{tab:tabel2}, dan \ref{tab:tabel3}. 
-Pada kedua table ini, tabel dan judulnya diposisikan di tengah secara horisontal dan 
-judul tabel diletakkan di atas tabel. Secara vertikal, tabel sebaiknya diletakkan di bagian atas atau bawah halaman.
+Penelitian terdahulu menunjukkan bahwa pola pengiriman data sangat menentukan kecepatan peringatan. \textcite{wandi2023} mencatat rata-rata waktu tunda notifikasi 0,561 detik pada EWS banjir yang memakai protokol MQTT. Sementara itu, \textcite{nugraha2025} mencatat waktu tunda 2 hingga 4 detik pada prototipe peringatan zona petir.
 
-Penyebutan judul tabel dalam teks menggunakan perintah \texttt{ref}, misalnya Tabel \ref{tab:tabel1}.
-Gunakan huruf kapital pada kata "Tabel" saat menyebutkan tabel dalam teks.
+Untuk keperluan evaluasi, latensi didefinisikan sebagai selisih antara waktu data diterima sistem dan waktu posisi serta status sambaran tampil di \textit{dashboard}. Batas satu detik dipakai karena merupakan batas waktu respons yang masih menjaga alur pikir pengguna tetap tidak terputus \autocite{nielsen1993}. Batas ini berlaku untuk setiap kejadian, bukan untuk rata-rata, karena satu keterlambatan saja sudah berisiko dalam konteks keselamatan.
 
-Tabel \ref{tab:tabel1} menggunakan paket \textit{tabularx} untuk mengatur lebar kolom secara fleksibel. 
-Selain itu, tabel ini juga menggunakan \textit{threeparttable} untuk menambahkan catatan kaki pada tabel 
-dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.
-Catatan kaki pada tabel ini menggunakan perintah \texttt{tablenotes} yang disediakan oleh paket \textit{threeparttable}.
-Catatan kaki pada tabel ini menggunakan perintah \texttt{\textbackslash footnotemark} dan \texttt{\textbackslash footnotetext} untuk menambahkan catatan kaki pada tabel.
+\subsection{Notifikasi Peringatan}
+\textit{Dashboard} hanya efektif jika operator sedang melihatnya. Karena itu, peringatan juga perlu disampaikan secara aktif melalui notifikasi. \textcite{wicaksana2026} menunjukkan bahwa notifikasi membuat pengguna tetap menerima peringatan meskipun tidak sedang membuka \textit{dashboard}. Pada sistem tersebut, notifikasi hanya dikirim ketika status berubah ke Waspada atau Bahaya, sehingga pengguna tidak menerima pesan yang sama berulang kali. \textcite{wandi2023} menyampaikan peringatan melalui \textit{chatbot}. \textcite{nugraha2025} mengirim notifikasi ke \textit{smartphone} ketika pengguna memasuki zona berbahaya.
 
-Tabel \ref{tab:tabel2} menggunakan format standar \texttt{| l | c | r |}. 
-Tabel \ref{tab:tabel3} menggunakan lebar kolom tetap (\textit{fixed width}) menggunakan \texttt{p\{width\}}.
+Kebutuhan ini sejalan dengan pedoman OSHA dan NOAA yang meminta protokol keselamatan petir mengatur cara peringatan disampaikan kepada pekerja \autocite{osha2021lightning}. Temuan wawancara pada Bab I juga menunjukkan hal yang sama. Sistem deteksi petir yang hanya menampilkan data tanpa notifikasi cenderung baru dimanfaatkan setelah gangguan terjadi. Pada penelitian ini, isi notifikasi memuat status peringatan, jarak sambaran terhadap fasilitas, dan instruksi operasional yang berlaku.
 
-\begin{table} 
-  \centering
-    \begin{threeparttable}[t] % threeparttable agar bisa menambahkan catatan kaki pada tabel
-    \caption{Contoh tabel yang menggunakan \texttt{tabularx} untuk mengatur lebar kolom secara fleksibel. 
-    Selain itu, tabel ini juga menggunakan \texttt{threeparttable} untuk menambahkan catatan kaki pada tabel 
-    dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.}
-    \label{tab:tabel1}
-    \begin{tabularx}{0.6\textwidth}{| c | X| l | r @{}|} % @{} removes extra space at edges, X makes the column flexible width
-	    \hline
-	    No & Nama 	& Satuan 		& Harga \\
-	    \hline
-	    1 & Buku 	& Exemplar	& 25000 \\
-	    2 & Komputer	& Unit		& 2500000 \\
-	    3 & Pensil	& Buah		& 118900 \\
-	    \hline
-	  \end{tabularx} 
-    \begin{tablenotes}
-      \footnotesize
-      \item \footnotemark[1]Tabel harga berdasarkan data tahun 2023.
-      \item \footnotemark[2]Sumber: \url{https://www.example.com}
-    \end{tablenotes}
-  \end{threeparttable}
-\end{table}
+\subsection{\textit{Dashboard} dan Visualisasi Spasial}
+\textit{Dashboard} adalah antarmuka yang menyajikan informasi penting secara ringkas agar dapat dipantau sekilas. \textcite{bach2023} meninjau 144 \textit{dashboard} dan merumuskan delapan kelompok pola desain. Pola ini dapat dijadikan acuan untuk menentukan tata letak, jenis informasi, dan interaksi. Bagi operator yang harus bertindak dalam situasi kritis, \textit{dashboard} juga perlu mendukung kesadaran situasional (\textit{situation awareness} atau SA). SA adalah proses ketika informasi dipersepsi, dipahami, lalu dipakai untuk memproyeksikan kejadian yang mungkin terjadi \autocite{gooris2022}.
 
+Ketiga tahap SA berlaku langsung pada penelitian ini. Pada tahap persepsi, operator melihat titik sambaran di peta. Pada tahap pemahaman, operator memahami posisi sambaran terhadap radius bahaya beserta status yang dihasilkan. Pada tahap proyeksi, operator menilai dari rangkaian sambaran apakah badai sedang mendekat atau menjauh.
 
+\textcite{gooris2022} juga menemukan beberapa hambatan SA di ruang kendali sistem tenaga listrik. Dua di antaranya adalah penonjolan elemen yang tidak tepat (\textit{misplaced salience}) dan kelebihan data (\textit{data overload}). Implikasinya, status peringatan harus menjadi elemen yang paling menonjol, sedangkan informasi pendukung tidak boleh mengalihkan perhatian dari status tersebut.
 
+Visualisasi spasial menampilkan titik sambaran serta lingkaran radius alarm dan radius waspada di sekitar titik acuan fasilitas pada peta. Posisi sambaran diturunkan dari jarak dan arah yang dilaporkan THOR terhadap posisi sensor. Rincian pengolahannya dibahas pada Bab IV. Selain peta, \textit{dashboard} perlu menampilkan riwayat sambaran dan status dalam bentuk tabel atau grafik. Contohnya adalah \textit{dashboard} EWS banjir yang menampilkan grafik histori dan tabel riwayat pembacaan \autocite{wicaksana2026}.
 
-\begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \caption{Tabel yang menggunakan format standar \texttt{| l | c | r |}}
-  \label{tab:tabel2}
-	\begin{tabular}{ | l | c | r | }
-	\hline
-	Nama 	& Satuan 		& Harga \\
-	\hline
-	Buku 	& Exemplar	& 25000 \\
-	Komputer	& Unit		& 2500000 \\
-	Pensil	& Buah		& 118900 \\
-	\hline
-	\end{tabular}
-\end{table}
+\subsection{Pencatatan Riwayat dan Jejak Audit}
+Auditabilitas adalah kebutuhan nonfungsional berupa kemampuan sistem menyediakan catatan yang lengkap dan akurat atas seluruh aktivitas dan transaksi di dalamnya. Tujuannya adalah menjamin akuntabilitas, transparansi, dan integritas operasi sistem \autocite{ec2023auditability}. Untuk memenuhi kebutuhan ini, sistem perlu mencatat setiap perubahan data, termasuk pihak yang mengubah, waktu perubahan, serta nilai lama dan nilai barunya.
 
+Kebutuhan ini menjawab masalah dokumentasi keputusan yang diuraikan pada Bab I. Tanpa catatan, sulit ditelusuri apa penyebab keterlambatan penghentian operasi atau \textit{shutdown} yang ternyata tidak perlu. Penyebabnya bisa berasal dari data, dari aturan, atau dari keputusan operator. Tabel \ref{tab:jenis-catatan} merangkum jenis catatan minimal yang perlu disimpan sistem. Atribut waktu diterima sistem pada catatan kejadian sambaran sekaligus menjadi dasar pengukuran latensi.
 
-\begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \centering
-  \caption{Tabel yang lebar kolomnya dibuat tetap}
-  \label{tbl:tabel3}
-	\begin{tabular}{  p{0.2\textwidth} | p{0.2\textwidth} | p{0.2\textwidth}  }
-	\hline
-	\textbf{Nama} 	& \textbf{Satuan} 		& \textbf{Harga} \\
-	\hline
-	Buku 	& Exemplar	& 25000 \\
-	\emph{Komputer}	& Unit		& 2500000 \\
-	Pensil	& Buah		& 118900 \\
-	\hline
-	\end{tabular}
-\end{table}
+\input{tables/bab2-jenis-catatan.tex}
 
-% -- Example of importing table from external file --
-\subsubsection{Mengimpor Tabel dari Berkas Eksternal}
+\subsection{Rangkuman Kebutuhan Fitur}
+Berdasarkan uraian pada Subbab \ref{sec:ancaman-petir} hingga \ref{sec:fitur-dashboard}, Tabel \ref{tab:kebutuhan-fitur} merangkum fitur yang dibutuhkan \textit{dashboard} EWS beserta dasar literaturnya. Rangkuman ini menjadi titik awal analisis kebutuhan pada Bab III.
 
-Untuk kerapian penulisan, tabel tidak harus ditulis di dokumen utama. Sebagai contoh, Tabel \ref{tab:tabel4} diimpor dari berkas eksternal \texttt{table/tabel1.tex} menggunakan perintah \texttt{input}. 
-Dengan demikian, jika tabel tersebut perlu diubah, cukup mengubah pada berkas eksternal tersebut tanpa perlu mengubah pada berkas dokumen utama ini.
+\input{tables/bab2-kebutuhan-fitur.tex}
 
-\input tables/tabel1.tex
+% =====================================================================
+\section{Landasan Metodologi}
+\label{sec:landasan-metodologi}
 
+\subsection{\textit{Design Science Research Methodology}}
+\textit{Design Science Research Methodology} (DSRM) adalah kerangka penelitian sistem informasi yang berfokus pada perancangan dan evaluasi artefak sebagai solusi atas masalah praktis \autocite{peffers2007design}. Berbeda dari penelitian deskriptif, kontribusi utama DSRM berupa artefak yang dibangun dan dievaluasi, bukan sekadar pengamatan atas suatu fenomena. Model DSRM terdiri atas enam aktivitas, yaitu \textit{Problem Identification and Motivation}, \textit{Objectives for a Solution}, \textit{Artifact Design and Development}, \textit{Demonstration}, \textit{Evaluation}, dan \textit{Communication} \autocite{peffers2007design}. Pendekatan ini masih dipakai pada penelitian sistem informasi terkini, misalnya untuk membangun artefak pengukuran tingkat kematangan transformasi digital \autocite{haryanti2024}.
 
-% -- Example of long table --
-\subsubsection{Tabel yang Sangat Panjang}
-Jika tabel terlalu panjang sehingga tidak muat dalam satu halaman, gunakan paket 
-\textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya, 
-seperti pada Tabel \ref{tab:long}. 
+DSRM dipilih karena keluaran utama penelitian ini adalah artefak berupa rancangan \textit{dashboard} EWS, bukan teori baru. Masalah yang diangkat pun bersifat praktis, yaitu keputusan \textit{Stop}/\textit{Start} yang belum objektif. Pemetaan keenam aktivitas DSRM ke dalam tahapan penelitian telah diuraikan pada Bab I.
 
-\input tables/longtable1.tex
+\subsection{Model \textit{Waterfall}}
+\textcite{sommerville2011software} dan \textcite{budiyanto2026} menggambarkan model \textit{Waterfall} sebagai rangkaian tahapan yang berurutan. Setiap tahap baru dimulai setelah tahap sebelumnya selesai. Tahapannya meliputi analisis kebutuhan, desain sistem, implementasi, pengujian, dan pemeliharaan. Kelebihan model ini terletak pada kejelasan tahapan dan dokumentasi di setiap fase. Kelemahannya, model ini kurang fleksibel terhadap perubahan kebutuhan setelah suatu tahap selesai. Karena itu, \textit{Waterfall} lebih cocok untuk proyek dengan kebutuhan yang jelas dan relatif stabil \autocite{budiyanto2026}.
 
-\subsection{Penulisan Rumus atau Persamaan Matematika Menggunakan {\LaTeX} dan Penomorannya}
-Contoh rumus matematika dapat ditulis seperti pada Persamaan \ref{eq:contoh1} di bawah ini. 
-Penomoran persamaan diletakkan di sebelah kanan, dan rumus ditulis dalam mode \textit{display math}.
-\begin{equation}
-E = mc^2
-\label{eq:contoh1}
-\end{equation}
-\eqcaption{Persamaan Pertama}
+Karakteristik tersebut sesuai dengan penelitian ini karena dua alasan. Pertama, kebutuhan sistem diturunkan dari sumber yang relatif tetap, yaitu parameter SOP dan struktur data keluaran THOR. Kedua, dokumentasi di setiap fase mendukung ketertelusuran antara kebutuhan, rancangan, dan hasil pengujian. Karena DSRM tidak merinci tahapan rekayasa perangkat lunak, \textit{Waterfall} ditempatkan di dalam aktivitas \textit{Artifact Design and Development}.
 
-Contoh lain penulisan rumus matematika yang lebih kompleks dapat ditulis seperti pada Persamaan \ref{eq:rumus2}.
+\subsection{Pemodelan dan Pengujian Sistem}
+Pada tahap perancangan, penelitian ini memakai tiga notasi pemodelan. \textit{Business Process Model and Notation} (BPMN) adalah notasi grafis standar untuk memodelkan proses bisnis. Elemen utamanya berupa \textit{event}, \textit{activity}, \textit{gateway}, serta \textit{pool} dan \textit{lane} yang memisahkan peran setiap partisipan \autocite{omg2014bpmn}. BPMN dipakai untuk memodelkan alur mulai dari diterimanya data sambaran hingga keputusan \textit{Stop}/\textit{Start}. \textit{Use Case Diagram} UML dipakai untuk menggambarkan interaksi antara pengguna dan sistem. \textit{Entity Relationship Diagram} (ERD) dipakai untuk menggambarkan entitas data beserta relasinya \autocite{budiyanto2026}. Entitas utama pada penelitian ini dapat diturunkan dari jenis catatan pada Tabel \ref{tab:jenis-catatan}.
 
-\begin{align}
-f(x) &= ax^2 + bx + c \\
-f'(x) &= \frac{d}{dx}(ax^2 + bx + c) \notag \\ % tidak menampilkan nomor pada baris ini
-      &= 2ax + b \label{eq:rumus2}
-\end{align}
-\eqcaption{Persamaan Kedua}
+Pengujian fungsional dilakukan dengan \textit{black-box testing}, yaitu pengujian berdasarkan spesifikasi perangkat lunak dengan meninjau masukan dan keluaran tanpa memeriksa struktur internal program \autocite{wulandari2022}. Teknik \textit{equivalence partitioning} mengelompokkan masukan yang diperlakukan sama oleh sistem, sehingga jumlah kasus uji dapat dikurangi \autocite{wulandari2022}. Pada logika peringatan, partisi terbentuk secara alami oleh radius SOP. Ada tiga partisi, yaitu sambaran di dalam radius alarm, sambaran di antara radius alarm dan radius waspada, serta sambaran di luar radius waspada. Nilai yang tepat berada di batas radius perlu diuji secara khusus karena kesalahan operator perbandingan paling mudah terjadi di sana.
 
-Jika rumus terlalu panjang untuk ditulis dalam satu baris, gunakan lingkungan \textit{multline} seperti pada Persamaan \ref{eq:rumus3} di bawah ini.
-\begin{multline} 
-y = a_0 + a_1x + a_2x^2 + a_3x^3 + a_4x^4 + a_5x^5 + a_6x^6 + a_7x^7 \\
-    + a_8x^8 + a_9x^9 + a_{10}x^{10} \label{eq:rumus3}
-\end{multline}
-\eqcaption{Persamaan Ketiga}
+Setiap kasus uji membandingkan status keluaran sistem dengan status yang seharusnya menurut aturan SOP. Selain itu, setiap kasus uji juga memeriksa apakah notifikasi terkirim dan catatannya tersimpan. Latensi diukur secara terpisah dengan mencatat waktu data diterima dan waktu data tampil di \textit{dashboard} untuk setiap kejadian uji.
 
-Jika ada penurunan rumus yang terdiri dari beberapa baris, namun tidak memerlukan penomoran pada setiap baris, gunakan lingkungan \textit{align*}, misalnya:
+% =====================================================================
+\section{Tinjauan Penelitian Relevan}
+\label{sec:penelitian-relevan}
 
-\begin{align*} 
-S &= \sum_{i=1}^{n} i^2 \\
-  &= 1^2 + 2^2 + 3^2 + \cdots + n^2 \\
-  &= \frac{n(n + 1)(2n + 1)}{6}
-\intertext{Contoh lainnya adalah rumus untuk mencari nilai rata-rata fungsi $f(x)$ pada interval $[p, q]$:}
-\bar{f} &= \frac{1}{q - p} \int_{p}^{q} f(x) \, dx \\
-        &= \frac{1}{q - p} \int_{p}^{q} (ax^2 + bx + c) \, dx \\
-        &= \frac{1}{q - p} \left[ \frac{a}{3}x^3 + \frac{b}{2}x^2 + cx \right]_p^q \\
-        &= \frac{a(q^3 - p^3)}{3(q - p)} + \frac{b(q^2 - p^2)}{2(q - p)} + c \label{eq:rumus4}
-\end{align*}
+\subsection{Wandi dan Ashari (2023): EWS Banjir Berbasis IoT}
+\textcite{wandi2023} mengembangkan EWS banjir berbasis \textit{Internet of Things} yang memantau ketinggian air dan curah hujan secara \textit{real-time} menggunakan protokol MQTT. Ketika ketinggian air dan curah hujan mencapai batas tertentu, sistem mengirim peringatan kepada warga sekitar melalui \textit{chatbot} Telegram. Sistem ini memiliki tiga jenis peringatan, menampilkan hasil pemantauan melalui \textit{dashboard}, dan menyimpan data sensor di basis data \textit{cloud}. Hasil evaluasi menunjukkan bahwa sistem bekerja dengan baik dalam memberikan peringatan dini, dengan rata-rata waktu tunda notifikasi 0,561 detik. Pemantauan pada penelitian ini dilakukan di satu titik lokasi, dan peringatannya ditujukan kepada warga.
 
+\subsection{Wan dkk. (2023): Model Peringatan Petir untuk Jaringan Distribusi}
+\textcite{wan2023} menyusun model peringatan petir untuk saluran jaringan distribusi listrik di wilayah Nanchang. Model ini menganalisis beberapa faktor meteorologi, seperti kuat medan listrik atmosfer dan intensitas gema radar. Ambang setiap faktor kemudian digabung menjadi satu indeks ambang komprehensif, dengan bobot yang dihitung melalui metode entropi.
 
+Model ini diuji pada satu kejadian badai petir pada Juli 2022. Hasilnya, model mencapai tingkat keberhasilan 0,91, \textit{false alarm} 0,11, dan indeks keberhasilan kritis 0,80. Dibandingkan model berbasis satu faktor, \textit{false alarm} turun 6\% dan indeks keberhasilan naik 14\%. Fokus penelitian ini ada pada akurasi model, dan evaluasinya masih terbatas pada satu kejadian badai di satu wilayah.
 
-\subsection{Penulisan Kode Program, \textit{Script} atau \textit{Pseudocode}}
-Contoh penulisan kode program, \textit{script}, atau \textit{pseudocode} dapat dilihat seperti pada \textit{listing} \ref{lst:binary_iter}. 
-Gunakan paket \textit{listings} untuk menulis \textit{source code} dalam bahasa pemrograman tertentu. 
-Kode seperti ini disebut dengan istilah \textit{listing}. 
-Kode program, \textit{script}, atau \textit{pseudocode} yang relatif pendek dapat ditulis di dalam
-dokumen utama. Namun, jika kode programnya sangat panjang, sebaiknya ditulis di berkas terpisah dan diletakkan di lampiran.
+\subsection{Bagby dan Noble (2022): Prediksi Sambaran Petir di Savannah River Site}
+\textcite{bagby2022} mengkaji praktik peringatan petir di Savannah River Site dalam sebuah laporan teknis Savannah River National Laboratory. Pada praktik yang berjalan, pekerja baru menerima peringatan setelah tiga sambaran terkonfirmasi terjadi di sekitar lokasi. Kajian ini membandingkan data \textit{electric field mill} di lokasi dengan data sambaran dari National Lightning Detection Network dan Geostationary Lightning Mapper.
 
-\subsection{Penulisan Algoritma}
-Contoh penulisan algoritma dapat dilihat pada Algoritma \ref{alg:binary-search}. Ada beberapa paket yang dapat digunakan untuk menulis algoritma,
-misalnya \textit{algorithm2e}, \textit{algorithmic}, dan \textit{algpseudocode}. 
-Pada contoh ini digunakan paket \textit{algorithmic} untuk menulis algoritma. Setiap paket memiliki sintaks yang berbeda-beda.
-Oleh karena itu, pelajari dokumentasi paket yang digunakan untuk menulis algoritma.
+Dengan ambang 500 V/m, 95\% kejadian petir memiliki \textit{lead time} minimal 6 menit, dengan rata-rata 55,8 menit. Namun, \textit{false alarm} yang tercatat mencapai 23\% dan 34\% pada dua tahun pengamatan, dan penyebabnya belum dapat dipastikan. Penulis kemudian merencanakan peringatan dua tingkat. Tingkat pertama berupa pengumuman risiko ketika ambang terlampaui, sedangkan tingkat kedua berupa pengumuman ancaman setelah satu sambaran terkonfirmasi. Penulis juga menyarankan interval pengukuran yang lebih rapat dan penambahan alat ukur untuk menekan \textit{false alarm}.
 
+\subsection{Nugraha dkk. (2025): Alat Deteksi Zona Sambaran Petir}
+\textcite{nugraha2025} mengembangkan alat deteksi zona sambaran petir berbasis sensor GPS dan MPU untuk area terbuka. Metode \textit{rolling sphere} dipakai untuk menentukan batas zona aman dan zona bahaya di sekitar bangunan. Alat ini kemudian mengirim notifikasi ke \textit{smartphone} ketika pengguna memasuki zona merah.
 
-\input{listings/binary-search-python.tex}
+Pada uji coba terbatas dengan 10 skenario, notifikasi berhasil muncul pada 8 skenario (80\%). Waktu tunda notifikasinya 2 hingga 4 detik, dan galat posisi GPS sekitar 4 hingga 7 meter. Penulis menyebut prototipe ini masih berada pada tahap awal, sehingga waktu tunda dan akurasi posisinya masih perlu ditingkatkan. Zona bahaya pada penelitian ini bersifat statis karena ditentukan dari geometri bangunan.
 
+\subsection{Hoang dkk. (2025): Peringatan Petir \textit{Near-Real-Time} di Hanoi}
+\textcite{hoang2025} mengevaluasi sistem peringatan petir \textit{near-real-time} untuk wilayah dalam kota Hanoi. Instrumen yang dipakai adalah Strike Guard dan EFM-100C yang dipasang di Chuong My, dengan data tahun 2020 hingga 2024. Kualitas data deteksi dicek menggunakan data curah hujan dan lokasi petir dari badan meteorologi Vietnam.
 
-\input{algorithms/binary-search-alg.tex}
+Metode gabungan antara pengukuran medan listrik EFM-100C dan \textit{alert states} dari Strike Guard menghasilkan \textit{lead time} rata-rata 15 menit, tingkat deteksi 82,22\%, dan \textit{false alarm} 8,26\%. Penelitian ini juga menemukan bahwa petir di wilayah tersebut paling sering terjadi pada sore hari, dengan dua puncak pada Juni dan September. Fokus penelitiannya adalah evaluasi metode peringatan dan karakteristik aktivitas petir di satu lokasi.
 
+\subsection{Perbandingan Penelitian Terdahulu}
+Tabel \ref{tab:perbandingan} merangkum perbandingan kelima penelitian tersebut. Aspek yang dibandingkan adalah domain, sumber data, cara penentuan peringatan, cara penyajian dan penyampaian peringatan, penyimpanan data, serta hasil utama.
 
+\input{tables/bab2-perbandingan.tex}
 
+Dari tabel tersebut terlihat dua kelompok penelitian. Kelompok pertama terdiri atas penelitian di domain petir yang berbasis analisis data, yaitu \textcite{wan2023}, \textcite{bagby2022}, serta \textcite{hoang2025}. Kelompok ini berfokus pada akurasi peringatan dan melaporkan metrik deteksi seperti \textit{lead time} dan \textit{false alarm}. Kelompok kedua terdiri atas penelitian berbasis perangkat IoT, yaitu \textcite{wandi2023} serta \textcite{nugraha2025}. Kelompok ini lebih banyak membahas cara peringatan disampaikan kepada pengguna dan melaporkan waktu tunda notifikasi.
+
+\subsection{\textit{State of the Art}}
+Dari kelima penelitian tersebut, ada tiga pola yang dapat dicermati.
+
+Pertama, penelitian di domain petir umumnya berfokus pada metode deteksi dan kinerja peringatan berbasis ambang. \textcite{wan2023} dan \textcite{hoang2025} melaporkan metrik akurasi yang terukur, tetapi tidak membahas cara peringatan disajikan, disampaikan, atau dicatat.
+
+Kedua, penerapan di fasilitas industri masih memakai aturan peringatan yang sederhana dan baru mulai merencanakan peringatan berjenjang \autocite{bagby2022}. Sementara itu, prototipe peringatan petir di Indonesia masih berpusat pada perangkat keras dan notifikasi individu \autocite{nugraha2025}.
+
+Ketiga, pola sistem informasi yang lebih lengkap baru ditemukan di luar domain petir, yaitu pada EWS banjir \autocite{wandi2023}. Pola tersebut mencakup peringatan berjenjang, \textit{dashboard}, notifikasi, dan penyimpanan data.
+
+Ketiga pola ini menjadi dasar penentuan posisi penelitian yang dibahas pada Bab III.

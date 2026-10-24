@@ -56,7 +56,7 @@
 % --- Terjemahan istilah daftar pustaka ke Bahasa Indonesia ---
 \DefineBibliographyStrings{english}{
   and          = {dan},
-  andothers    = {dkk.},
+  andothers    = {dkk\adddot}, % \adddot agar koma APA tetap muncul: (Peffers dkk., 2007)
   editor       = {penyunting},
   editors      = {penyunting},
   translator   = {penerjemah},
@@ -74,7 +74,8 @@
   available    = {tersedia di},
   retrieved    = {diakses dari},
   from         = {dari},
-  with         = {dengan}
+  with         = {dengan},
+  techreport   = {laporan teknis}
 }
 
 % --- ubah format sitasi menjadi (Author Year) ---
