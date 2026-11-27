@@ -1,0 +1,17 @@
+\begin{table}[H]
+\caption{Alasan Penilaian Alternatif Platform} \label{tab:alasan-penilaian}
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.12\textwidth} >{\raggedright\arraybackslash}p{0.26\textwidth} >{\raggedright\arraybackslash}p{0.26\textwidth} >{\raggedright\arraybackslash}p{0.26\textwidth} @{}}
+\toprule
+\textbf{Parameter} & \textbf{\textit{Native}} & \textbf{PWA} & \textbf{Bot} \\
+\midrule
+K-01 & 5. Notifikasi melalui layanan bawaan sistem operasi diterima ketika aplikasi tertutup, baik di Android maupun iOS, tanpa langkah tambahan & 4. Notifikasi diterima ketika aplikasi tertutup di Android dan \textit{desktop}. Di iOS, aplikasi harus ditambahkan ke layar utama terlebih dahulu \autocite{webkit2023} & 3. Notifikasi hanya diterima apabila aplikasi pesan instan terpasang, akun terhubung ke bot, dan notifikasi aplikasi tersebut aktif \\
+K-02 & 5. Seluruh fungsi berada dalam satu aplikasi & 5. Notifikasi langsung membuka detail peringatan, rekomendasi, dan formulir tindak lanjut dalam aplikasi yang sama & 2. Peringatan diterima di bot, sedangkan tindak lanjut diisi di \textit{dashboard}. Keduanya hanya terhubung melalui tautan yang harus dibuka pengguna \\
+K-03 & 3. Seluruh fungsi tersedia, tetapi aplikasi harus dipasang pada setiap perangkat & 5. Seluruh fungsi dapat dibuka melalui \textit{browser} pada \textit{desktop} maupun ponsel tanpa toko aplikasi & 3. \textit{Dashboard} dirancang untuk ruang pemantauan, sedangkan notifikasi dirancang untuk ponsel, sehingga sebagian fungsi hanya nyaman digunakan di satu jenis perangkat \\
+K-04 & 2. Memerlukan beberapa basis kode atau kerangka lintas platform, ditambah akun pengembang dan distribusi toko aplikasi & 4. Satu basis kode, tetapi memerlukan komponen tambahan berupa \textit{service worker} dan pengelolaan langganan notifikasi & 5. Notifikasi dikirim dari \textit{server} yang sama melalui antarmuka bot tanpa \textit{service worker} maupun distribusi toko aplikasi \\
+K-05 & 3. Layanan notifikasi sistem operasi cukup membawa pemicu, sedangkan isi peringatan diambil dari \textit{server} sistem & 3. Pesan melewati layanan \textit{push} \textit{browser}, tetapi isinya dapat dibatasi pada pemicu dan rinciannya diambil dari \textit{server} sistem & 1. Isi peringatan tersimpan dan dikirim melalui platform pesan instan publik \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

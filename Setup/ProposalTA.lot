@@ -1,12 +1,36 @@
 \babel@toc {indonesian}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {II.1}{\ignorespaces Parameter SOP yang Dibutuhkan Sistem Peringatan Berjenjang}}{13}{table.caption.14}%
-\contentsline {table}{\numberline {II.2}{\ignorespaces Pemetaan Empat Pilar EWS ke dalam Konteks Penelitian}}{14}{table.caption.15}%
-\contentsline {table}{\numberline {II.3}{\ignorespaces Jenis Catatan Minimal pada \textit {Dashboard} EWS}}{19}{table.caption.16}%
-\contentsline {table}{\numberline {II.4}{\ignorespaces Kebutuhan Fitur \textit {Dashboard} EWS}}{19}{table.2.4}%
-\contentsline {table}{\numberline {II.5}{\ignorespaces Perbandingan Penelitian Terdahulu}}{24}{table.2.5}%
+\contentsline {table}{\numberline {II.1}{\ignorespaces Pemetaan Elemen EWS ke dalam Konteks Penelitian}}{16}{table.caption.8}%
+\contentsline {table}{\numberline {II.2}{\ignorespaces Rangkuman Aspek Sistem Informasi pada Aplikasi EWS}}{21}{table.2.2}%
+\contentsline {table}{\numberline {II.3}{\ignorespaces Perbandingan Penelitian Terkait}}{27}{table.2.3}%
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {III.1}{\ignorespaces Analisis Rantai Informasi Petir pada Kondisi Saat Ini}}{34}{table.caption.9}%
+\contentsline {table}{\numberline {III.2}{\ignorespaces Identifikasi Masalah Umum}}{38}{table.caption.11}%
+\contentsline {table}{\numberline {III.3}{\ignorespaces Daftar Kebutuhan Fungsional Sistem}}{39}{table.3.3}%
+\contentsline {table}{\numberline {III.4}{\ignorespaces Daftar Kebutuhan Nonfungsional Sistem}}{42}{table.3.4}%
+\contentsline {table}{\numberline {III.5}{\ignorespaces Penyaringan Metode Penentuan Peringatan}}{44}{table.caption.12}%
+\contentsline {table}{\numberline {III.6}{\ignorespaces Nilai Awal Parameter Peringatan}}{45}{table.caption.13}%
+\contentsline {table}{\numberline {III.7}{\ignorespaces Aturan Penentuan Status Lokasi}}{46}{table.caption.14}%
+\contentsline {table}{\numberline {III.8}{\ignorespaces Risiko \textit {False Alarm} dan \textit {Missed Alarm}}}{47}{table.3.8}%
+\contentsline {table}{\numberline {III.9}{\ignorespaces Bobot Parameter Penilaian Alternatif Platform}}{50}{table.caption.15}%
+\contentsline {table}{\numberline {III.10}{\ignorespaces Acuan Nilai Kriteria Penilaian}}{51}{table.3.10}%
+\contentsline {table}{\numberline {III.11}{\ignorespaces Hasil Penilaian Alternatif Platform dengan Matriks Keputusan Berbobot}}{52}{table.caption.16}%
+\contentsline {table}{\numberline {III.12}{\ignorespaces Alasan Penilaian Alternatif Platform}}{53}{table.caption.17}%
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {IV.1}{\ignorespaces Contoh Rekomendasi Tindakan untuk Setiap Status}}{62}{table.caption.19}%
+\contentsline {table}{\numberline {IV.2}{\ignorespaces Pemetaan Modul, Kebutuhan, dan Masalah}}{64}{table.caption.20}%
+\contentsline {table}{\numberline {IV.3}{\ignorespaces Perbandingan Kondisi Saat Ini dan Sistem yang Diusulkan}}{68}{table.4.3}%
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {V.1}{\ignorespaces Nilai Contoh Parameter untuk Pengujian}}{74}{table.caption.24}%
+\contentsline {table}{\numberline {V.2}{\ignorespaces Rencana Skenario Pengujian Fungsional}}{76}{table.5.2}%
+\contentsline {table}{\numberline {V.3}{\ignorespaces Rencana Pengujian Nonfungsional}}{78}{table.5.3}%
+\contentsline {table}{\numberline {V.4}{\ignorespaces Metrik Evaluasi}}{81}{table.5.4}%
+\contentsline {table}{\numberline {V.5}{\ignorespaces Kerangka Perbandingan Kondisi Saat Ini dan Kondisi Usulan}}{83}{table.caption.25}%
+\contentsline {table}{\numberline {V.6}{\ignorespaces Kerangka Analisis Pemenuhan Masalah}}{84}{table.caption.26}%
+\contentsline {table}{\numberline {V.7}{\ignorespaces Rincian Linimasa Pengerjaan}}{85}{table.5.7}%
+\contentsline {table}{\numberline {V.8}{\ignorespaces Analisis Risiko dan Mitigasi}}{86}{table.5.8}%
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{\ignorespaces Transkrip Wawancara dengan Narasumber PT PLN (Persero)}}{94}{table.1.A.1}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces Transkrip Wawancara dengan Narasumber PT Anaya Berkah Cemerlang}}{97}{table.1.A.2}%
+\contentsline {table}{\numberline {A.3}{\ignorespaces Keterkaitan Jawaban Kedua Narasumber}}{99}{table.1.A.3}%

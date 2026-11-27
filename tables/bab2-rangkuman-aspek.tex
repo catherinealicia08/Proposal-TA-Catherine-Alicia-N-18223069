@@ -1,0 +1,32 @@
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} c >{\raggedright\arraybackslash}p{0.20\textwidth} >{\raggedright\arraybackslash}p{0.43\textwidth} >{\raggedright\arraybackslash}p{0.27\textwidth} @{}}
+\caption{Rangkuman Aspek Sistem Informasi pada Aplikasi EWS} \label{tab:rangkuman-aspek} \\
+\toprule
+\textbf{No} & \textbf{Aspek} & \textbf{Implikasi bagi Sistem} & \textbf{Dasar} \\
+\midrule
+\endfirsthead
+
+\multicolumn{4}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Rangkuman Aspek Sistem Informasi pada Aplikasi EWS (lanjutan)}} \\
+\toprule
+\textbf{No} & \textbf{Aspek} & \textbf{Implikasi bagi Sistem} & \textbf{Dasar} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+1 & Penerimaan data dan latensi & Data diterima dan diteruskan dengan pola \textit{push}, dan latensi sistem dibedakan dari keterlambatan hulu serta waktu pengiriman notifikasi & \textcite{fette2011}, \textcite{nielsen1993} \\
+2 & Penentuan status berbasis aturan & Status berjenjang ditentukan secara deterministik dengan mekanisme naik segera dan turun setelah waktu tunggu & \textcite{wicaksana2026}, \textcite{osha2016} \\
+3 & Data usang & Umur sinyal aktif dipantau agar ketiadaan data tidak diartikan sebagai kondisi aman & \textcite{yates2021} \\
+4 & PWA dan \textit{web push} & Peringatan disampaikan secara aktif setiap kali status berubah, dengan memperhatikan dukungan antarplatform & \textcite{biornhansen2017}, \textcite{thomson2016}, \textcite{webkit2023} \\
+5 & Rekomendasi tindakan dan konfigurasi & Setiap status disertai rekomendasi sesuai SOP, dan parameter disimpan sebagai konfigurasi per organisasi & \textcite{wmo2018}, \textcite{osha2016} \\
+6 & Autentikasi dan otorisasi & Akses dibatasi sesuai peran di sisi \textit{server} dengan prinsip hak akses minimum & \textcite{owasp2021} \\
+7 & \textit{Dashboard} dan visualisasi spasial & Status menjadi elemen paling menonjol, dan posisi sambaran ditampilkan terhadap kedua radius & \textcite{bach2023}, \textcite{gooris2022}, \textcite{veness2022} \\
+8 & Jejak audit & Seluruh aktivitas tercatat beserta waktu dan pelakunya, dan catatan tidak dapat diubah & \textcite{ec2023auditability}, \textcite{wmo2018} \\
+\end{longtable}
+}

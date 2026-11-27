@@ -1,0 +1,33 @@
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} c >{\raggedright\arraybackslash}p{0.52\textwidth} >{\raggedright\arraybackslash}p{0.17\textwidth} >{\raggedright\arraybackslash}p{0.13\textwidth} @{}}
+\caption{Daftar Kebutuhan Fungsional Sistem} \label{tab:kebutuhan-fungsional} \\
+\toprule
+\textbf{Kode} & \textbf{Deskripsi Kebutuhan Fungsional} & \textbf{Pengguna} & \textbf{Masalah} \\
+\midrule
+\endfirsthead
+
+\multicolumn{4}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Daftar Kebutuhan Fungsional Sistem (lanjutan)}} \\
+\toprule
+\textbf{Kode} & \textbf{Deskripsi Kebutuhan Fungsional} & \textbf{Pengguna} & \textbf{Masalah} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+FR-01 & Sistem dapat menerima data sambaran dan sinyal aktif dari perangkat deteksi lokal secara \textit{real-time}, memvalidasinya, lalu mengaitkannya dengan lokasi perangkat & Sistem & P-03, KT-1 \\
+FR-02 & Sistem dapat mengelola konfigurasi setiap organisasi, yaitu lokasi, perangkat, parameter peringatan (radius zona, waktu tunggu, dan batas kesegaran data), serta rekomendasi tindakan untuk setiap status & Pengelola fasilitas & P-02, KT-2 \\
+FR-03 & Sistem dapat menentukan status setiap lokasi secara berjenjang (aman, waspada, bahaya) berdasarkan aturan dan konfigurasi organisasi, mencabut status setelah waktu tunggu berlalu tanpa sambaran baru, serta menetapkan status gangguan ketika sinyal aktif melewati batas kesegaran data & Sistem & P-01, P-02, KT-1 \\
+FR-04 & Sistem dapat mengirim peringatan beserta rekomendasi tindakan kepada operator K3 dan pekerja di lokasi terkait setiap kali status berubah, termasuk ketika kembali aman & Operator K3, pekerja & P-01, P-02, P-04 \\
+FR-05 & Sistem dapat menyajikan status seluruh lokasi dan posisi sambaran terhadap zona bahaya dalam satu \textit{dashboard} \textit{real-time} & Operator K3, pengelola fasilitas & P-03, KT-2 \\
+FR-06 & Sistem dapat mencatat konfirmasi dan laporan tindak lanjut setiap peringatan, termasuk waktu, pelapor, dan kesesuaian dengan rekomendasi beserta alasannya apabila tidak sesuai & Operator K3 & P-05 \\
+FR-07 & Sistem dapat menyajikan jejak audit atas sambaran, perubahan status, peringatan beserta penerima dan status pengirimannya, konfirmasi, laporan tindak lanjut, dan perubahan konfigurasi, yang terhubung dengan sambaran pemicunya dan dapat disaring per lokasi dan rentang waktu & Pengelola fasilitas, operator K3 & P-05 \\
+FR-08 & Sistem dapat mengautentikasi pengguna, membatasi akses berdasarkan peran, dan memungkinkan pengelola fasilitas mengelola akun serta lokasi penugasan pengguna & Semua pengguna & P-05, KT-2 \\
+FR-09 & Sistem dapat mencatat status pengiriman peringatan ke setiap penerima, termasuk kegagalan beserta alasannya, serta menampilkan daftar peringatan yang belum dikonfirmasi & Operator K3, pengelola fasilitas & P-04, P-05 \\
+\end{longtable}
+}

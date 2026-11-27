@@ -1,0 +1,16 @@
+\begin{table}[H]
+\caption{Nilai Awal Parameter Peringatan} \label{tab:nilai-awal}
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.16\textwidth} >{\raggedright\arraybackslash}p{0.18\textwidth} >{\raggedright\arraybackslash}p{0.30\textwidth} >{\raggedright\arraybackslash}p{0.28\textwidth} @{}}
+\toprule
+\textbf{Parameter} & \textbf{Nilai Awal} & \textbf{Dasar Penetapan} & \textbf{Batasan} \\
+\midrule
+Radius bahaya & 16~km & Petir dapat menyambar hingga sekitar 16~km dari area hujan terlebat \autocite{osha2016} & Lebih kecil daripada radius waspada \\
+Radius waspada & 32~km & Setara zona \textit{Caution} perangkat Strike Guard \autocite{hoang2025}, memberi tenggang waktu sebelum sambaran memasuki radius bahaya (S-05) & Lebih besar daripada radius bahaya dan tidak melebihi jangkauan deteksi maksimal perangkat menurut spesifikasi antarmuka. Sebagai gambaran, sensor elektromagnetik AS3935 memiliki jarak ukur maksimal 40~km \autocite{mialdeaflor2019} \\
+Waktu tunggu pencabutan & 30 menit & Pekerja tetap berlindung sedikitnya 30 menit setelah guntur terakhir terdengar \autocite{osha2016} & Dapat diubah sesuai SOP organisasi \\
+Batas kesegaran data & Kelipatan interval sinyal aktif pada spesifikasi antarmuka data (Subbab \ref{subsubsec:antarmuka-integrasi}) & Usia informasi yang melewati batas tertentu tidak lagi mencerminkan kondisi terkini \autocite{yates2021} & Lebih besar daripada interval pengiriman sinyal aktif \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,31 @@
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} c >{\raggedright\arraybackslash}p{0.16\textwidth} >{\raggedright\arraybackslash}p{0.27\textwidth} >{\raggedright\arraybackslash}p{0.32\textwidth} >{\raggedright\arraybackslash}p{0.10\textwidth} @{}}
+\caption{Analisis Risiko dan Mitigasi} \label{tab:risiko} \\
+\toprule
+\textbf{No} & \textbf{Tahapan} & \textbf{Risiko} & \textbf{Mitigasi} & \textbf{Dampak} \\
+\midrule
+\endfirsthead
+
+\multicolumn{5}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Analisis Risiko dan Mitigasi (lanjutan)}} \\
+\toprule
+\textbf{No} & \textbf{Tahapan} & \textbf{Risiko} & \textbf{Mitigasi} & \textbf{Dampak} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+1 & Perancangan Sistem & Format data perangkat berbeda dari spesifikasi antarmuka sehingga tidak dapat diproses & Menetapkan spesifikasi antarmuka secara tertulis sejak awal dan memusatkan pemeriksaan serta pemetaan data di modul integrasi & Tinggi \\
+2 & Perancangan Sistem & Nilai contoh parameter dan rekomendasi tidak mewakili SOP nyata organisasi & Memisahkan nilai sebagai konfigurasi, mengacu pada literatur dan spesifikasi perangkat, serta mencatatnya sebagai keterbatasan penelitian & Sedang \\
+3 & Implementasi \textit{Backend} & Logika aturan keliru pada nilai batas atau data terlambat sehingga status tidak sesuai & Menyusun kasus uji unit dari tabel keputusan, termasuk seluruh nilai batas, dan menilai status berdasarkan waktu kejadian sambaran & Tinggi \\
+4 & Implementasi Notifikasi & \textit{Web push} tidak diterima pada sebagian perangkat, misalnya karena izin belum diberikan atau aplikasi belum dipasang di layar utama & Menguji pada perangkat nyata sejak awal, menyediakan panduan pemasangan, serta menyediakan \textit{pop-up}, status pengiriman, dan daftar peringatan belum dikonfirmasi sebagai cadangan (FR-09) & Sedang \\
+5 & Implementasi & Ruang lingkup bertambah, misalnya prediksi petir, integrasi jaringan regional, atau kendali peralatan otomatis & Berpegang pada batasan masalah (Subbab \ref{sec:batasan-masalah}) dan mencatat usulan tersebut sebagai saran pengembangan & Sedang \\
+6 & Pengujian & Kejadian petir nyata tidak dapat diatur sehingga skenario uji sulit direproduksi & Menggunakan simulator yang mengikuti spesifikasi antarmuka data (Subbab \ref{sec:batasan-masalah}) & Sedang \\
+7 & Penyusunan Laporan & Akumulasi perbaikan dan revisi pada fase akhir membuat laporan tidak selesai tepat waktu & Mengalokasikan waktu cadangan, menyusun laporan paralel sejak implementasi, dan berkonsultasi rutin dengan pembimbing & Tinggi \\
+\end{longtable}
+}

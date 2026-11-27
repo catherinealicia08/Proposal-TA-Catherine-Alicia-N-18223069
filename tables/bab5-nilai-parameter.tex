@@ -1,0 +1,17 @@
+\begin{table}[H]
+\caption{Nilai Contoh Parameter untuk Pengujian} \label{tab:nilai-parameter}
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.17\textwidth} >{\raggedright\arraybackslash}p{0.15\textwidth} >{\raggedright\arraybackslash}p{0.17\textwidth} >{\raggedright\arraybackslash}p{0.45\textwidth} @{}}
+\toprule
+\textbf{Parameter} & \textbf{Organisasi A} & \textbf{Organisasi B} & \textbf{Acuan} \\
+\midrule
+Radius bahaya & 8~km & 16~km & Organisasi A mengacu pada zona \textit{Alarm} perangkat Strike Guard \autocite{hoang2025}. Organisasi B mengacu pada nilai awal Tabel \ref{tab:nilai-awal} \autocite{osha2016}. Lihat Subbab \ref{subsec:pedoman-zona} \\
+Radius waspada & 16~km & 32~km & Organisasi A mengacu pada zona \textit{Warning}, sedangkan Organisasi B mengacu pada nilai awal Tabel \ref{tab:nilai-awal} yang setara zona \textit{Caution} perangkat Strike Guard \autocite{hoang2025}. Keduanya berada di bawah jangkauan maksimal sensor AS3935 sejauh 40~km (Subbab \ref{subsec:perangkat-lokal}) \\
+Waktu tunggu & 30 menit & 30 menit & \textcite{osha2016} \\
+Batas kesegaran data & Ditetapkan bersama interval sinyal aktif & Sama dengan Organisasi A & Subbab \ref{subsubsec:antarmuka-integrasi} \\
+Rekomendasi tindakan & Contoh pada Tabel \ref{tab:contoh-rekomendasi} & Contoh pada Tabel \ref{tab:contoh-rekomendasi} dengan penyesuaian isi & Subbab \ref{subsubsec:modul-peringatan} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

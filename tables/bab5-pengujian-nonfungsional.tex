@@ -1,0 +1,31 @@
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} c >{\raggedright\arraybackslash}p{0.15\textwidth} >{\raggedright\arraybackslash}p{0.23\textwidth} >{\raggedright\arraybackslash}p{0.25\textwidth} >{\raggedright\arraybackslash}p{0.20\textwidth} @{}}
+\caption{Rencana Pengujian Nonfungsional} \label{tab:pengujian-nonfungsional} \\
+\toprule
+\textbf{Kode} & \textbf{Aspek} & \textbf{Skenario Pengujian} & \textbf{Cara Pengukuran} & \textbf{Kriteria Keberhasilan} \\
+\midrule
+\endfirsthead
+
+\multicolumn{5}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Rencana Pengujian Nonfungsional (lanjutan)}} \\
+\toprule
+\textbf{Kode} & \textbf{Aspek} & \textbf{Skenario Pengujian} & \textbf{Cara Pengukuran} & \textbf{Kriteria Keberhasilan} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+NFR-01 & \textit{Performance} (waktu respons) & Kirim rangkaian data dari simulator, termasuk sambaran beruntun di beberapa lokasi sekaligus & Hitung selisih waktu antara \textit{log} penerimaan di \textit{server} dan \textit{log} tampil di \textit{dashboard} serta \textit{log} penerusan peringatan, dengan sumber waktu yang disinkronkan & Seluruh data dan perubahan status tampil, serta peringatan diteruskan, paling lama 1 detik sejak data diterima \textit{server} \\
+NFR-02 & \textit{Safety} & Hentikan sinyal aktif satu atau beberapa perangkat pada berbagai status. Hentikan \textit{server} ketika \textit{dashboard} sedang dibuka & Catat waktu batas kesegaran terlampaui dan waktu status gangguan ditetapkan, lalu periksa status selama data tidak tersedia & Tidak ada status aman ketika data tidak tersedia. Status gangguan muncul paling lama 1 detik setelah batas terlampaui. Indikator koneksi terputus muncul pada setiap skenario \textit{server} dihentikan \\
+NFR-03 & \textit{Reliability} & Kirim data valid, tidak lengkap, salah format, dari perangkat tidak terdaftar, dan data yang dikirim ulang, baik satu per satu maupun beruntun. Kirim pula data dengan waktu kejadian di luar waktu tunggu & Bandingkan data uji dengan data yang tersimpan dan \textit{log} penolakan & Setiap data valid tersimpan tepat satu kali. Setiap data tidak valid ditolak dan tercatat beserta alasannya. Data di luar waktu tunggu tersimpan tanpa menaikkan status \\
+NFR-04 & \textit{Security} & Jalankan seluruh skenario demonstrasi, lalu coba ubah atau hapus entri \textit{log} melalui antarmuka dan coba akses fungsi di luar peran & Cocokkan daftar kejadian dengan entri jejak audit beserta waktu, pelaku, dan lokasi & Setiap perubahan status, peringatan, konfirmasi, laporan, dan perubahan konfigurasi tercatat. Tidak ada entri yang dapat diubah atau dihapus. Setiap akses di luar peran ditolak \\
+NFR-05 & \textit{Flexibility} & Jalankan skenario yang sama pada Organisasi A dan B (Tabel \ref{tab:nilai-parameter}), lalu ubah parameter salah satu organisasi & Bandingkan status dan rekomendasi dengan tabel keputusan masing-masing konfigurasi & Seluruh status dan rekomendasi sesuai konfigurasi masing-masing, dan perubahan berlaku tanpa mengubah kode program \\
+NFR-06 & \textit{Portability} & Jalankan seluruh skenario uji sesuai peran pada \textit{browser desktop} dan \textit{browser} ponsel & Catat keberhasilan setiap skenario pada kedua jenis perangkat & Seluruh skenario berhasil pada kedua jenis perangkat \\
+NFR-07 & \textit{Reliability} (penyampaian peringatan) & Picu perubahan status ketika sebagian penerima memiliki langganan notifikasi tidak valid atau kedaluwarsa, dan ketika layanan \textit{push} menolak permintaan & Bandingkan daftar penerima dengan catatan status pengiriman, lalu periksa \textit{dashboard} & Setiap kegagalan tercatat beserta penerima, waktu, dan alasan. Peringatan yang gagal tetap tampil sebagai \textit{pop-up} dan pada daftar belum dikonfirmasi \\
+\end{longtable}
+}

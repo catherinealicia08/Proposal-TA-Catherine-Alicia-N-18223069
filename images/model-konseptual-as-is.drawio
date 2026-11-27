@@ -1,0 +1,164 @@
+<mxfile host="app.diagrams.net" agent="Claude" version="24.7.17">
+  <diagram id="as-is" name="Model Konseptual As-Is">
+    <mxGraphModel dx="1200" dy="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ===================== KOLOM FASE WAKTU ===================== -->
+        <mxCell id="ph1" value="Sebelum Sambaran" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F6F8;strokeColor=#B0BEC5;fontStyle=1;fontSize=12;fontColor=#37474F;" vertex="1" parent="1">
+          <mxGeometry x="60" y="20" width="340" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ph2" value="Saat Sambaran" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F6F8;strokeColor=#B0BEC5;fontStyle=1;fontSize=12;fontColor=#37474F;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="360" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ph3" value="Setelah Gangguan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F6F8;strokeColor=#B0BEC5;fontStyle=1;fontSize=12;fontColor=#37474F;" vertex="1" parent="1">
+          <mxGeometry x="760" y="20" width="420" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== LAJUR (SWIMLANE) ===================== -->
+        <mxCell id="laneA" value="Lingkungan &amp;amp;&lt;br&gt;Instalasi PLN" style="swimlane;horizontal=0;startSize=40;collapsible=0;html=1;whiteSpace=wrap;fillColor=#22313F;fontColor=#FFFFFF;strokeColor=#22313F;fontSize=11;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="20" y="50" width="1160" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="laneB" value="Sistem Deteksi&lt;br&gt;(LDS PLN)" style="swimlane;horizontal=0;startSize=40;collapsible=0;html=1;whiteSpace=wrap;fillColor=#22313F;fontColor=#FFFFFF;strokeColor=#22313F;fontSize=11;swimlaneFillColor=#FAFBFC;" vertex="1" parent="1">
+          <mxGeometry x="20" y="200" width="1160" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="laneC" value="Pengguna PLN" style="swimlane;horizontal=0;startSize=40;collapsible=0;html=1;whiteSpace=wrap;fillColor=#22313F;fontColor=#FFFFFF;strokeColor=#22313F;fontSize=11;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="20" y="350" width="1160" height="190" as="geometry" />
+        </mxCell>
+
+        <!-- garis pemisah kolom -->
+        <mxCell id="sep1" style="endArrow=none;html=1;dashed=1;dashPattern=2 4;strokeColor=#B0BEC5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="50" as="sourcePoint" />
+            <mxPoint x="400" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sep2" style="endArrow=none;html=1;dashed=1;dashPattern=2 4;strokeColor=#B0BEC5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="50" as="sourcePoint" />
+            <mxPoint x="760" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ===================== LAJUR A: LINGKUNGAN DAN INSTALASI ===================== -->
+        <mxCell id="a1" value="Awan badai bergerak&lt;br&gt;mendekati GI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="110" y="90" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="Sambaran petir di sekitar&lt;br&gt;saluran atau GI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="420" y="90" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="Tegangan lebih pada saluran&lt;br&gt;dan peralatan GI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="90" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="&lt;b&gt;Gangguan&lt;/b&gt;: PMT trip atau gagal &lt;i&gt;reclose&lt;/i&gt;, isolator pecah,&lt;br&gt;penghantar lepas; pelanggan padam atau mengalami &lt;i&gt;voltage dip&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="90" width="370" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ea1" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea2" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea3" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1" source="a3" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== LAJUR B: SISTEM DETEKSI ===================== -->
+        <mxCell id="b1" value="Sensor elektromagnetik&lt;br&gt;mendeteksi sambaran" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="420" y="245" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="Aplikasi LDS (Vaisala)&lt;br&gt;mencatat dan menampilkan&lt;br&gt;sambaran pada peta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="245" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="Riwayat sambaran pada&lt;br&gt;&lt;i&gt;dashboard&lt;/i&gt; internal PLN" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;size=8;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="880" y="240" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eab1" value="terdeteksi" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="a2" target="b1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb1" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1" source="b1" target="b2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eb2" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1" source="b2" target="b3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== LAJUR C: PENGGUNA ===================== -->
+        <mxCell id="c1" value="&lt;b&gt;Pengawas GI&lt;/b&gt; memantau&lt;br&gt;kondisi GI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="110" y="420" width="230" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c1note" value="&lt;i&gt;Rencana: GI tanpa operator, satu pengawas&lt;br&gt;memantau lebih dari satu GI&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;fontColor=#546E7A;" vertex="1" parent="1">
+          <mxGeometry x="100" y="480" width="250" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="&lt;b&gt;Petugas pemeliharaan&lt;/b&gt;&lt;br&gt;menerima laporan&lt;br&gt;gangguan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="790" y="420" width="115" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="Menganalisis data LDS&lt;br&gt;untuk menentukan&lt;br&gt;tower terdampak" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="420" width="115" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Pemeriksaan dan&lt;br&gt;perbaikan di&lt;br&gt;lapangan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#22313F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="420" width="115" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="eac2" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;exitX=0.054;exitY=1;exitDx=0;exitDy=0;entryX=0.174;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="a4" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_eac2" value="&lt;i&gt;gangguan baru diketahui&lt;br&gt;setelah terjadi&lt;/i&gt;" style="text;html=1;align=right;verticalAlign=middle;fontSize=10;fontColor=#22313F;" vertex="1" parent="1">
+          <mxGeometry x="660" y="358" width="140" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1" source="c2" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebc3" value="data dipakai&lt;br&gt;setelah gangguan" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="b3" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec3" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1" source="c3" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== CELAH (GAP) ===================== -->
+        <mxCell id="g2" value="&lt;b&gt;Celah 1&lt;/b&gt;&lt;br&gt;Tidak ada peringatan dini: pengguna tidak mengetahui badai mendekat sebelum sambaran mencapai instalasi" style="shape=note;whiteSpace=wrap;html=1;size=12;fillColor=#FFF4D6;strokeColor=#E0A100;fontSize=10;align=left;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="110" y="235" width="230" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="eg2a" style="endArrow=none;html=1;dashed=1;strokeColor=#E0A100;strokeWidth=1.5;" edge="1" parent="1" source="a1" target="g2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eg2b" style="endArrow=block;html=1;dashed=1;strokeColor=#E0A100;strokeWidth=1.5;" edge="1" parent="1" source="g2" target="c1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" value="&lt;b&gt;Celah 2&lt;/b&gt;&lt;br&gt;Data sambaran tidak diteruskan ke pengguna: LDS tidak mengirim notifikasi dan hanya dapat diakses melalui jaringan internal PLN" style="shape=note;whiteSpace=wrap;html=1;size=12;fillColor=#FFF4D6;strokeColor=#E0A100;fontSize=10;align=left;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="450" y="405" width="270" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="eg1a" style="endArrow=none;html=1;dashed=1;strokeColor=#E0A100;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="b2" target="g1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ===================== KETERANGAN ===================== -->
+        <mxCell id="k1a" style="endArrow=block;html=1;strokeColor=#22313F;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="575" as="sourcePoint" />
+            <mxPoint x="300" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k1t" value="Alur yang terjadi saat ini" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="308" y="560" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="k2a" style="endArrow=block;html=1;dashed=1;strokeColor=#E0A100;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="575" as="sourcePoint" />
+            <mxPoint x="550" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k2t" value="Informasi yang belum tersampaikan" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="558" y="560" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="k3a" value="" style="shape=note;whiteSpace=wrap;html=1;size=6;fillColor=#FFF4D6;strokeColor=#E0A100;" vertex="1" parent="1">
+          <mxGeometry x="790" y="564" width="26" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="k3t" value="Celah pada kondisi saat ini" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="824" y="560" width="170" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

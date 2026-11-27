@@ -1,0 +1,33 @@
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} >{\raggedright\arraybackslash}p{0.15\textwidth} >{\raggedright\arraybackslash}p{0.21\textwidth} >{\raggedright\arraybackslash}p{0.12\textwidth} >{\raggedright\arraybackslash}p{0.28\textwidth} >{\raggedright\arraybackslash}p{0.14\textwidth} @{}}
+\caption{Risiko \textit{False Alarm} dan \textit{Missed Alarm}} \label{tab:risiko-alarm} \\
+\toprule
+\textbf{Risiko} & \textbf{Penyebab} & \textbf{Lapisan} & \textbf{Penanganan} & \textbf{Kebutuhan} \\
+\midrule
+\endfirsthead
+
+\multicolumn{5}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Risiko \textit{False Alarm} dan \textit{Missed Alarm} (lanjutan)}} \\
+\toprule
+\textbf{Risiko} & \textbf{Penyebab} & \textbf{Lapisan} & \textbf{Penanganan} & \textbf{Kebutuhan} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textit{Missed alarm} & Perangkat mati atau berhenti mengirim data & Aplikasi & Status gangguan ditetapkan, dan lokasi tidak pernah ditampilkan aman ketika data tidak tersedia & FR-03, NFR-02 \\
+\textit{Missed alarm} & Koneksi \textit{dashboard} ke \textit{server} terputus & Aplikasi & Indikator koneksi terputus ditampilkan, sehingga status terakhir tidak dianggap terkini & NFR-02 \\
+\textit{Missed alarm} & Notifikasi gagal terkirim ke ponsel & Aplikasi & Kegagalan dicatat, dan peringatan tetap tampil sebagai \textit{pop-up} dan pada daftar belum dikonfirmasi & FR-09, NFR-07 \\
+\textit{Missed alarm} & Status dicabut terlalu cepat & Aplikasi & Waktu tunggu dihitung ulang setiap ada sambaran baru & FR-03 \\
+\textit{Missed alarm} & Sambaran di luar jangkauan atau tidak terdeteksi perangkat & Perangkat & Di luar cakupan penelitian. Radius waspada dibatasi oleh jangkauan perangkat & Batasan penelitian \\
+\textit{False alarm} & Deteksi keliru oleh perangkat & Perangkat & Di luar cakupan penelitian. Setiap sambaran pemicu tercatat pada jejak audit untuk evaluasi & FR-07 \\
+\textit{False alarm} & Radius terlalu besar untuk kondisi fasilitas & Aplikasi & Radius dapat dikonfigurasi dan dievaluasi dari riwayat peringatan & FR-02, NFR-05 \\
+Penghentian berlebih & Waktu tunggu terlalu panjang & Aplikasi & Waktu tunggu dapat dikonfigurasi sesuai SOP & FR-02, NFR-05 \\
+Pemicu keliru & Data terlambat diproses sebagai sambaran baru & Aplikasi & Status dihitung dari waktu kejadian, dan data di luar waktu tunggu tidak menaikkan status & FR-03, NFR-03 \\
+\end{longtable}
+}

@@ -266,6 +266,14 @@ INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\biblatex\blx-case-expl
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\listings\lstlang1.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\listings\lstlang1.sty
 INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\listings\lstlang1.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\pdflscape\pdflscape.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\pdflscape\pdflscape.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\pdflscape\pdflscape-nometadata.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\pdflscape\pdflscape-nometadata.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\graphics\lscape.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\graphics\lscape.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\tools\afterpage.sty
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\tex\latex\tools\afterpage.sty
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
@@ -355,6 +363,12 @@ INPUT Bab\3a Deklarasi Penggunaan AI.tex
 INPUT .\tables\deklarasi-ai.tex
 INPUT .\tables\deklarasi-ai.tex
 INPUT tables\deklarasi-ai.tex
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi10.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsy10.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmex10.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr10.tfm
 INPUT .\Bab\6 Daftar Isi.tex
 INPUT .\Bab\6 Daftar Isi.tex
 INPUT Bab\6 Daftar Isi.tex
@@ -376,75 +390,134 @@ INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
 OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lot
-INPUT .\Bab\9 Daftar Persamaan.tex
-INPUT .\Bab\9 Daftar Persamaan.tex
-INPUT Bab\9 Daftar Persamaan.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.equ
-INPUT .\Bab\10 Daftar Algoritma.tex
-INPUT .\Bab\10 Daftar Algoritma.tex
-INPUT Bab\10 Daftar Algoritma.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.loa
-INPUT .\Bab\11 Daftar Listing.tex
-INPUT .\Bab\11 Daftar Listing.tex
-INPUT Bab\11 Daftar Listing.tex
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
-INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
-OUTPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.lol
 INPUT .\Bab\12 Daftar Singkatan.tex
 INPUT .\Bab\12 Daftar Singkatan.tex
 INPUT Bab\12 Daftar Singkatan.tex
-INPUT .\Bab\13 Daftar Simbol.tex
-INPUT .\Bab\13 Daftar Simbol.tex
-INPUT Bab\13 Daftar Simbol.tex
 INPUT .\Bab\Bab I - Pendahuluan.tex
 INPUT .\Bab\Bab I - Pendahuluan.tex
 INPUT Bab\Bab I - Pendahuluan.tex
-INPUT .\images\DSRM.jpeg
-INPUT .\images\DSRM.jpeg
-INPUT .\images\DSRM.jpeg
-INPUT .\images\DSRM Waterfall.jpeg
-INPUT .\images\DSRM Waterfall.jpeg
-INPUT .\images\DSRM Waterfall.jpeg
+INPUT .\images\diagram\gambar-I-1-dsrm.pdf
+INPUT .\images\diagram\gambar-I-1-dsrm.pdf
+INPUT .\images\diagram\gambar-I-1-dsrm.pdf
+INPUT .\images\diagram\gambar-I-2-adaptasi-metodologi.pdf
+INPUT .\images\diagram\gambar-I-2-adaptasi-metodologi.pdf
+INPUT .\images\diagram\gambar-I-2-adaptasi-metodologi.pdf
 INPUT .\Bab\Bab II - Studi.tex
 INPUT .\Bab\Bab II - Studi.tex
 INPUT Bab\Bab II - Studi.tex
-INPUT .\tables\bab2-parameter-sop.tex
-INPUT .\tables\bab2-parameter-sop.tex
-INPUT tables\bab2-parameter-sop.tex
-INPUT .\tables\bab2-pilar-ews.tex
-INPUT .\tables\bab2-pilar-ews.tex
-INPUT tables\bab2-pilar-ews.tex
-INPUT .\tables\bab2-jenis-catatan.tex
-INPUT .\tables\bab2-jenis-catatan.tex
-INPUT tables\bab2-jenis-catatan.tex
-INPUT .\tables\bab2-kebutuhan-fitur.tex
-INPUT .\tables\bab2-kebutuhan-fitur.tex
-INPUT tables\bab2-kebutuhan-fitur.tex
+INPUT .\tables\bab2-elemen-ews.tex
+INPUT .\tables\bab2-elemen-ews.tex
+INPUT tables\bab2-elemen-ews.tex
+INPUT .\tables\bab2-rangkuman-aspek.tex
+INPUT .\tables\bab2-rangkuman-aspek.tex
+INPUT tables\bab2-rangkuman-aspek.tex
 INPUT .\tables\bab2-perbandingan.tex
 INPUT .\tables\bab2-perbandingan.tex
 INPUT tables\bab2-perbandingan.tex
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam7.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam5.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
+INPUT C:\Users\Hp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm5.tfm
 INPUT .\Bab\Bab III - Analisis-Masalah.tex
 INPUT .\Bab\Bab III - Analisis-Masalah.tex
 INPUT Bab\Bab III - Analisis-Masalah.tex
+INPUT .\tables\bab3-rantai-informasi.tex
+INPUT .\tables\bab3-rantai-informasi.tex
+INPUT tables\bab3-rantai-informasi.tex
+INPUT .\images\diagram\gambar-III-1-model-kondisi-saat-ini.pdf
+INPUT .\images\diagram\gambar-III-1-model-kondisi-saat-ini.pdf
+INPUT .\images\diagram\gambar-III-1-model-kondisi-saat-ini.pdf
+INPUT .\tables\bab3-masalah-umum.tex
+INPUT .\tables\bab3-masalah-umum.tex
+INPUT tables\bab3-masalah-umum.tex
+INPUT .\tables\bab3-kebutuhan-fungsional.tex
+INPUT .\tables\bab3-kebutuhan-fungsional.tex
+INPUT tables\bab3-kebutuhan-fungsional.tex
+INPUT .\tables\bab3-kebutuhan-nonfungsional.tex
+INPUT .\tables\bab3-kebutuhan-nonfungsional.tex
+INPUT tables\bab3-kebutuhan-nonfungsional.tex
+INPUT .\tables\bab3-penyaringan-metode.tex
+INPUT .\tables\bab3-penyaringan-metode.tex
+INPUT tables\bab3-penyaringan-metode.tex
+INPUT .\tables\bab3-nilai-awal.tex
+INPUT .\tables\bab3-nilai-awal.tex
+INPUT tables\bab3-nilai-awal.tex
+INPUT .\tables\bab3-aturan-status.tex
+INPUT .\tables\bab3-aturan-status.tex
+INPUT tables\bab3-aturan-status.tex
+INPUT .\tables\bab3-risiko-alarm.tex
+INPUT .\tables\bab3-risiko-alarm.tex
+INPUT tables\bab3-risiko-alarm.tex
+INPUT .\tables\bab3-bobot-platform.tex
+INPUT .\tables\bab3-bobot-platform.tex
+INPUT tables\bab3-bobot-platform.tex
+INPUT .\tables\bab3-acuan-nilai.tex
+INPUT .\tables\bab3-acuan-nilai.tex
+INPUT tables\bab3-acuan-nilai.tex
+INPUT .\tables\bab3-hasil-penilaian.tex
+INPUT .\tables\bab3-hasil-penilaian.tex
+INPUT tables\bab3-hasil-penilaian.tex
+INPUT .\tables\bab3-alasan-penilaian.tex
+INPUT .\tables\bab3-alasan-penilaian.tex
+INPUT tables\bab3-alasan-penilaian.tex
 INPUT .\Bab\Bab IV - Desain-Konsep-Solusi.tex
 INPUT .\Bab\Bab IV - Desain-Konsep-Solusi.tex
 INPUT Bab\Bab IV - Desain-Konsep-Solusi.tex
+INPUT .\images\diagram\gambar-IV-1-konseptual-sistem.pdf
+INPUT .\images\diagram\gambar-IV-1-konseptual-sistem.pdf
+INPUT .\images\diagram\gambar-IV-1-konseptual-sistem.pdf
+INPUT .\tables\bab4-contoh-rekomendasi.tex
+INPUT .\tables\bab4-contoh-rekomendasi.tex
+INPUT tables\bab4-contoh-rekomendasi.tex
+INPUT .\tables\bab4-pemetaan-modul.tex
+INPUT .\tables\bab4-pemetaan-modul.tex
+INPUT tables\bab4-pemetaan-modul.tex
+INPUT .\images\diagram\gambar-IV-2-alur-usulan-bagian-1.pdf
+INPUT .\images\diagram\gambar-IV-2-alur-usulan-bagian-1.pdf
+INPUT .\images\diagram\gambar-IV-2-alur-usulan-bagian-1.pdf
+INPUT .\images\diagram\gambar-IV-3-alur-usulan-bagian-2.pdf
+INPUT .\images\diagram\gambar-IV-3-alur-usulan-bagian-2.pdf
+INPUT .\images\diagram\gambar-IV-3-alur-usulan-bagian-2.pdf
+INPUT .\tables\bab4-perbandingan-kondisi.tex
+INPUT .\tables\bab4-perbandingan-kondisi.tex
+INPUT tables\bab4-perbandingan-kondisi.tex
 INPUT .\Bab\Bab V - Rencana-Selanjutnya.tex
 INPUT .\Bab\Bab V - Rencana-Selanjutnya.tex
 INPUT Bab\Bab V - Rencana-Selanjutnya.tex
+INPUT .\images\diagram\gambar-V-1-rencana-tahapan.pdf
+INPUT .\images\diagram\gambar-V-1-rencana-tahapan.pdf
+INPUT .\images\diagram\gambar-V-1-rencana-tahapan.pdf
+INPUT .\tables\bab5-nilai-parameter.tex
+INPUT .\tables\bab5-nilai-parameter.tex
+INPUT tables\bab5-nilai-parameter.tex
+INPUT .\tables\bab5-skenario-fungsional.tex
+INPUT .\tables\bab5-skenario-fungsional.tex
+INPUT tables\bab5-skenario-fungsional.tex
+INPUT .\tables\bab5-pengujian-nonfungsional.tex
+INPUT .\tables\bab5-pengujian-nonfungsional.tex
+INPUT tables\bab5-pengujian-nonfungsional.tex
+INPUT .\tables\bab5-metrik-evaluasi.tex
+INPUT .\tables\bab5-metrik-evaluasi.tex
+INPUT tables\bab5-metrik-evaluasi.tex
+INPUT .\tables\bab5-kerangka-perbandingan.tex
+INPUT .\tables\bab5-kerangka-perbandingan.tex
+INPUT tables\bab5-kerangka-perbandingan.tex
+INPUT .\tables\bab5-pemenuhan-masalah.tex
+INPUT .\tables\bab5-pemenuhan-masalah.tex
+INPUT tables\bab5-pemenuhan-masalah.tex
+INPUT .\tables\bab5-linimasa.tex
+INPUT .\tables\bab5-linimasa.tex
+INPUT tables\bab5-linimasa.tex
+INPUT .\tables\bab5-risiko.tex
+INPUT .\tables\bab5-risiko.tex
+INPUT tables\bab5-risiko.tex
 INPUT .\Lampiran\Lampiran-A.tex
 INPUT .\Lampiran\Lampiran-A.tex
 INPUT Lampiran\Lampiran-A.tex
-INPUT .\listings\binary-search-python.tex
-INPUT .\listings\binary-search-python.tex
-INPUT listings\binary-search-python.tex
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.aux
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out
 INPUT C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Catherine-Alicia-N-18223069\Setup\ProposalTA.out

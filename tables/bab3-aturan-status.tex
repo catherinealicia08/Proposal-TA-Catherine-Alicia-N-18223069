@@ -1,0 +1,16 @@
+\begin{table}[H]
+\caption{Aturan Penentuan Status Lokasi} \label{tab:aturan-status}
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} c >{\raggedright\arraybackslash}p{0.66\textwidth} >{\raggedright\arraybackslash}p{0.14\textwidth} @{}}
+\toprule
+\textbf{Urutan} & \textbf{Kondisi} & \textbf{Status} \\
+\midrule
+1 & Sinyal aktif perangkat tidak diterima melewati batas kesegaran data & Gangguan \\
+2 & Terdapat sambaran dengan jarak tidak lebih dari radius bahaya dan waktu kejadian masih di dalam waktu tunggu & Bahaya \\
+3 & Terdapat sambaran dengan jarak tidak lebih dari radius waspada dan waktu kejadian masih di dalam waktu tunggu & Waspada \\
+4 & Tidak ada kondisi di atas yang terpenuhi & Aman \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

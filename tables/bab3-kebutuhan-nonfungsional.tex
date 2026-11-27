@@ -1,0 +1,31 @@
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} c >{\raggedright\arraybackslash}p{0.17\textwidth} >{\raggedright\arraybackslash}p{0.48\textwidth} >{\raggedright\arraybackslash}p{0.19\textwidth} @{}}
+\caption{Daftar Kebutuhan Nonfungsional Sistem} \label{tab:kebutuhan-nonfungsional} \\
+\toprule
+\textbf{Kode} & \textbf{Aspek} & \textbf{Kebutuhan} & \textbf{Keterkaitan} \\
+\midrule
+\endfirsthead
+
+\multicolumn{4}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Daftar Kebutuhan Nonfungsional Sistem (lanjutan)}} \\
+\toprule
+\textbf{Kode} & \textbf{Aspek} & \textbf{Kebutuhan} & \textbf{Keterkaitan} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+NFR-01 & \textit{Performance} (waktu respons) & Sistem harus menampilkan data sambaran dan perubahan status pada \textit{dashboard}, serta meneruskan peringatan ke layanan penyampaian, paling lama 1 detik sejak data diterima \textit{server} \autocite{nielsen1993}, termasuk ketika sambaran beruntun terjadi di beberapa lokasi sekaligus & P-01, P-04, FR-01, FR-03, FR-04, FR-05 \\
+NFR-02 & \textit{Safety} & Sistem tidak boleh menampilkan status aman pada lokasi yang perangkatnya tidak mengirim data, harus menetapkan status gangguan paling lama 1 detik setelah batas kesegaran data terlampaui, dan harus menampilkan indikator koneksi terputus ketika koneksi \textit{dashboard} ke \textit{server} hilang & KT-1, FR-03, FR-05 \\
+NFR-03 & \textit{Reliability} (penerimaan data) & Sistem harus memproses setiap data dari perangkat tanpa kehilangan dan tanpa pencatatan ganda, serta harus menolak dan mencatat data yang tidak valid beserta alasannya & P-03, FR-01, FR-03 \\
+NFR-04 & \textit{Security} & Sistem harus menjamin bahwa jejak audit tidak dapat diubah dan setiap fungsi hanya dapat diakses oleh peran yang berwenang & P-05, FR-06, FR-07, FR-08 \\
+NFR-05 & \textit{Flexibility} & Sistem harus memungkinkan perubahan parameter peringatan dan rekomendasi tindakan tanpa mengubah kode program & P-02, FR-02, FR-03 \\
+NFR-06 & \textit{Portability} & Sistem harus dapat digunakan sesuai peran pada \textit{browser desktop} di ruang pemantauan dan \textit{browser} ponsel di lapangan & P-04, FR-04, FR-05 \\
+NFR-07 & \textit{Reliability} (penyampaian peringatan) & Sistem harus mencatat setiap kegagalan pengiriman notifikasi beserta penerima, waktu, dan alasannya, serta harus tetap menampilkan peringatan yang gagal dikirim sebagai \textit{pop-up} dan pada daftar peringatan belum dikonfirmasi & P-04, P-05, FR-04, FR-09 \\
+\end{longtable}
+}

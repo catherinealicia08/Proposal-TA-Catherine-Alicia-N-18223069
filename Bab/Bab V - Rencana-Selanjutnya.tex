@@ -1,11 +1,140 @@
-% ==========================================
+% ============================================================================================
 % BAB V RENCANA SELANJUTNYA
-% ==========================================
+% ============================================================================================
 \chapter{RENCANA SELANJUTNYA}
 \label{chap:rencana-selanjutnya}
-Jelaskan secara detail langkah-langkah rencana selanjutnya, hal-hal yang diperlukan atau akan disiapkan, dan risiko dan mitigasinya, yang meliputi:
+
+Berdasarkan analisis masalah pada Bab \ref{chap:analisis-masalah} dan desain konsep solusi pada Bab \ref{chap:desain-konsep}, solusi yang diusulkan adalah aplikasi \textit{Early Warning System} (EWS) sambaran petir berbasis \textit{Progressive Web App} responsif yang generik dan dapat dikonfigurasi lintas sektor. Aplikasi menerima data sambaran dari perangkat deteksi lokal dan menentukan status setiap lokasi melalui aturan berjenjang. Peringatan beserta rekomendasi tindakan sesuai SOP disampaikan secara aktif kepada operator K3 dan pekerja, lalu konfirmasi dan tindak lanjutnya dicatat sebagai jejak audit. Gambar \ref{fig:rencana-tahapan} mengilustrasikan tahapan yang telah diselesaikan dan ruang lingkup pekerjaan selanjutnya.
+
+\gambarlandscape{images/diagram/gambar-V-1-rencana-tahapan.pdf}{Rencana Tahapan Pengerjaan Selanjutnya}{Rencana Tahapan Pengerjaan Selanjutnya}{fig:rencana-tahapan}
+
+Pekerjaan selanjutnya terdiri atas tiga kelompok. Pertama, fase \textit{Artifact Design and Development} diselesaikan melalui tahap Perancangan Sistem serta Implementasi dan Pengujian sesuai model \textit{Waterfall}. Kedua, fase \textit{Demonstration} menunjukkan bahwa aplikasi dapat menjawab permasalahan. Ketiga, fase \textit{Evaluation} menguji hipotesis dan menilai ketercapaian tujuan solusi melalui verifikasi dan validasi. Penelitian ditutup dengan fase \textit{Communication} berupa Laporan Tugas Akhir, sidang, serta penyampaian spesifikasi antarmuka data kepada tim pengembang perangkat deteksi lokal.
+
+% =====================================================================
+\section{Perancangan, Pengembangan, dan Pengujian Sistem}
+\label{sec:perancangan-pengembangan}
+
+Fase \textit{Artifact Design and Development} \autocite{peffers2007}, yang telah dimulai melalui Analisis Kebutuhan pada Bab \ref{chap:analisis-masalah}, dilanjutkan dengan tahap Perancangan Sistem serta Implementasi dan Pengujian sesuai model \textit{Waterfall} \autocite{sommerville2011}. Kedua tahap ini merealisasikan prototipe yang menjawab P-01 hingga P-05 serta KT-1 dan KT-2 dengan memenuhi FR-01 hingga FR-09 dan NFR-01 hingga NFR-07.
+
+\subsection{Perancangan Sistem}
+\label{subsec:perancangan-sistem}
+Tahap ini menerjemahkan kebutuhan dan desain konsep ke dalam representasi teknis yang dapat diimplementasikan melalui lima aktivitas berikut.
+
+\subsubsection{Pemodelan Sistem}
+\label{subsubsec:pemodelan-sistem}
+BPMN digunakan untuk merinci alur pada Gambar \ref{fig:alur-usulan-1} dan Gambar \ref{fig:alur-usulan-2} hingga tingkat aktivitas yang siap diimplementasikan \autocite{omg2014bpmn}. \textit{Use Case Diagram} UML mendefinisikan batas sistem serta interaksi pengelola fasilitas, operator K3, dan pekerja, dengan perangkat deteksi lokal sebagai aktor eksternal, dan setiap \textit{use case} dipetakan ke FR-01 hingga FR-09. ERD memodelkan entitas utama, antara lain organisasi, lokasi, perangkat, data sambaran, sinyal aktif, parameter peringatan, rekomendasi tindakan, peringatan, konfirmasi, laporan tindak lanjut, pengguna, dan \textit{log} audit. Organisasi menjadi induk dari lokasi, pengguna, parameter, dan rekomendasi, sehingga beberapa organisasi dengan konfigurasi berbeda dapat berjalan pada satu aplikasi.
+
+\subsubsection{Perancangan Antarmuka Integrasi Data}
+\label{subsubsec:antarmuka-integrasi}
+Spesifikasi antarmuka data antara perangkat deteksi lokal dan aplikasi dirancang lebih dahulu karena menjadi titik awal seluruh fungsi sistem. Spesifikasi ini mencakup empat hal berikut.
 \begin{enumerate}
-\item	Rencana implementasi, termasuk alat dan bahan yang diperlukan, lingkungan, konfigurasi, biaya, dan sebagainya.
-\item	Desain pengujian dan evaluasi, misalnya metode verifikasi dan validasi.
-\item	Analisis risiko dan mitigasi, misalnya tindakan selanjutnya jika ada yang tidak berjalan sesuai rencana.
+    \item Format pesan data sambaran dan sinyal aktif. Atribut wajibnya adalah identitas kejadian, waktu kejadian, jarak dan arah sambaran, jenis sambaran, dan identitas perangkat. Interval pengiriman sinyal aktif juga ditetapkan di sini.
+    \item Protokol dan titik penerimaan data.
+    \item Aturan pemeriksaan bentuk data, yaitu kelengkapan atribut, tipe dan rentang nilai, keterdaftaran perangkat, dan keunikan identitas kejadian. Akurasi nilai yang dilaporkan tidak diperiksa (Subbab \ref{sec:batasan-masalah}).
+    \item Penolakan dan pencatatan data yang tidak lolos pemeriksaan beserta alasannya (NFR-03).
 \end{enumerate}
+Spesifikasi ini menjadi kontrak antara perangkat dan aplikasi sekaligus acuan simulator data. Spesifikasi \textit{server} lingkungan uji dicatat sebagai dasar pengukuran NFR-01.
+
+\subsubsection{Perancangan Aturan Peringatan dan Nilai Parameter Uji}
+\label{subsubsec:aturan-parameter}
+Aturan pada Tabel \ref{tab:aturan-status} dirinci menjadi tabel keputusan yang memetakan setiap kombinasi kondisi masukan ke satu status keluaran. Kondisi masukannya meliputi jarak sambaran, waktu kejadian sambaran, waktu sinyal aktif terakhir, serta parameter radius bahaya, radius waspada, waktu tunggu, dan batas kesegaran data. Status dinilai berdasarkan waktu kejadian sambaran agar data yang terlambat tidak mengubah status secara keliru. Tabel keputusan ini menjadi acuan kasus uji pada Subbab \ref{subsec:implementasi-unit} dan Subbab \ref{subsubsec:pengujian-fungsional}.
+
+Penelitian ini tidak menetapkan nilai ambang keselamatan baru. Pengujian menggunakan nilai contoh dari literatur dan spesifikasi perangkat pada Tabel \ref{tab:nilai-parameter}. Organisasi B menggunakan nilai awal pada Tabel \ref{tab:nilai-awal}, sedangkan Organisasi A menggunakan zona yang lebih rapat untuk menguji penyesuaian terhadap prosedur yang berbeda (NFR-05). Batas kesegaran data ditetapkan bersamaan dengan interval sinyal aktif.
+
+\input{tables/bab5-nilai-parameter.tex}
+
+\subsubsection{Desain Arsitektur}
+\label{subsubsec:desain-arsitektur}
+Sistem dikembangkan sebagai \textit{Progressive Web App} dengan lapisan \textit{frontend} dan \textit{backend} yang terpisah. \textit{Frontend} dibangun dengan React.js sebagai aplikasi web responsif. \textit{Service worker} membuat aplikasi dapat ditambahkan ke layar utama dan menerima \textit{web push notification}, sedangkan pustaka peta Leaflet menampilkan posisi sambaran dan radius lokasi. \textit{Backend} dibangun dengan Node.js dan Express.js. \textit{Backend} menyediakan titik penerimaan data, mesin aturan, penjadwal pemeriksaan waktu tunggu dan kesegaran data, layanan pengiriman peringatan, serta REST API\label{sgk:api} untuk fungsi pengguna. Seluruh data, termasuk konfigurasi organisasi dan \textit{log} audit, disimpan dalam PostgreSQL. Pembaruan \textit{dashboard} dikirim melalui WebSocket tanpa permintaan berkala dari klien \autocite{fette2011}, sedangkan peringatan dikirim melalui layanan \textit{push} milik \textit{browser} sehingga tetap diterima meskipun aplikasi tidak dibuka \autocite{thomson2016}. Pembagian modul mengikuti komponen pada Gambar \ref{fig:konseptual-sistem}.
+
+\subsubsection{Desain Antarmuka Pengguna}
+\label{subsubsec:desain-antarmuka}
+Antarmuka dirancang sebagai daftar halaman beserta elemen utamanya, lalu langsung diimplementasikan tanpa prototipe \textit{high-fidelity} terpisah karena jumlah halamannya terbatas. Terdapat enam halaman utama, yaitu \textit{Login}, \textit{Dashboard}, Detail Peringatan, Konfirmasi dan Laporan Tindak Lanjut, Jejak Audit, dan Konfigurasi. \textit{Dashboard} memuat status seluruh lokasi, \textit{pop-up} peringatan, daftar peringatan belum dikonfirmasi, dan indikator koneksi. Detail Peringatan memuat posisi sambaran terhadap radius lokasi. Halaman Konfirmasi dan Laporan Tindak Lanjut dioptimalkan untuk ponsel, sedangkan Konfigurasi hanya untuk pengelola fasilitas. Sesuai Subbab \ref{subsec:dashboard-spasial}, status ditempatkan sebagai elemen paling menonjol, sedangkan formulir tindak lanjut dibuat sesingkat mungkin agar dapat diisi di lapangan.
+
+\subsection{Implementasi dan Pengujian Unit}
+\label{subsec:implementasi-unit}
+Implementasi dilakukan per modul mengikuti ketergantungan antarmodul, yaitu basis data serta konfigurasi dan akses pengguna (FR-02, FR-08), integrasi data perangkat (FR-01), penentuan status (FR-03), penyampaian peringatan dan rekomendasi (FR-04, FR-09), \textit{dashboard} (FR-05), lalu konfirmasi, tindak lanjut, dan jejak audit (FR-06, FR-07). Modul konfigurasi dikerjakan lebih dahulu karena aturan dan peringatan bergantung pada parameter organisasi. Data masukan disediakan oleh simulator yang mengirim data sambaran dan sinyal aktif sesuai spesifikasi pada Subbab \ref{subsubsec:antarmuka-integrasi}. Dengan simulator, setiap skenario dapat diulang secara terkendali, termasuk kondisi batas dan perangkat yang berhenti mengirim data. Simulator yang sama dipakai pada pengujian dan demonstrasi.
+
+Pengujian unit menggunakan Jest pada modul berlogika kritis, terutama mesin aturan, pemeriksaan bentuk data, dan pencatatan \textit{log} audit. Kasus uji mesin aturan disusun dari tabel keputusan dan mencakup nilai batas. Contohnya adalah jarak yang tepat sama dengan radius, jarak yang sedikit melebihi radius, waktu tunggu yang tepat berakhir, dan sinyal aktif yang umurnya tepat mencapai batas kesegaran. Nilai batas diuji khusus karena kesalahan operator perbandingan paling mudah terjadi di sana.
+
+\subsection{Pengujian Sistem}
+\label{subsec:pengujian-sistem}
+Pengujian sistem mencakup pengujian integrasi, fungsional, dan nonfungsional menggunakan data simulasi sesuai spesifikasi antarmuka data.
+
+\subsubsection{Pengujian Integrasi}
+\label{subsubsec:pengujian-integrasi}
+Pengujian integrasi memastikan data mengalir dengan benar antarmodul, mulai dari pengiriman data simulator, pemeriksaan bentuk data, penentuan status, penyimpanan, pembaruan \textit{dashboard}, pengiriman \textit{web push notification} dan \textit{pop-up}, hingga konfirmasi dan laporan tindak lanjut yang tampil pada Jejak Audit. Kesesuaian alur navigasi dengan BPMN dan \textit{Use Case Diagram} juga diperiksa pada tahap ini.
+
+\subsubsection{Pengujian Fungsional}
+\label{subsubsec:pengujian-fungsional}
+Pengujian fungsional menggunakan \textit{black box testing} dengan teknik \textit{equivalence partitioning} dan pengujian nilai batas untuk memverifikasi FR-01 hingga FR-09 \autocite{wulandari2022, suharyono2024}. Partisi masukan logika peringatan meliputi sambaran di dalam radius bahaya, di antara radius bahaya dan radius waspada, di luar radius waspada, serta sinyal aktif yang melewati batas kesegaran. Rencana skenario pengujian dirangkum pada Tabel \ref{tab:skenario-fungsional}.
+
+\input{tables/bab5-skenario-fungsional.tex}
+
+\subsubsection{Pengujian Nonfungsional}
+\label{subsubsec:pengujian-nonfungsional}
+Pengujian nonfungsional memverifikasi target NFR-01 hingga NFR-07 pada Tabel \ref{tab:kebutuhan-nonfungsional}, dengan rencana pada Tabel \ref{tab:pengujian-nonfungsional}.
+
+\input{tables/bab5-pengujian-nonfungsional.tex}
+
+% =====================================================================
+\section{Demonstrasi Aplikasi}
+\label{sec:demonstrasi}
+
+Fase \textit{Demonstration} \autocite{peffers2007} menunjukkan bahwa aplikasi dapat digunakan untuk menjawab permasalahan. Demonstrasi dilakukan oleh peneliti dengan data simulasi dan menjalankan peran pengelola fasilitas, operator K3, dan pekerja secara bergantian pada \textit{desktop} dan ponsel, lalu didokumentasikan dalam rekaman dan tangkapan layar. Skenarionya adalah sebagai berikut.
+\begin{enumerate}
+    \item \textbf{Badai mendekati lokasi.} Sambaran bergerak dari luar radius waspada hingga masuk radius bahaya, sehingga status berubah dari aman ke waspada lalu bahaya, dan setiap perubahan memicu peringatan beserta rekomendasi ke ponsel serta \textit{pop-up} pada \textit{dashboard}. Jarak sambaran saat peringatan pertama diterima dicatat untuk Subbab \ref{subsec:perbandingan-usulan} (P-01, P-03, P-04).
+    \item \textbf{Badai menjauh dan pencabutan status.} Status turun bertahap dan baru kembali aman setelah waktu tunggu berakhir tanpa naik turun ketika sambaran terputus-putus, lalu peringatan dikirim sebagai tanda aktivitas boleh dilanjutkan (P-02).
+    \item \textbf{Perangkat berhenti mengirim data.} Setelah batas kesegaran terlampaui, status berubah menjadi gangguan dan operator K3 diminta memeriksa perangkat serta kembali ke pengamatan langsung sesuai SOP (KT-1).
+    \item \textbf{Pemantauan banyak lokasi.} Operator K3 memantau beberapa lokasi dengan status berbeda dan peringatan belum dikonfirmasi dalam satu \textit{dashboard}, lalu membuka posisi sambaran terhadap radius setiap lokasi (P-03, KT-2).
+    \item \textbf{Tindak lanjut dan jejak audit.} Operator K3 mengonfirmasi peringatan dan melaporkan tindakan yang sesuai maupun tidak sesuai rekomendasi beserta alasannya, lalu pengelola fasilitas menelusuri jejak audit berdasarkan lokasi dan waktu (P-05).
+    \item \textbf{Dua organisasi dengan konfigurasi berbeda.} Rangkaian sambaran yang sama pada Organisasi A dan B (Tabel \ref{tab:nilai-parameter}) menghasilkan status dan rekomendasi berbeda sesuai konfigurasi masing-masing (P-02).
+    \item \textbf{Kontrol akses.} Operator K3 membuka halaman Konfigurasi, pekerja membuka peringatan lokasi lain, dan akses dilakukan tanpa sesi. Sistem harus menolak seluruhnya (P-05).
+    \item \textbf{Notifikasi gagal terkirim.} Salah satu penerima memiliki langganan notifikasi yang sudah tidak berlaku. Kegagalan dicatat beserta alasannya, sedangkan peringatan tetap tampil sebagai \textit{pop-up} dan pada daftar belum dikonfirmasi (P-04, P-05).
+\end{enumerate}
+
+% =====================================================================
+\section{Evaluasi Aplikasi}
+\label{sec:evaluasi-aplikasi}
+
+Fase \textit{Evaluation} membandingkan tujuan solusi pada Subbab \ref{subsec:objectives} dengan hasil yang teramati pada demonstrasi \autocite{peffers2007}. Evaluasi terdiri atas verifikasi, yang memeriksa kesesuaian perangkat lunak dengan spesifikasinya, dan validasi, yang memeriksa pemenuhan kebutuhan pengguna yang sebenarnya \autocite{sommerville2011}. Verifikasi dilakukan melalui pengujian hipotesis berdasarkan hasil Subbab \ref{subsec:pengujian-sistem}. Karena pengujian dengan petir nyata dan penerapan operasional tidak memungkinkan, validasi dilakukan secara analitis dengan evaluasi deskriptif berupa argumen terinformasi dan skenario \autocite{hevner2004}, yaitu perbandingan kondisi saat ini dan kondisi usulan serta analisis pemenuhan masalah.
+
+\subsection{Verifikasi Fungsi dan Pengujian Hipotesis}
+\label{subsec:verifikasi-hipotesis}
+Setiap kriteria penerimaan H\textsubscript{1} pada Subbab \ref{sec:hipotesis} diturunkan menjadi satu metrik terukur, ditambah satu metrik kelengkapan implementasi, sebagaimana disajikan pada Tabel \ref{tab:metrik-evaluasi}.
+
+\input{tables/bab5-metrik-evaluasi.tex}
+
+H\textsubscript{1} diterima apabila M-1 hingga M-4 mencapai target pada setiap skenario. Apabila minimal satu tidak tercapai, H\textsubscript{0} diterima. M-5 tidak menentukan hipotesis, tetapi menunjukkan apakah seluruh kebutuhan pada Bab \ref{chap:analisis-masalah} telah terimplementasi.
+
+\subsection{Perbandingan Kondisi Saat Ini dan Kondisi Usulan}
+\label{subsec:perbandingan-usulan}
+Proses pada Gambar \ref{fig:model-asis} dibandingkan dengan hasil skenario demonstrasi pada empat aspek, yaitu waktu diketahuinya ancaman, cara informasi sampai kepada operator K3, dasar pengambilan keputusan, dan dokumentasi keputusan, sebagaimana disajikan pada Tabel \ref{tab:kerangka-perbandingan}.
+
+\input{tables/bab5-kerangka-perbandingan.tex}
+
+Pada aspek waktu diketahuinya ancaman, hasilnya bergantung pada konfigurasi. Radius waspada 32~km pada Organisasi B melebihi jangkauan terdengarnya guntur, sehingga status waspada dapat muncul sebelum guntur terdengar. Radius 16~km pada Organisasi A berada di dalam jangkauan tersebut. Pada konfigurasi ini, keunggulan aplikasi bukan pada jarak, tetapi pada peringatan yang dipicu oleh deteksi perangkat dengan aturan yang sama di setiap lokasi, bukan oleh personel yang kebetulan mendengar guntur. Karena menggunakan data simulasi, hasil ini bersifat ilustratif dan bukan ukuran kinerja deteksi perangkat.
+
+\subsection{Analisis Pemenuhan Masalah}
+\label{subsec:analisis-pemenuhan}
+Setiap masalah dan kebutuhan turunan pada Subbab \ref{subsec:identifikasi-masalah} dipetakan ke fitur dan skenario demonstrasi terkait, lalu dinilai berdasarkan hasil pengujian dan rekaman demonstrasi. Masalah dinyatakan terjawab apabila seluruh skenario terkait berhasil, terjawab sebagian apabila sebagian berhasil, dan belum terjawab apabila tidak ada yang berhasil. Kerangkanya disajikan pada Tabel \ref{tab:pemenuhan-masalah}.
+
+\input{tables/bab5-pemenuhan-masalah.tex}
+
+Evaluasi bersifat iteratif. Apabila metrik belum tercapai atau masalah belum terjawab, aplikasi diperbaiki dan pengujian atau demonstrasi terkait diulang, diperkirakan dalam satu hingga dua siklus \autocite{peffers2007}. Evaluasi ini bersifat buatan karena menggunakan data simulasi, tanpa penerapan operasional maupun penilaian pengguna. Kesesuaian dengan sektor di luar kelistrikan juga baru ditunjukkan melalui kemampuan konfigurasi. Keterbatasan ini, bersama akurasi deteksi perangkat, integrasi dengan jaringan regional, dan uji coba operasional, didokumentasikan sebagai saran pengembangan.
+
+% =====================================================================
+\section{Linimasa Pengerjaan}
+\label{sec:linimasa}
+
+Tabel \ref{tab:linimasa} menyajikan rencana linimasa kegiatan setelah Seminar Proposal Tugas Akhir pada Desember 2026 hingga target penyelesaian pada Agustus 2027, termasuk waktu cadangan untuk mengantisipasi kendala teknis maupun nonteknis.
+
+\input{tables/bab5-linimasa.tex}
+
+% =====================================================================
+\section{Analisis Risiko dan Mitigasi}
+\label{sec:risiko}
+
+Tabel \ref{tab:risiko} menyajikan risiko yang dapat menghambat pengerjaan atau menurunkan kualitas hasil akhir beserta strategi mitigasinya.
+
+\input{tables/bab5-risiko.tex}

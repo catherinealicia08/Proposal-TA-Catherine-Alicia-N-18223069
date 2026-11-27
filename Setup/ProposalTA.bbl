@@ -19,7 +19,45 @@
 
 \refsection{0}
   \datalist[entry]{apa/apasortcite//global/global/global}
-    \entry{affandy2025rancangan}{article}{}{}
+    \entry{adekoya2005}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=348a6289b2828fd41a05a619c68e73f6}{%
+           family={Adekoya},
+           familyi={A\bibinitperiod},
+           given={Nelson},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a59bfd22161110b1a0b9765536bc7a96}{%
+           family={Nolte},
+           familyi={N\bibinitperiod},
+           given={Kurt\bibnamedelima B.},
+           giveni={K\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{fullhash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{fullhashraw}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{bibnamehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authorbibnamehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authornamehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authorfullhash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authorfullhashraw}{43a2365b961bae85fe59cab522f1e1dc}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Environmental Health}
+      \field{number}{9}
+      \field{title}{Struck-by-Lightning Deaths in the {United States}}
+      \field{volume}{67}
+      \field{year}{2005}
+      \field{pages}{45\bibrangedash 50}
+      \range{pages}{6}
+    \endentry
+    \entry{affandy2025}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=94740ed796934c1f5e1def134630e95a}{%
            family={Affandy},
@@ -66,23 +104,50 @@
       \verb 10.23960/jitet.v13i3S1.7797
       \endverb
     \endentry
-    \entry{apirp2003}{report}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=faa19dfd62ceba9f3daff11938e9905d}{%
-           family={{American Petroleum Institute}},
-           familyi={A\bibinitperiod}}}%
+    \entry{anggraini2024}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=164d589e0d453d9c6fbc9ee602f4e4ce}{%
+           family={Anggraini},
+           familyi={A\bibinitperiod},
+           given={Welly},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71df38d5e198b5a9a92b90095e219d0d}{%
+           family={Rasyidi},
+           familyi={R\bibinitperiod},
+           given={Ratu\bibnamedelimb Dwi\bibnamedelima Gustia},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66919a02f225e90a7b772c06f203dc3f}{%
+           family={Yusandika},
+           familyi={Y\bibinitperiod},
+           given={Ajo\bibnamedelima Dian},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c83f5e7fb9f6c18ee40be951b5f34ed0}{%
+           family={{Sodikin}},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=c949e26932e896ea45311cb9e84ebdc1}{%
+           family={Rawuni},
+           familyi={R\bibinitperiod},
+           given={Lisma},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f046722953613e4f40ab140c26d8421e}{%
+           family={Amalia},
+           familyi={A\bibinitperiod},
+           given={Putri},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
       }
-      \list{institution}{1}{%
-        {American Petroleum Institute}%
-      }
-      \strng{namehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{fullhash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{fullhashraw}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{bibnamehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authorbibnamehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authornamehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authorfullhash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authorfullhashraw}{faa19dfd62ceba9f3daff11938e9905d}
+      \strng{namehash}{67557113e3310226130a4df58f541c7c}
+      \strng{fullhash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{fullhashraw}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{bibnamehash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{authorbibnamehash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{authornamehash}{67557113e3310226130a4df58f541c7c}
+      \strng{authorfullhash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{authorfullhashraw}{047c84d27bd9f78cd6fdb13d7eb92298}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
@@ -90,17 +155,17 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{{API RP 2003}: Protection Against Ignitions Arising out of Static, Lightning, and Stray Currents}
-      \field{type}{Standar}
-      \field{year}{2015}
-      \verb{urlraw}
-      \verb https://www.api.org/
-      \endverb
-      \verb{url}
-      \verb https://www.api.org/
+      \field{journaltitle}{E3S Web of Conferences}
+      \field{title}{{CG} (Cloud-To-Ground) Lightning Strike Distribution Patterns in {Bandar Lampung} and {South Lampung} in 2022}
+      \field{volume}{482}
+      \field{year}{2024}
+      \field{pages}{03001}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1051/e3sconf/202448203001
       \endverb
     \endentry
-    \entry{atif2025rethinking}{inbook}{}{}
+    \entry{atif2025}{inbook}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=3fa46c18d4a72f3fa91cc3fc7d90c940}{%
            family={Atif},
@@ -114,6 +179,13 @@
            given={M.\bibnamedelimi A.},
            giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=3fa46c18d4a72f3fa91cc3fc7d90c940}{%
+           family={Atif},
+           familyi={A\bibinitperiod},
+           given={Amara},
+           giveni={A\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Sydney}%
@@ -129,6 +201,10 @@
       \strng{authornamehash}{8adf8c35a1c07b37fcb855b89833fea3}
       \strng{authorfullhash}{8adf8c35a1c07b37fcb855b89833fea3}
       \strng{authorfullhashraw}{8adf8c35a1c07b37fcb855b89833fea3}
+      \strng{editorbibnamehash}{3fa46c18d4a72f3fa91cc3fc7d90c940}
+      \strng{editornamehash}{3fa46c18d4a72f3fa91cc3fc7d90c940}
+      \strng{editorfullhash}{3fa46c18d4a72f3fa91cc3fc7d90c940}
+      \strng{editorfullhashraw}{3fa46c18d4a72f3fa91cc3fc7d90c940}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
@@ -140,10 +216,10 @@
       \field{title}{Rethinking Business Decisions: The Synergy of Decision Support System, Analytics, Business Intelligence, Artificial Intelligence, and Data Science}
       \field{year}{2025}
       \verb{urlraw}
-      \verb https://oercollective.caul.edu.au/decoding-data/?p=221
+      \verb https://opus.lib.uts.edu.au/bitstream/10453/197204/2/R.pdf
       \endverb
       \verb{url}
-      \verb https://oercollective.caul.edu.au/decoding-data/?p=221
+      \verb https://opus.lib.uts.edu.au/bitstream/10453/197204/2/R.pdf
       \endverb
     \endentry
     \entry{bach2023}{article}{}{}
@@ -216,6 +292,53 @@
       \verb{doi}
       \verb 10.1109/TVCG.2022.3209448
       \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/2205.00757
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/2205.00757
+      \endverb
+    \endentry
+    \entry{bmkg2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=171156bb15536aa154eb78739a67b4cc}{%
+           family={{Badan Meteorologi, Klimatologi, dan Geofisika}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=6556633bb6a4c31fa2ece03c22bdb51f}{%
+           family={BMKG},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{fullhash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{fullhashraw}{171156bb15536aa154eb78739a67b4cc}
+      \strng{bibnamehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{authorbibnamehash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{authornamehash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{authorfullhash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{authorfullhashraw}{171156bb15536aa154eb78739a67b4cc}
+      \strng{shortauthorbibnamehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{shortauthornamehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{shortauthorfullhash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{shortauthorfullhashraw}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Laman Geofisika Potensial BMKG}
+      \field{note}{Diakses 20 November 2026}
+      \field{title}{Sambaran Petir {Real-time}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.bmkg.go.id/geofisika-potensial/petir-realtime
+      \endverb
+      \verb{url}
+      \verb https://www.bmkg.go.id/geofisika-potensial/petir-realtime
+      \endverb
     \endentry
     \entry{bagby2022}{report}{}{}
       \name{author}{2}{}{%
@@ -261,20 +384,38 @@
       \verb https://sti.srs.gov/fulltext/SRNL-STI-2022-00364.pdf
       \endverb
     \endentry
-    \entry{budiyanto2026}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=2de232c2abfc6bde5924d33defd3893f}{%
-           family={{Budiyanto}},
-           familyi={B\bibinitperiod}}}%
+    \entry{biornhansen2017}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5c8e112d05da505cd7165215cfa04054}{%
+           family={Bi{ø}rn-Hansen},
+           familyi={B\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3925028a8aaf685ded3c7145910ea018}{%
+           family={Majchrzak},
+           familyi={M\bibinitperiod},
+           given={Tim\bibnamedelima A.},
+           giveni={T\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4bdedc4a344574bd6e841adf103f322e}{%
+           family={Gr{ø}nli},
+           familyi={G\bibinitperiod},
+           given={Tor-Morten},
+           giveni={T\bibinithyphendelim M\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{fullhash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{fullhashraw}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{bibnamehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authorbibnamehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authornamehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authorfullhash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authorfullhashraw}{2de232c2abfc6bde5924d33defd3893f}
+      \list{publisher}{1}{%
+        {SciTePress}%
+      }
+      \strng{namehash}{5e66edb7eb51e12cdf8016225d4ab501}
+      \strng{fullhash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{fullhashraw}{04a9591061bb49f70b1681792fdeb810}
+      \strng{bibnamehash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{authorbibnamehash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{authornamehash}{5e66edb7eb51e12cdf8016225d4ab501}
+      \strng{authorfullhash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{authorfullhashraw}{04a9591061bb49f70b1681792fdeb810}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
@@ -282,18 +423,75 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Jurnal Teknologi Informasi}
-      \field{number}{2}
-      \field{title}{Pengembangan Sistem Informasi Administrasi Desa Menggunakan Metode Waterfall}
-      \field{volume}{20}
-      \field{year}{2026}
-      \field{pages}{83\bibrangedash 89}
-      \range{pages}{7}
+      \field{journaltitle}{Proceedings of the 13th International Conference on Web Information Systems and Technologies (WEBIST)}
+      \field{title}{Progressive Web Apps: The Possible Web-native Unifier for Mobile Development}
+      \field{year}{2017}
+      \field{pages}{344\bibrangedash 351}
+      \range{pages}{8}
       \verb{doi}
-      \verb 10.47111/jti.v20i2.25438
+      \verb 10.5220/0006353703440351
+      \endverb
+      \verb{urlraw}
+      \verb https://www.scitepress.org/Papers/2017/63537/63537.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.scitepress.org/Papers/2017/63537/63537.pdf
       \endverb
     \endentry
-    \entry{denov2025review}{article}{}{}
+    \entry{bozicek2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f6d1f64eef57c03e2ed7d036fbe31a11}{%
+           family={Božiček},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8ec87681029cdd3d6f80843dc034abc4}{%
+           family={Franc},
+           familyi={F\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b6558b847f3a9dcf21f1f6bd8488309}{%
+           family={Filipović-Grčić},
+           familyi={F\bibinithyphendelim G\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d12874f6b73d3d592bcade07e62471f4}
+      \strng{fullhash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{fullhashraw}{4503b05e12c1dba962e019c1796631e9}
+      \strng{bibnamehash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{authorbibnamehash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{authornamehash}{d12874f6b73d3d592bcade07e62471f4}
+      \strng{authorfullhash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{authorfullhashraw}{4503b05e12c1dba962e019c1796631e9}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energies}
+      \field{number}{6}
+      \field{title}{Early Warning Weather Hazard System for Power System Control}
+      \field{volume}{15}
+      \field{year}{2022}
+      \field{pages}{2085}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/en15062085
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/1996-1073/15/6/2085/pdf
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/1996-1073/15/6/2085/pdf
+      \endverb
+    \endentry
+    \entry{denov2025}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=dd71341382d6a69b5cd12940c15ca380}{%
            family={Denov},
@@ -325,13 +523,63 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Energies}
       \field{number}{15}
-      \field{title}{Review of {NFPA 780} Standard Compliance for Improved Lightning Protection in {Indonesia's} Oil and Gas Industry}
+      \field{title}{Review of {NFPA} 780 Standard Compliance for Improved Lightning Protection in {Indonesia}'s Oil and Gas Industry}
       \field{volume}{18}
       \field{year}{2025}
       \field{pages}{4002}
       \range{pages}{1}
       \verb{doi}
       \verb 10.3390/en18154002
+      \endverb
+    \endentry
+    \entry{denov2023}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=dd71341382d6a69b5cd12940c15ca380}{%
+           family={Denov},
+           familyi={D\bibinitperiod},
+           given={Bryan},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=604af27f510bc056a2a2a7845d0cf2e2}{%
+           family={Hidayat},
+           familyi={H\bibinitperiod},
+           given={Syarif},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d8507a3caf693128d027c971b6756882}{%
+           family={{Suwarno}},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=b3cf55e75aa824bcd5a7529aae83c750}{%
+           family={Zoro},
+           familyi={Z\bibinitperiod},
+           given={Reynaldo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{14f8f7cb3b48cca41f71d540f1dccd4c}
+      \strng{fullhash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{fullhashraw}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{bibnamehash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{authorbibnamehash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{authornamehash}{14f8f7cb3b48cca41f71d540f1dccd4c}
+      \strng{authorfullhash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{authorfullhashraw}{21f3a9ce53e4764809a0a8614004db65}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energies}
+      \field{number}{17}
+      \field{title}{A Method to Obtain Lightning Peak Current in {Indonesia}}
+      \field{volume}{16}
+      \field{year}{2023}
+      \field{pages}{6342}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/en16176342
       \endverb
     \endentry
     \entry{ec2023auditability}{misc}{}{}
@@ -355,7 +603,7 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Interoperable Europe, European Interoperability Reference Architecture (EIRA)}
+      \field{howpublished}{Interoperable Europe Portal, European Interoperability Reference Architecture (EIRA)}
       \field{title}{Auditability}
       \field{year}{2023}
       \verb{urlraw}
@@ -365,32 +613,44 @@
       \verb https://interoperable-europe.ec.europa.eu/taxonomy/term/19433
       \endverb
     \endentry
-    \entry{fette2011websocket}{report}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=cdf249d29ccc7edcf24f6bfef0893ebd}{%
-           family={Fette},
+    \entry{farlen2019}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=c11fa00c17b91eacd123ce23a2f91b04}{%
+           family={Farlen},
            familyi={F\bibinitperiod},
-           given={Ian},
-           giveni={I\bibinitperiod},
+           given={Eki},
+           giveni={E\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=8fa97ca9bca09f72482fe5f985ecef60}{%
-           family={Melnikov},
-           familyi={M\bibinitperiod},
-           given={Alexey},
-           giveni={A\bibinitperiod},
+        {{un=0,uniquepart=base,hash=880939eee5b1b1d82c7db93858a485dd}{%
+           family={Setyawan},
+           familyi={S\bibinitperiod},
+           given={Andhy\bibnamedelima Dharma},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=13c7358a13d1ad0ae8899299c309b312}{%
+           family={Prasetyo},
+           familyi={P\bibinitperiod},
+           given={Didit},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=104061b820c335e7cf87477ed03623bb}{%
+           family={Cahyaningrum},
+           familyi={C\bibinitperiod},
+           given={Devy},
+           giveni={D\bibinitperiod},
            givenun=0}}%
       }
-      \list{institution}{1}{%
-        {Internet Engineering Task Force}%
+      \list{publisher}{1}{%
+        {IEEE}%
       }
-      \strng{namehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{fullhash}{a413dbe318e95f69f8330db28642e805}
-      \strng{fullhashraw}{a413dbe318e95f69f8330db28642e805}
-      \strng{bibnamehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authorbibnamehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authornamehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authorfullhash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authorfullhashraw}{a413dbe318e95f69f8330db28642e805}
+      \strng{namehash}{bc45f7f4eaee5cf18b113a83e45be2e9}
+      \strng{fullhash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{fullhashraw}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{bibnamehash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{authorbibnamehash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{authornamehash}{bc45f7f4eaee5cf18b113a83e45be2e9}
+      \strng{authorfullhash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{authorfullhashraw}{c6a423f6c7186b382cd8a01eb1721c49}
       \field{sortinit}{F}
       \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{extradatescope}{labelyear}
@@ -398,15 +658,96 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{number}{6455}
+      \field{journaltitle}{2019 International Conference on Technologies and Policies in Electric Power \& Energy}
+      \field{title}{Lightning Detection Monitoring System for Identification Transmission Line Fault in {PLN Trans JBT}}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.1109/IEEECONF48524.2019.9102500
+      \endverb
+    \endentry
+    \entry{fette2011}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1057c0ce811151df0862cf5b26064896}{%
+           family={Fette},
+           familyi={F\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2f848d58c5d28e172fbc9ab51a059f6e}{%
+           family={Melnikov},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{fullhash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{fullhashraw}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{bibnamehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authorbibnamehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authornamehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authorfullhash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authorfullhashraw}{a384119ffa0f3414225b956a30c34bd9}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{RFC 6455, Internet Engineering Task Force}
       \field{title}{The {WebSocket} Protocol}
-      \field{type}{RFC}
       \field{year}{2011}
       \verb{urlraw}
       \verb https://www.rfc-editor.org/rfc/rfc6455
       \endverb
       \verb{url}
       \verb https://www.rfc-editor.org/rfc/rfc6455
+      \endverb
+    \endentry
+    \entry{glinz2007}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=31fc7bf87c14555468ed4931596ca491}{%
+           family={Glinz},
+           familyi={G\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Delhi, India}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{fullhash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{fullhashraw}{31fc7bf87c14555468ed4931596ca491}
+      \strng{bibnamehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authorbibnamehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authornamehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authorfullhash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authorfullhashraw}{31fc7bf87c14555468ed4931596ca491}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 15th IEEE International Requirements Engineering Conference (RE '07)}
+      \field{title}{On Non-Functional Requirements}
+      \field{year}{2007}
+      \field{pages}{21\bibrangedash 26}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/RE.2007.45
+      \endverb
+      \verb{urlraw}
+      \verb https://files.ifi.uzh.ch/rerg/amadeus/publications/papers/RE07_Glinz.pdf
+      \endverb
+      \verb{url}
+      \verb https://files.ifi.uzh.ch/rerg/amadeus/publications/papers/RE07_Glinz.pdf
       \endverb
     \endentry
     \entry{gooris2022}{article}{}{}
@@ -447,10 +788,10 @@
            given={Zeyu},
            giveni={Z\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=8ada8cd244824a05bc9e08b92dfb8f40}{%
+        {{un=0,uniquepart=base,hash=e2e297dee3ed5d0b150f2e74d6a0de91}{%
            family={Jang},
            familyi={J\bibinitperiod},
-           given={Wonhyeok},
+           given={Wonyeok},
            giveni={W\bibinitperiod},
            givenun=0}}%
         {{un=0,uniquepart=base,hash=d33784c66e9e571322c4ca7414748d9e}{%
@@ -467,13 +808,13 @@
         {IEEE}%
       }
       \strng{namehash}{b5ed19cd1d522091097cc7091992d088}
-      \strng{fullhash}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{fullhashraw}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{bibnamehash}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{authorbibnamehash}{519d1c16ec7bef80125994d63134cfe1}
+      \strng{fullhash}{af8c127b7bfe67f95b640de405c94332}
+      \strng{fullhashraw}{af8c127b7bfe67f95b640de405c94332}
+      \strng{bibnamehash}{af8c127b7bfe67f95b640de405c94332}
+      \strng{authorbibnamehash}{af8c127b7bfe67f95b640de405c94332}
       \strng{authornamehash}{b5ed19cd1d522091097cc7091992d088}
-      \strng{authorfullhash}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{authorfullhashraw}{519d1c16ec7bef80125994d63134cfe1}
+      \strng{authorfullhash}{af8c127b7bfe67f95b640de405c94332}
+      \strng{authorfullhashraw}{af8c127b7bfe67f95b640de405c94332}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -491,7 +832,54 @@
       \verb https://overbye.engr.tamu.edu/wp-content/uploads/sites/146/2022/02/preprint_2022016774_ARCHIVE.pdf
       \endverb
     \endentry
-    \entry{harsono2017lightning}{article}{}{}
+    \entry{hanifan2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ff2adca53ac406492d0767643df536d6}{%
+           family={Hanifan},
+           familyi={H\bibinitperiod},
+           given={Hafid},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6c570b469fed8d1df07a1dda8cd47bbf}{%
+           family={Fajri},
+           familyi={F\bibinitperiod},
+           given={Ika\bibnamedelima Nur},
+           giveni={I\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{fullhash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{fullhashraw}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{bibnamehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authorbibnamehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authornamehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authorfullhash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authorfullhashraw}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information System Journal (INFOS)}
+      \field{number}{2}
+      \field{title}{Analisis dan Implementasi Progressive Web App ({PWA}) serta Fitur Notifikasi pada Sistem Informasi Pendaftaran Volunteer {VolHub}}
+      \field{volume}{7}
+      \field{year}{2024}
+      \field{pages}{104\bibrangedash 117}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.24076/infosjournal.2024v7i02.1986
+      \endverb
+      \verb{urlraw}
+      \verb https://jurnal.amikom.ac.id/index.php/infos/article/download/1986/705/10020
+      \endverb
+      \verb{url}
+      \verb https://jurnal.amikom.ac.id/index.php/infos/article/download/1986/705/10020
+      \endverb
+    \endentry
+    \entry{harsono2017}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=535c9ff0df80f39f04260e8b1a5993ac}{%
            family={Harsono},
@@ -511,6 +899,12 @@
            given={Nur\bibnamedelima Widi},
            giveni={N\bibinitperiod\bibinitdelim W\bibinitperiod},
            givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Palembang, Indonesia}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
       }
       \strng{namehash}{c0796a1297fea28983a8f7a9890e0cb5}
       \strng{fullhash}{be7af449bf119c981549c291383267ed}
@@ -520,7 +914,6 @@
       \strng{authornamehash}{c0796a1297fea28983a8f7a9890e0cb5}
       \strng{authorfullhash}{be7af449bf119c981549c291383267ed}
       \strng{authorfullhashraw}{be7af449bf119c981549c291383267ed}
-      \field{extraname}{1}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{extradatescope}{labelyear}
@@ -529,90 +922,46 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{2017 International Conference on Electrical Engineering and Computer Science (ICECOS)}
-      \field{title}{Lightning Data Mapping of {West Java Province}}
+      \field{title}{Lightning Data Mapping of {West Java} Province}
       \field{year}{2017}
       \field{pages}{300\bibrangedash 304}
       \range{pages}{5}
     \endentry
-    \entry{harsono2019overview}{article}{}{}
+    \entry{hevner2004}{article}{}{}
       \name{author}{4}{}{%
-        {{un=0,uniquepart=base,hash=535c9ff0df80f39f04260e8b1a5993ac}{%
-           family={Harsono},
+        {{un=0,uniquepart=base,hash=e054261c7f1739e1ba1db0a45e385c1b}{%
+           family={Hevner},
            familyi={H\bibinitperiod},
-           given={Brian\bibnamedelimb Bramantyo\bibnamedelimb S.\bibnamedelimi D.\bibnamedelimi A.},
-           giveni={B\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={Alan\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=911c6712f697dd6ada2ff40a860b94f0}{%
-           family={Jintaka},
-           familyi={J\bibinitperiod},
-           given={Dhandis\bibnamedelima Rito},
-           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=6197b1aea907c8781f0a9b49080fd6c2}{%
-           family={Priambodo},
-           familyi={P\bibinitperiod},
-           given={Nur\bibnamedelima Widi},
-           giveni={N\bibinitperiod\bibinitdelim W\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=f7356049b9b019ea337146066c1ca9b6}{%
-           family={Munir},
+        {{un=0,uniquepart=base,hash=5aec260b5b1381edc4b8ff6755f2d543}{%
+           family={March},
            familyi={M\bibinitperiod},
-           given={Buyung\bibnamedelima Sofiarto},
-           giveni={B\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Salvatore\bibnamedelima T.},
+           giveni={S\bibinitperiod\bibinitdelim T\bibinitperiod},
            givenun=0}}%
-      }
-      \list{location}{1}{%
-        {Yogyakarta, Indonesia}%
-      }
-      \strng{namehash}{c0796a1297fea28983a8f7a9890e0cb5}
-      \strng{fullhash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{fullhashraw}{3219353e7a8b69a9979718db3ae30870}
-      \strng{bibnamehash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{authorbibnamehash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{authornamehash}{c0796a1297fea28983a8f7a9890e0cb5}
-      \strng{authorfullhash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{authorfullhashraw}{3219353e7a8b69a9979718db3ae30870}
-      \field{extraname}{2}
-      \field{sortinit}{H}
-      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{2019 5th International Conference on Science and Technology (ICST)}
-      \field{title}{An Overview of Lightning Data Evaluation in {Central Java Province} for Transmission Line Management}
-      \field{year}{2019}
-    \endentry
-    \entry{haryanti2024}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=9a0886c472164454053f807a6410a1e2}{%
-           family={Haryanti},
-           familyi={H\bibinitperiod},
-           given={Tining},
-           giveni={T\bibinitperiod},
+        {{un=0,uniquepart=base,hash=c518c214dc9e77148493e9ea47f505ab}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Jinsoo},
+           giveni={J\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=cc8545f36e51df773ca26cfe2f64a2fe}{%
-           family={Rakhmawati},
+        {{un=0,uniquepart=base,hash=65565df90d4793da7a2f20e5e1b07345}{%
+           family={Ram},
            familyi={R\bibinitperiod},
-           given={Nur\bibnamedelima Aini},
-           giveni={N\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=21ac0a677c2824d63186b4d190e0ba6b}{%
-           family={Subriadi},
-           familyi={S\bibinitperiod},
-           given={Apol\bibnamedelima Pribadi},
-           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Sudha},
+           giveni={S\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{8d148a4e1b145cb3bfe30a241108b403}
-      \strng{fullhash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{fullhashraw}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{bibnamehash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{authorbibnamehash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{authornamehash}{8d148a4e1b145cb3bfe30a241108b403}
-      \strng{authorfullhash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{authorfullhashraw}{5a937d2f773a9b50c84fc1a68d8711b5}
+      \strng{namehash}{77b3350005135e016e7a83431f326d8f}
+      \strng{fullhash}{b163bef761d9a2c79a3d232595321775}
+      \strng{fullhashraw}{b163bef761d9a2c79a3d232595321775}
+      \strng{bibnamehash}{b163bef761d9a2c79a3d232595321775}
+      \strng{authorbibnamehash}{b163bef761d9a2c79a3d232595321775}
+      \strng{authornamehash}{77b3350005135e016e7a83431f326d8f}
+      \strng{authorfullhash}{b163bef761d9a2c79a3d232595321775}
+      \strng{authorfullhashraw}{b163bef761d9a2c79a3d232595321775}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{extradatescope}{labelyear}
@@ -620,18 +969,15 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Systems Engineering}
+      \field{journaltitle}{MIS Quarterly}
       \field{number}{1}
-      \field{title}{Measuring the Digital Transformation Maturity Level Independently with the Design Science Research Methodology}
-      \field{volume}{27}
-      \field{year}{2024}
-      \field{pages}{159\bibrangedash 176}
-      \range{pages}{18}
-      \verb{urlraw}
-      \verb https://repository.um-surabaya.ac.id/id/eprint/10029/
-      \endverb
-      \verb{url}
-      \verb https://repository.um-surabaya.ac.id/id/eprint/10029/
+      \field{title}{Design Science in Information Systems Research}
+      \field{volume}{28}
+      \field{year}{2004}
+      \field{pages}{75\bibrangedash 105}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.2307/25148625
       \endverb
     \endentry
     \entry{hoang2025}{article}{}{}
@@ -674,39 +1020,39 @@
            given={Hiep\bibnamedelima Van},
            giveni={H\bibinitperiod\bibinitdelim V\bibinitperiod},
            givenun=1}}%
-        {{un=0,uniquepart=base,hash=335119222a3c8b1e5ee19486288c9785}{%
+        {{un=0,uniquepart=base,hash=408a608a168c04cd638879f22ed4b299}{%
            family={Do},
            familyi={D\bibinitperiod},
-           given={Ngoc\bibnamedelima Thuy},
+           given={N.\bibnamedelimi T.},
            giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=fdd58894ff3c7279aac5ea9796c1766c}{%
+        {{un=0,uniquepart=base,hash=25ccd90f8295fb8e8479542a7b8fae25}{%
            family={Bui},
            familyi={B\bibinitperiod},
-           given={Ngoc\bibnamedelima Minh},
+           given={N.\bibnamedelimi M.},
            giveni={N\bibinitperiod\bibinitdelim M\bibinitperiod},
            givenun=0}}%
-        {{un=1,uniquepart=given,hash=468030bacdc3da3e2725fd1bdff62665}{%
+        {{un=1,uniquepart=given,hash=363147223bf9f0667fc2a991cfbdd42e}{%
            family={Nguyen},
            familyi={N\bibinitperiod},
-           given={Nhu\bibnamedelima Vinh},
+           given={N.\bibnamedelimi V.},
            giveni={N\bibinitperiod\bibinitdelim V\bibinitperiod},
            givenun=1}}%
-        {{un=0,uniquepart=base,hash=45f9f563e6be3f7d28089984a0e11ec8}{%
+        {{un=0,uniquepart=base,hash=d994d9707d36e9ef318fcd9b833b3d75}{%
            family={Duong},
            familyi={D\bibinitperiod},
-           given={Quang\bibnamedelima Ve},
+           given={Q.\bibnamedelimi V.},
            giveni={Q\bibinitperiod\bibinitdelim V\bibinitperiod},
            givenun=0}}%
       }
       \strng{namehash}{f0b1e6f61e5c9006300e3a00a2d9ead3}
-      \strng{fullhash}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{fullhashraw}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{bibnamehash}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{authorbibnamehash}{7664e74bdb2e60775254ddea1d9acfad}
+      \strng{fullhash}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{fullhashraw}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{bibnamehash}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{authorbibnamehash}{e6d948f01100c50d154edb02f2a8fa61}
       \strng{authornamehash}{f0b1e6f61e5c9006300e3a00a2d9ead3}
-      \strng{authorfullhash}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{authorfullhashraw}{7664e74bdb2e60775254ddea1d9acfad}
+      \strng{authorfullhash}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{authorfullhashraw}{e6d948f01100c50d154edb02f2a8fa61}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{extradatescope}{labelyear}
@@ -725,66 +1071,89 @@
       \verb 10.3390/atmos16121335
       \endverb
     \endentry
-    \entry{iec2020thunderstorm}{report}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=1bfbc8812fd493bd4a6c196b196d1291}{%
-           family={{International Electrotechnical Commission}},
-           familyi={I\bibinitperiod}}}%
+    \entry{jiang2023}{article}{}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=1090edf76e866982a274014a19ee1489}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Ruijiao},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b41c39b9cc03a4c3a04d9983957c7b4b}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Guoping},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd282429914677b6b7283131273503b2}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shudong},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ef459c2d19ba2eb901e63e3eb6e2d20}{%
+           family={Xue},
+           familyi={X\bibinitperiod},
+           given={Bing},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=41c20d0ad19028ddfc8607b3ab50df48}{%
+           family={Xie},
+           familyi={X\bibinitperiod},
+           given={Zhengshuai},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=84c506b137a5faf9909ed1a1c90115bc}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Tingzhao},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2c48170a0744251d8d391ec6f5c0f859}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Kuoyin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d8aa4a54823e715b8d80330ecb16c899}{%
+           family={Ding},
+           familyi={D\bibinitperiod},
+           given={Jin},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d5abc2bb8b63e34f5900d20b76d168e}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Xiaoxiang},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
       }
-      \list{institution}{1}{%
-        {International Electrotechnical Commission}%
-      }
-      \strng{namehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{bibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorbibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authornamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \field{extraname}{1}
-      \field{sortinit}{I}
-      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \strng{namehash}{accfdbfdc5e4cc75e3d15a7d427657f4}
+      \strng{fullhash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{fullhashraw}{324c704aefd7d386bd67bba415a34e93}
+      \strng{bibnamehash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{authorbibnamehash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{authornamehash}{accfdbfdc5e4cc75e3d15a7d427657f4}
+      \strng{authorfullhash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{authorfullhashraw}{324c704aefd7d386bd67bba415a34e93}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{{IEC 62793:2020} Thunderstorm Warning Systems -- Protection Against Lightning}
-      \field{type}{Standar}
-      \field{year}{2020}
+      \field{journaltitle}{Natural Hazards and Earth System Sciences}
+      \field{title}{Characteristics of Cloud-to-Ground Lightning ({CG}) and Differences between +{CG} and −{CG} Strokes in {China} regarding the {China National Lightning Detection Network}}
+      \field{volume}{23}
+      \field{year}{2023}
+      \field{pages}{3747\bibrangedash 3759}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.5194/nhess-23-3747-2023
+      \endverb
     \endentry
-    \entry{iec62305_2024}{report}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=1bfbc8812fd493bd4a6c196b196d1291}{%
-           family={{International Electrotechnical Commission}},
-           familyi={I\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {International Electrotechnical Commission}%
-      }
-      \strng{namehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{bibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorbibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authornamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \field{extraname}{2}
-      \field{sortinit}{I}
-      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{edition}{Edisi ke-3}
-      \field{title}{{IEC 62305-1:2024} Protection Against Lightning -- {Part 1}: General Principles}
-      \field{type}{Standar}
-      \field{year}{2024}
-    \endentry
-    \entry{mangili2026analisis}{article}{}{}
+    \entry{mangili2026}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=5d3867eac418f51415b10fbafa4b69f5}{%
            family={Mangili},
@@ -826,14 +1195,78 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{issn}{2775-8583}
       \field{journaltitle}{Magnetic: Research Journal of Physics and It's Application}
       \field{number}{2}
-      \field{title}{Analisis Spasiotemporal Kerapatan Sambaran Petir Jenis Cloud To Ground Berdasarkan Ketinggian dan Kepadatan Bangunan di {Kota Kupang} Tahun 2023-2025}
+      \field{title}{Analisis Spasiotemporal Kerapatan Sambaran Petir Jenis Cloud to Ground Berdasarkan Ketinggian dan Kepadatan Bangunan di {Kota Kupang} Tahun 2023--2025}
       \field{volume}{6}
       \field{year}{2026}
       \field{pages}{597\bibrangedash 609}
       \range{pages}{13}
+    \endentry
+    \entry{mialdeaflor2019}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=1bad21d1c2b528e07c404b7b41963e67}{%
+           family={Mialdea-Flor},
+           familyi={M\bibinithyphendelim F\bibinitperiod},
+           given={Ismael},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16a0758bded86a3cba4cbf77b82fec78}{%
+           family={Segura-Garcia},
+           familyi={S\bibinithyphendelim G\bibinitperiod},
+           given={Jaume},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05e71d484da78cd9e607eb66f16d7f5b}{%
+           family={Felici-Castell},
+           familyi={F\bibinithyphendelim C\bibinitperiod},
+           given={Santiago},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3609a8677eafd9ab6978e5ad07c4f8f3}{%
+           family={Garcia-Pineda},
+           familyi={G\bibinithyphendelim P\bibinitperiod},
+           given={Miguel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=83f4ad074d7238b5a1bd9b34f5971cf6}{%
+           family={Alcaraz-Calero},
+           familyi={A\bibinithyphendelim C\bibinitperiod},
+           given={Jose\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=309ac210ac2653face467f0b6e8b3f09}{%
+           family={Navarro-Camba},
+           familyi={N\bibinithyphendelim C\bibinitperiod},
+           given={Enrique},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ec89ddb462401805fec22540e8f5f609}
+      \strng{fullhash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{fullhashraw}{086ae6b917da4d344550386255d6cc9c}
+      \strng{bibnamehash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{authorbibnamehash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{authornamehash}{ec89ddb462401805fec22540e8f5f609}
+      \strng{authorfullhash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{authorfullhashraw}{086ae6b917da4d344550386255d6cc9c}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Electronics}
+      \field{number}{12}
+      \field{title}{Development of a Low-Cost {IoT} System for Lightning Strike Detection and Location}
+      \field{volume}{8}
+      \field{year}{2019}
+      \field{pages}{1512}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/electronics8121512
+      \endverb
     \endentry
     \entry{nielsen1993}{book}{}{}
       \name{author}{1}{}{%
@@ -947,44 +1380,39 @@
       \field{type}{techreport}
       \field{year}{2014}
       \verb{urlraw}
-      \verb https://www.omg.org/spec/BPMN/2.0.2/PDF
+      \verb https://www.omg.org/spec/BPMN/2.0.2/
       \endverb
       \verb{url}
-      \verb https://www.omg.org/spec/BPMN/2.0.2/PDF
+      \verb https://www.omg.org/spec/BPMN/2.0.2/
       \endverb
     \endentry
-    \entry{osha2021lightning}{report}{}{}
-      \name{author}{2}{}{%
+    \entry{osha2016}{report}{}{}
+      \name{author}{1}{}{%
         {{hash=4c494074a916bd3af06330ce20c4a84c}{%
            family={{Occupational Safety and Health Administration}},
            familyi={O\bibinitperiod}}}%
-        {{hash=a3c099e4dce8cbc85550fb626412d882}{%
-           family={{National Oceanic and Atmospheric Administration}},
-           familyi={N\bibinitperiod}}}%
       }
-      \name{shortauthor}{2}{}{%
+      \name{shortauthor}{1}{}{%
         {{un=0,uniquepart=base,hash=7b95917312740e2be161a373be1bdce9}{%
-           family={{OSHA}},
+           family={OSHA},
            familyi={O\bibinitperiod}}}%
-        {{un=0,uniquepart=base,hash=ccf4fedea4dc4f2f8d4b497515012150}{%
-           family={{NOAA}},
-           familyi={N\bibinitperiod}}}%
       }
-      \list{institution}{1}{%
-        {U.S. Department of Labor}%
+      \list{institution}{2}{%
+        {U.S. Department of Labor, Occupational Safety}%
+        {Health Administration}%
       }
-      \strng{namehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{fullhash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{fullhashraw}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{bibnamehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{authorbibnamehash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{authornamehash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{authorfullhash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{authorfullhashraw}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{shortauthorbibnamehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{shortauthornamehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{shortauthorfullhash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{shortauthorfullhashraw}{7f05389b28f3059a135ebeab1af84a9f}
+      \strng{namehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{fullhash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{fullhashraw}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{bibnamehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{authorbibnamehash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{authornamehash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{authorfullhash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{authorfullhashraw}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{shortauthorbibnamehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{shortauthornamehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{shortauthorfullhash}{7b95917312740e2be161a373be1bdce9}
+      \strng{shortauthorfullhashraw}{7b95917312740e2be161a373be1bdce9}
       \field{sortinit}{O}
       \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
       \field{extradatescope}{labelyear}
@@ -992,12 +1420,48 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{number}{FS-3863}
+      \field{month}{5}
+      \field{number}{OSHA FS-3863}
       \field{title}{Lightning Safety When Working Outdoors}
       \field{type}{Fact Sheet}
-      \field{year}{2021}
+      \field{year}{2016}
     \endentry
-    \entry{peffers2007design}{article}{}{}
+    \entry{owasp2021}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b0d7a4bf1a0878d4e92cdd7461e48710}{%
+           family={{OWASP Foundation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {OWASP Foundation}%
+      }
+      \strng{namehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{bibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorbibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authornamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{10}
+      \field{title}{Application Security Verification Standard 4.0.3}
+      \field{type}{techreport}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://github.com/OWASP/ASVS/raw/v4.0.3/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0.3-en.pdf
+      \endverb
+      \verb{url}
+      \verb https://github.com/OWASP/ASVS/raw/v4.0.3/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0.3-en.pdf
+      \endverb
+    \endentry
+    \entry{peffers2007}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=3127efe8cdd4557b7228a8724f568529}{%
            family={Peffers},
@@ -1024,9 +1488,6 @@
            giveni={S\bibinitperiod},
            givenun=0}}%
       }
-      \list{publisher}{1}{%
-        {Taylor \& Francis}%
-      }
       \strng{namehash}{4ccaed1d47a4875e5f027cdf2d20bbca}
       \strng{fullhash}{0d82c455b50c2b184d97697dac2e8660}
       \strng{fullhashraw}{0d82c455b50c2b184d97697dac2e8660}
@@ -1049,42 +1510,137 @@
       \field{year}{2007}
       \field{pages}{45\bibrangedash 77}
       \range{pages}{33}
+      \verb{doi}
+      \verb 10.2753/MIS0742-1222240302
+      \endverb
     \endentry
-    \entry{santis1989lightning}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=05272633e75e1b78ced67e39209781ba}{%
-           family={Santis},
-           familyi={S\bibinitperiod},
-           given={L.\bibnamedelimi D.},
-           giveni={L\bibinitperiod\bibinitdelim D\bibinitperiod},
+    \entry{perezperez2013}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=43b8fc09b5dfda9f4f9e0094029163cf}{%
+           family={Pérez-Pérez},
+           familyi={P\bibinithyphendelim P\bibinitperiod},
+           given={Diego\bibnamedelimb de\bibnamedelima Jesús},
+           giveni={D\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92fc1a7890e4ff9793a20014bfc24e90}{%
+           family={Herrera-Murcia},
+           familyi={H\bibinithyphendelim M\bibinitperiod},
+           given={Javier\bibnamedelima Gustavo},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=838207d12c3ecbbebcd0388541608d41}{%
+           family={Pérez-González},
+           familyi={P\bibinithyphendelim G\bibinitperiod},
+           given={Ernesto},
+           giveni={E\bibinitperiod},
            givenun=0}}%
       }
       \list{location}{1}{%
-        {Washington, DC}%
+        {Belo Horizonte, Brazil}%
       }
       \list{publisher}{1}{%
-        {U.S. Bureau of Mines}%
+        {IEEE}%
       }
-      \strng{namehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{fullhash}{05272633e75e1b78ced67e39209781ba}
-      \strng{fullhashraw}{05272633e75e1b78ced67e39209781ba}
-      \strng{bibnamehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authorbibnamehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authornamehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authorfullhash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authorfullhashraw}{05272633e75e1b78ced67e39209781ba}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \strng{namehash}{9479d868d8c1ff303a6488f6e74c8c0b}
+      \strng{fullhash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{fullhashraw}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{bibnamehash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{authorbibnamehash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{authornamehash}{9479d868d8c1ff303a6488f6e74c8c0b}
+      \strng{authorfullhash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{authorfullhashraw}{2c8a3b7c0381cacb74531862a69328b4}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Proceedings of the 23rd International Conference of Safety in Mines Research Institutes}
-      \field{title}{Lightning Warning for Explosives Handlers}
-      \field{year}{1989}
+      \field{journaltitle}{2013 International Symposium on Lightning Protection (XII SIPDA)}
+      \field{title}{Experimental Detection Efficiency Evaluation for a Lightning Location System on a Mountainous Region}
+      \field{year}{2013}
+      \field{pages}{73\bibrangedash 78}
+      \range{pages}{6}
     \endentry
-    \entry{shubri2023seasonal}{article}{}{}
+    \entry{roszkowska2013}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6b8eea4d6a506e741541ddf2df4fbed4}{%
+           family={Roszkowska},
+           familyi={R\bibinitperiod},
+           given={Ewa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{fullhash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{fullhashraw}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{bibnamehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authorbibnamehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authornamehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authorfullhash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authorfullhashraw}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Optimum. Studia Ekonomiczne}
+      \field{number}{5(65)}
+      \field{title}{Rank Ordering Criteria Weighting Methods -- A Comparative Overview}
+      \field{year}{2013}
+      \field{pages}{14\bibrangedash 33}
+      \range{pages}{20}
+      \verb{urlraw}
+      \verb https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2189/1/02_Ewa%20ROSZKOWSKA.pdf
+      \endverb
+      \verb{url}
+      \verb https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2189/1/02_Ewa%20ROSZKOWSKA.pdf
+      \endverb
+    \endentry
+    \entry{rozikan2025}{report}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e1576b1aa48f0fb4633360eafe28e60c}{%
+           family={{Rozikan}},
+           familyi={R\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=0807a2c94b3eeaa6e1f551a8a0b90b01}{%
+           family={{Suwarto}},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=8c0719abfd15d815a553ec1b37f365ce}{%
+           family={Hendrastuti},
+           familyi={H\bibinitperiod},
+           given={Novita},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Stasiun Geofisika Kelas II Pasuruan, Badan Meteorologi, Klimatologi, dan Geofisika}%
+      }
+      \list{location}{1}{%
+        {Pasuruan}%
+      }
+      \strng{namehash}{038f41d76ceac3bd19bb2b5e88b50b99}
+      \strng{fullhash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{fullhashraw}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{bibnamehash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{authorbibnamehash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{authornamehash}{038f41d76ceac3bd19bb2b5e88b50b99}
+      \strng{authorfullhash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{authorfullhashraw}{0fbcb0094f7d8731e517dda9c98240dd}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{2}
+      \field{title}{Monitoring dan Analisis Sambaran Petir di {Stasiun Geofisika Kelas II Pasuruan} Tahun 2024}
+      \field{type}{techreport}
+      \field{year}{2025}
+    \endentry
+    \entry{shubri2023}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=9f6efe55bca27553137ad760edf0609c}{%
            family={Shubri},
@@ -1122,7 +1678,7 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Jurnal Penelitian Pendidikan IPA}
       \field{number}{11}
-      \field{title}{Seasonal and Diurnal Variation of Lightning Over {Java} Region and Its Relationship with Aerosol}
+      \field{title}{Seasonal and Diurnal Variation of Lightning over {Java} Region and Its Relationship with Aerosol}
       \field{volume}{9}
       \field{year}{2023}
       \field{pages}{9516\bibrangedash 9523}
@@ -1131,7 +1687,51 @@
       \verb 10.29303/jppipa.v9i11.4784
       \endverb
     \endentry
-    \entry{siswanto2022analisis}{article}{}{}
+    \entry{sidauruk2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=39b0219601a17b75f92b9e5d175547ab}{%
+           family={Sidauruk},
+           familyi={S\bibinitperiod},
+           given={Petrick\bibnamedelima Mikhael},
+           giveni={P\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5122f90a7d0e8d78d7edfd9939500de}{%
+           family={Sumaryo},
+           familyi={S\bibinitperiod},
+           given={Sony},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1689dd18d3cd57fbf54d01e65cb3a24a}{%
+           family={Kurniawan},
+           familyi={K\bibinitperiod},
+           given={Ekki},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5ed3dcd42d151113f01741a1c5129f65}
+      \strng{fullhash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{fullhashraw}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{bibnamehash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{authorbibnamehash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{authornamehash}{5ed3dcd42d151113f01741a1c5129f65}
+      \strng{authorfullhash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{authorfullhashraw}{68ef6fd132d9501de1eea4828a377c1b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{e-Proceeding of Engineering}
+      \field{number}{4}
+      \field{title}{Sistem Pendeteksi Dini Petir}
+      \field{volume}{11}
+      \field{year}{2024}
+      \field{pages}{2535\bibrangedash 2540}
+      \range{pages}{6}
+    \endentry
+    \entry{siswanto2022}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=8d873fef34473a32481665ecac727d30}{%
            family={Siswanto},
@@ -1140,7 +1740,7 @@
            giveni={A\bibinitperiod},
            givenun=0}}%
         {{un=0,uniquepart=base,hash=ce6f85cb2dd240faadc712db52b57358}{%
-           family={Junaedi},
+           family={{Junaedi}},
            familyi={J\bibinitperiod}}}%
         {{un=0,uniquepart=base,hash=cb06c9913c5a9c1b8994cb05d0200111}{%
            family={Soleh},
@@ -1170,19 +1770,13 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{MESTRO JURNAL}
+      \field{journaltitle}{MESTRO Jurnal Ilmiah}
       \field{number}{01}
-      \field{title}{Analisis Efek Sambaran Petir Pada Sistem Proteksi Tanki Tampung Crude Oil Di {PT. Pertamina Balongan Indramayu}}
+      \field{title}{Analisis Efek Sambaran Petir pada Sistem Proteksi Tanki Tampung Crude Oil di {PT. Pertamina Balongan Indramayu}}
       \field{volume}{4}
       \field{year}{2022}
-      \verb{urlraw}
-      \verb https://jurnal.publikasi-untagcirebon.ac.id/index.php/mestro/article/view/367
-      \endverb
-      \verb{url}
-      \verb https://jurnal.publikasi-untagcirebon.ac.id/index.php/mestro/article/view/367
-      \endverb
     \endentry
-    \entry{sommerville2011software}{book}{}{}
+    \entry{sommerville2011}{book}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=70341b3bfcce7026902f4eb1e4111b58}{%
            family={Sommerville},
@@ -1192,7 +1786,7 @@
            givenun=0}}%
       }
       \list{location}{1}{%
-        {Boston}%
+        {Boston, MA}%
       }
       \list{publisher}{1}{%
         {Addison-Wesley}%
@@ -1216,7 +1810,178 @@
       \field{title}{Software Engineering}
       \field{year}{2011}
     \endentry
-    \entry{tofani2018lightning}{article}{}{}
+    \entry{stageofpasuruan2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e03dc4bd76153847b25a57ecabaa4a5f}{%
+           family={{Stasiun Geofisika Pasuruan}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Badan Meteorologi, Klimatologi, dan Geofisika}%
+      }
+      \list{location}{1}{%
+        {Pasuruan}%
+      }
+      \strng{namehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{fullhash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{fullhashraw}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{bibnamehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authorbibnamehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authornamehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authorfullhash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authorfullhashraw}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Buletin Geofisika {Juni} 2026}
+      \field{type}{techreport}
+      \field{year}{2026}
+    \endentry
+    \entry{stillwell1981}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7a3eba5dc5f94b25195ab10b677678d7}{%
+           family={Stillwell},
+           familyi={S\bibinitperiod},
+           given={William\bibnamedelima G.},
+           giveni={W\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e9a506cc0d6b55a3c5f649a0a165a9c}{%
+           family={Seaver},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=79a605bf085b35da9b81b07c324cc8f2}{%
+           family={Edwards},
+           familyi={E\bibinitperiod},
+           given={Ward},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{390620fde4c9d2cd8200a1203b6085aa}
+      \strng{fullhash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{fullhashraw}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{bibnamehash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{authorbibnamehash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{authornamehash}{390620fde4c9d2cd8200a1203b6085aa}
+      \strng{authorfullhash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{authorfullhashraw}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Organizational Behavior and Human Performance}
+      \field{number}{1}
+      \field{title}{A Comparison of Weight Approximation Techniques in Multiattribute Utility Decision Making}
+      \field{volume}{28}
+      \field{year}{1981}
+      \field{pages}{62\bibrangedash 77}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1016/0030-5073(81)90015-5
+      \endverb
+    \endentry
+    \entry{suharyono2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=8894a8bfa776d17de28cf1a82b347b85}{%
+           family={Suharyono},
+           familyi={S\bibinitperiod},
+           given={Farra\bibnamedelimb Wardah\bibnamedelima Gracillaria},
+           giveni={F\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7024d4d0b0ffbe7c1c391e7e398ad73b}{%
+           family={{Kartini}},
+           familyi={K\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=b73e84b5b811ad35e78d74ee183ba48c}{%
+           family={Junaidi},
+           familyi={J\bibinitperiod},
+           given={Achmad},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1884dc0948b871141c784c4af9d872ec}
+      \strng{fullhash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{fullhashraw}{d695b520ac46bd91b81996e398e6769e}
+      \strng{bibnamehash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{authorbibnamehash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{authornamehash}{1884dc0948b871141c784c4af9d872ec}
+      \strng{authorfullhash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{authorfullhashraw}{d695b520ac46bd91b81996e398e6769e}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{JATI (Jurnal Mahasiswa Teknik Informatika)}
+      \field{number}{1}
+      \field{title}{Penerapan Metode Boundary Value Analysis dan Equivalence Partitioning dalam Pengujian Black Box untuk Aplikasi {SIADITA}}
+      \field{volume}{8}
+      \field{year}{2024}
+      \field{pages}{1013\bibrangedash 1020}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://ejournal.itn.ac.id/jati/article/download/8921/5144
+      \endverb
+      \verb{url}
+      \verb https://ejournal.itn.ac.id/jati/article/download/8921/5144
+      \endverb
+    \endentry
+    \entry{thomson2016}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=633ddec4da4af3fe3e181d564a4f7203}{%
+           family={Thomson},
+           familyi={T\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d997881e75419742a203b11dceb9b2df}{%
+           family={Damaggio},
+           familyi={D\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=098a8b8e352607997c11a6bde52c1462}{%
+           family={Raymor},
+           familyi={R\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{435e02406fcad908a53fd4d64b3633eb}
+      \strng{fullhash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{fullhashraw}{68881060553a8b403d5a4af7676b47d7}
+      \strng{bibnamehash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{authorbibnamehash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{authornamehash}{435e02406fcad908a53fd4d64b3633eb}
+      \strng{authorfullhash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{authorfullhashraw}{68881060553a8b403d5a4af7676b47d7}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{RFC 8030, Internet Engineering Task Force}
+      \field{title}{Generic Event Delivery Using {HTTP} Push}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://www.rfc-editor.org/rfc/rfc8030
+      \endverb
+      \verb{url}
+      \verb https://www.rfc-editor.org/rfc/rfc8030
+      \endverb
+    \endentry
+    \entry{tofani2018}{article}{}{}
       \name{author}{5}{}{%
         {{un=0,uniquepart=base,hash=b1343d64efef983df013190058603d00}{%
            family={Tofani},
@@ -1249,6 +2014,12 @@
            giveni={B\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
       }
+      \list{location}{1}{%
+        {Balikpapan, Indonesia}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
       \strng{namehash}{4128a9cb0fa1d40b096b9f68153c90bc}
       \strng{fullhash}{cc9497ce4d74fb32bb17f3158b90b732}
       \strng{fullhashraw}{cc9497ce4d74fb32bb17f3158b90b732}
@@ -1267,92 +2038,44 @@
       \field{journaltitle}{2018 2nd Borneo International Conference on Applied Mathematics and Engineering (BICAME)}
       \field{title}{Lightning Activity Evaluation in {South Sumatera} Region}
       \field{year}{2018}
+      \field{pages}{313\bibrangedash 316}
+      \range{pages}{4}
       \verb{doi}
       \verb 10.1109/BICAME45512.2018.1570505913
       \endverb
     \endentry
-    \entry{utama2019dampak}{article}{}{}
+    \entry{veness2022}{misc}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=111e043a03293108a3662bca5b73e655}{%
-           family={Utama},
-           familyi={U\bibinitperiod},
-           given={Budi},
-           giveni={B\bibinitperiod},
+        {{un=0,uniquepart=base,hash=d6401e75c61e6630661820cb19e3d460}{%
+           family={Veness},
+           familyi={V\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{111e043a03293108a3662bca5b73e655}
-      \strng{fullhash}{111e043a03293108a3662bca5b73e655}
-      \strng{fullhashraw}{111e043a03293108a3662bca5b73e655}
-      \strng{bibnamehash}{111e043a03293108a3662bca5b73e655}
-      \strng{authorbibnamehash}{111e043a03293108a3662bca5b73e655}
-      \strng{authornamehash}{111e043a03293108a3662bca5b73e655}
-      \strng{authorfullhash}{111e043a03293108a3662bca5b73e655}
-      \strng{authorfullhashraw}{111e043a03293108a3662bca5b73e655}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \strng{namehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{fullhash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{fullhashraw}{d6401e75c61e6630661820cb19e3d460}
+      \strng{bibnamehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authorbibnamehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authornamehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authorfullhash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authorfullhashraw}{d6401e75c61e6630661820cb19e3d460}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{issn}{1907-5995}
-      \field{journaltitle}{Prosiding Nasional Rekayasa Teknologi Industri dan Informasi XIV Tahun 2019 (ReTII)}
-      \field{title}{Dampak Tegangan Induksi Petir pada Tangki Penyimpanan Bahan Bakar Cair Flammable}
-      \field{year}{2019}
-      \field{pages}{306\bibrangedash 316}
-      \range{pages}{11}
-      \verb{urlraw}
-      \verb https://journal.itny.ac.id/index.php/ReTII/article/view/1187
-      \endverb
-      \verb{url}
-      \verb https://journal.itny.ac.id/index.php/ReTII/article/view/1187
-      \endverb
-    \endentry
-    \entry{utama2022analisis}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=111e043a03293108a3662bca5b73e655}{%
-           family={Utama},
-           familyi={U\bibinitperiod},
-           given={Budi},
-           giveni={B\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=1c0c6b6aca0a29ab5d3a60e70e355b2f}{%
-           family={Suparta},
-           familyi={S\bibinitperiod},
-           given={Wayan},
-           giveni={W\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=1c4a2e530958a60f0ad3c7444c93aa49}{%
-           family={Dulhadi},
-           familyi={D\bibinitperiod}}}%
-      }
-      \strng{namehash}{80b276444d9a53b520bd932453775892}
-      \strng{fullhash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{fullhashraw}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{bibnamehash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{authorbibnamehash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{authornamehash}{80b276444d9a53b520bd932453775892}
-      \strng{authorfullhash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{authorfullhashraw}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{KURVATEK}
-      \field{number}{1}
-      \field{title}{Analisis Awal Kebakaran Tangki {36 T-102 Pertalite} Pada Kawasan {Refinery Unit IV Cilacap} - {Jawa Tengah}}
-      \field{volume}{7}
+      \field{howpublished}{Movable Type Scripts}
+      \field{title}{Calculate Distance, Bearing and More between Latitude/Longitude Points}
       \field{year}{2022}
-      \field{pages}{1\bibrangedash 12}
-      \range{pages}{12}
       \verb{urlraw}
-      \verb https://journal.itny.ac.id/index.php/krvtk/article/view/3129
+      \verb https://www.movable-type.co.uk/scripts/latlong.html
       \endverb
       \verb{url}
-      \verb https://journal.itny.ac.id/index.php/krvtk/article/view/3129
+      \verb https://www.movable-type.co.uk/scripts/latlong.html
       \endverb
     \endentry
     \entry{wan2023}{article}{}{}
@@ -1424,6 +2147,12 @@
       \verb{doi}
       \verb 10.3389/fenrg.2023.1220867
       \endverb
+      \verb{urlraw}
+      \verb https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2023.1220867/pdf
+      \endverb
+      \verb{url}
+      \verb https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2023.1220867/pdf
+      \endverb
     \endentry
     \entry{wandi2023}{article}{}{}
       \name{author}{2}{}{%
@@ -1433,21 +2162,21 @@
            given={Ivander\bibnamedelima Achmad},
            giveni={I\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=795f611cbaed212ef4d7f7aef855a588}{%
+        {{un=0,uniquepart=base,hash=85358e2413759f9fb4f31396d31ebe19}{%
            family={Ashari},
            familyi={A\bibinitperiod},
-           given={Ahmad},
+           given={A.},
            giveni={A\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{fullhash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{fullhashraw}{1983c2edc79049b4c68002cc7592b740}
-      \strng{bibnamehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authorbibnamehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authornamehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authorfullhash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authorfullhashraw}{1983c2edc79049b4c68002cc7592b740}
+      \strng{namehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{fullhash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{fullhashraw}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{bibnamehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authorbibnamehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authornamehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authorfullhash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authorfullhashraw}{aafe95b14b4f061b087dffde68da0d36}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
       \field{extradatescope}{labelyear}
@@ -1463,6 +2192,85 @@
       \verb{doi}
       \verb 10.22146/ijeis.83569
       \endverb
+      \verb{urlraw}
+      \verb https://jurnal.ugm.ac.id/ijeis/article/download/83569/36335
+      \endverb
+      \verb{url}
+      \verb https://jurnal.ugm.ac.id/ijeis/article/download/83569/36335
+      \endverb
+    \endentry
+    \entry{webkit2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c8a2a7ea1bdd4b64ba1bb76a04340d07}{%
+           family={{WebKit}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{fullhash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{fullhashraw}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{bibnamehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authorbibnamehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authornamehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authorfullhash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authorfullhashraw}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{WebKit Blog}
+      \field{title}{Web Push for Web Apps on {iOS} and {iPadOS}}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://webkit.org/?p=13878
+      \endverb
+      \verb{url}
+      \verb https://webkit.org/?p=13878
+      \endverb
+    \endentry
+    \entry{wibowo2019}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=31b699abb5da2783752a50e025db7b1d}{%
+           family={Wibowo},
+           familyi={W\bibinitperiod},
+           given={Ari\bibnamedelima Mukti},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3cf55e75aa824bcd5a7529aae83c750}{%
+           family={Zoro},
+           familyi={Z\bibinitperiod},
+           given={Reynaldo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Bandung, Indonesia}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{fullhash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{fullhashraw}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{bibnamehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authorbibnamehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authornamehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authorfullhash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authorfullhashraw}{a6352a58d08a75e00e67256e94fefee3}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2019 International Conference on Electrical Engineering and Informatics (ICEEI)}
+      \field{title}{{Jakarta} Lightning Detection System}
+      \field{year}{2019}
+      \field{pages}{678\bibrangedash 681}
+      \range{pages}{4}
     \endentry
     \entry{wicaksana2026}{article}{}{}
       \name{author}{3}{}{%
@@ -1502,7 +2310,7 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{JATI (Jurnal Mahasiswa Teknik Informatika)}
       \field{number}{4}
-      \field{title}{Implementasi Metode Rule-Based untuk Penentuan Status pada Early Warning System Banjir Berbasis {Internet of Things}}
+      \field{title}{Implementasi Metode Rule-Based untuk Penentuan Status pada Early Warning System Banjir Berbasis Internet of Things}
       \field{volume}{10}
       \field{year}{2026}
       \field{pages}{7191\bibrangedash 7198}
@@ -1514,23 +2322,60 @@
       \verb https://ejournal.itn.ac.id/jati/article/download/18834/9954/
       \endverb
     \endentry
-    \entry{wmo2022}{report}{}{}
+    \entry{wmo2018}{report}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=a0976dd5c26a3096c852635be8d95c80}{%
+        {{hash=a0976dd5c26a3096c852635be8d95c80}{%
            family={{World Meteorological Organization}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=6a138dcc5fa8e6c023943659c38b4e09}{%
+           family={WMO},
            familyi={W\bibinitperiod}}}%
       }
       \list{institution}{1}{%
         {World Meteorological Organization}%
       }
-      \strng{namehash}{a0976dd5c26a3096c852635be8d95c80}
+      \list{location}{1}{%
+        {Geneva}%
+      }
+      \strng{namehash}{6a138dcc5fa8e6c023943659c38b4e09}
       \strng{fullhash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{fullhashraw}{a0976dd5c26a3096c852635be8d95c80}
-      \strng{bibnamehash}{a0976dd5c26a3096c852635be8d95c80}
+      \strng{bibnamehash}{6a138dcc5fa8e6c023943659c38b4e09}
       \strng{authorbibnamehash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{authornamehash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{authorfullhash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{authorfullhashraw}{a0976dd5c26a3096c852635be8d95c80}
+      \strng{shortauthorbibnamehash}{6a138dcc5fa8e6c023943659c38b4e09}
+      \strng{shortauthornamehash}{6a138dcc5fa8e6c023943659c38b4e09}
+      \strng{shortauthorfullhash}{6a138dcc5fa8e6c023943659c38b4e09}
+      \strng{shortauthorfullhashraw}{6a138dcc5fa8e6c023943659c38b4e09}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Multi-hazard Early Warning Systems: A Checklist. Outcome of the First Multi-hazard Early Warning Conference, 22 to 23 May 2017, {Cancún}, {Mexico}}
+      \field{type}{techreport}
+      \field{year}{2018}
+    \endentry
+    \entry{w3c2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bdea812935506778c291249971f80655}{%
+           family={{World Wide Web Consortium}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{bdea812935506778c291249971f80655}
+      \strng{fullhash}{bdea812935506778c291249971f80655}
+      \strng{fullhashraw}{bdea812935506778c291249971f80655}
+      \strng{bibnamehash}{bdea812935506778c291249971f80655}
+      \strng{authorbibnamehash}{bdea812935506778c291249971f80655}
+      \strng{authornamehash}{bdea812935506778c291249971f80655}
+      \strng{authorfullhash}{bdea812935506778c291249971f80655}
+      \strng{authorfullhashraw}{bdea812935506778c291249971f80655}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
       \field{extradatescope}{labelyear}
@@ -1538,14 +2383,14 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{{Early Warnings for All}: Executive Action Plan 2023-2027}
-      \field{type}{techreport}
-      \field{year}{2022}
+      \field{howpublished}{W3C Candidate Recommendation Draft, 17 November 2026}
+      \field{title}{Service Workers}
+      \field{year}{2026}
       \verb{urlraw}
-      \verb https://library.wmo.int/doc_num.php?explnum_id=11426
+      \verb https://www.w3.org/TR/service-workers/
       \endverb
       \verb{url}
-      \verb https://library.wmo.int/doc_num.php?explnum_id=11426
+      \verb https://www.w3.org/TR/service-workers/
       \endverb
     \endentry
     \entry{wulandari2022}{article}{}{}
@@ -1608,11 +2453,129 @@
       \range{pages}{8}
       \verb{doi}
       \verb 10.32493/jtsi.v5i2.17561
+      \endverb
+      \verb{urlraw}
+      \verb https://openjournal.unpam.ac.id/index.php/JTSI/article/download/17561/pdf/52300
+      \endverb
+      \verb{url}
+      \verb https://openjournal.unpam.ac.id/index.php/JTSI/article/download/17561/pdf/52300
+      \endverb
+    \endentry
+    \entry{yates2021}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=c78f34ff8d2829884341633a371c9eaf}{%
+           family={Yates},
+           familyi={Y\bibinitperiod},
+           given={Roy\bibnamedelima D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28cad7753b180615a51ae31ed528cd09}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Yin},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=44dd3a545179d3f62b4462d4fe3e07c3}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi Richard},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0,
+           suffix={III},
+           suffixi={I\bibinitperiod},
+           suffixun=0}}%
+        {{un=0,uniquepart=base,hash=6c47564f9b82af378b5a68fe125a5f28}{%
+           family={Kaul},
+           familyi={K\bibinitperiod},
+           given={Sanjit\bibnamedelima K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49353c700bada22fe887ad63758946b1}{%
+           family={Modiano},
+           familyi={M\bibinitperiod},
+           given={Eytan},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66a4fd77a0cff6ec008fde578d16c268}{%
+           family={Ulukus},
+           familyi={U\bibinitperiod},
+           given={Sennur},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f2576e5fa6060dec2789548ec3fa9d38}
+      \strng{fullhash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{fullhashraw}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{bibnamehash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{authorbibnamehash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{authornamehash}{f2576e5fa6060dec2789548ec3fa9d38}
+      \strng{authorfullhash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{authorfullhashraw}{49bc7cf4cc883bc50d9467884437cc02}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Journal on Selected Areas in Communications}
+      \field{number}{5}
+      \field{title}{Age of Information: An Introduction and Survey}
+      \field{volume}{39}
+      \field{year}{2021}
+      \field{pages}{1183\bibrangedash 1210}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1109/JSAC.2021.3065072
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/2007.08564
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/2007.08564
       \endverb
     \endentry
   \enddatalist
   \datalist[entry]{apa/global//global/global/global}
-    \entry{affandy2025rancangan}{article}{}{}
+    \entry{adekoya2005}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=348a6289b2828fd41a05a619c68e73f6}{%
+           family={Adekoya},
+           familyi={A\bibinitperiod},
+           given={Nelson},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a59bfd22161110b1a0b9765536bc7a96}{%
+           family={Nolte},
+           familyi={N\bibinitperiod},
+           given={Kurt\bibnamedelima B.},
+           giveni={K\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{fullhash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{fullhashraw}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{bibnamehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authorbibnamehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authornamehash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authorfullhash}{43a2365b961bae85fe59cab522f1e1dc}
+      \strng{authorfullhashraw}{43a2365b961bae85fe59cab522f1e1dc}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Environmental Health}
+      \field{number}{9}
+      \field{title}{Struck-by-Lightning Deaths in the {United States}}
+      \field{volume}{67}
+      \field{year}{2005}
+      \field{pages}{45\bibrangedash 50}
+      \range{pages}{6}
+    \endentry
+    \entry{affandy2025}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=94740ed796934c1f5e1def134630e95a}{%
            family={Affandy},
@@ -1659,23 +2622,50 @@
       \verb 10.23960/jitet.v13i3S1.7797
       \endverb
     \endentry
-    \entry{apirp2003}{report}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=faa19dfd62ceba9f3daff11938e9905d}{%
-           family={{American Petroleum Institute}},
-           familyi={A\bibinitperiod}}}%
+    \entry{anggraini2024}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=164d589e0d453d9c6fbc9ee602f4e4ce}{%
+           family={Anggraini},
+           familyi={A\bibinitperiod},
+           given={Welly},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71df38d5e198b5a9a92b90095e219d0d}{%
+           family={Rasyidi},
+           familyi={R\bibinitperiod},
+           given={Ratu\bibnamedelimb Dwi\bibnamedelima Gustia},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66919a02f225e90a7b772c06f203dc3f}{%
+           family={Yusandika},
+           familyi={Y\bibinitperiod},
+           given={Ajo\bibnamedelima Dian},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c83f5e7fb9f6c18ee40be951b5f34ed0}{%
+           family={{Sodikin}},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=c949e26932e896ea45311cb9e84ebdc1}{%
+           family={Rawuni},
+           familyi={R\bibinitperiod},
+           given={Lisma},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f046722953613e4f40ab140c26d8421e}{%
+           family={Amalia},
+           familyi={A\bibinitperiod},
+           given={Putri},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
       }
-      \list{institution}{1}{%
-        {American Petroleum Institute}%
-      }
-      \strng{namehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{fullhash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{fullhashraw}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{bibnamehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authorbibnamehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authornamehash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authorfullhash}{faa19dfd62ceba9f3daff11938e9905d}
-      \strng{authorfullhashraw}{faa19dfd62ceba9f3daff11938e9905d}
+      \strng{namehash}{67557113e3310226130a4df58f541c7c}
+      \strng{fullhash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{fullhashraw}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{bibnamehash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{authorbibnamehash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{authornamehash}{67557113e3310226130a4df58f541c7c}
+      \strng{authorfullhash}{047c84d27bd9f78cd6fdb13d7eb92298}
+      \strng{authorfullhashraw}{047c84d27bd9f78cd6fdb13d7eb92298}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
@@ -1683,17 +2673,17 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{{API RP 2003}: Protection Against Ignitions Arising out of Static, Lightning, and Stray Currents}
-      \field{type}{Standar}
-      \field{year}{2015}
-      \verb{urlraw}
-      \verb https://www.api.org/
-      \endverb
-      \verb{url}
-      \verb https://www.api.org/
+      \field{journaltitle}{E3S Web of Conferences}
+      \field{title}{{CG} (Cloud-To-Ground) Lightning Strike Distribution Patterns in {Bandar Lampung} and {South Lampung} in 2022}
+      \field{volume}{482}
+      \field{year}{2024}
+      \field{pages}{03001}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1051/e3sconf/202448203001
       \endverb
     \endentry
-    \entry{atif2025rethinking}{inbook}{}{}
+    \entry{atif2025}{inbook}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=3fa46c18d4a72f3fa91cc3fc7d90c940}{%
            family={Atif},
@@ -1707,6 +2697,13 @@
            given={M.\bibnamedelimi A.},
            giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=3fa46c18d4a72f3fa91cc3fc7d90c940}{%
+           family={Atif},
+           familyi={A\bibinitperiod},
+           given={Amara},
+           giveni={A\bibinitperiod}}}%
       }
       \list{location}{1}{%
         {Sydney}%
@@ -1722,6 +2719,10 @@
       \strng{authornamehash}{8adf8c35a1c07b37fcb855b89833fea3}
       \strng{authorfullhash}{8adf8c35a1c07b37fcb855b89833fea3}
       \strng{authorfullhashraw}{8adf8c35a1c07b37fcb855b89833fea3}
+      \strng{editorbibnamehash}{3fa46c18d4a72f3fa91cc3fc7d90c940}
+      \strng{editornamehash}{3fa46c18d4a72f3fa91cc3fc7d90c940}
+      \strng{editorfullhash}{3fa46c18d4a72f3fa91cc3fc7d90c940}
+      \strng{editorfullhashraw}{3fa46c18d4a72f3fa91cc3fc7d90c940}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
@@ -1733,10 +2734,10 @@
       \field{title}{Rethinking Business Decisions: The Synergy of Decision Support System, Analytics, Business Intelligence, Artificial Intelligence, and Data Science}
       \field{year}{2025}
       \verb{urlraw}
-      \verb https://oercollective.caul.edu.au/decoding-data/?p=221
+      \verb https://opus.lib.uts.edu.au/bitstream/10453/197204/2/R.pdf
       \endverb
       \verb{url}
-      \verb https://oercollective.caul.edu.au/decoding-data/?p=221
+      \verb https://opus.lib.uts.edu.au/bitstream/10453/197204/2/R.pdf
       \endverb
     \endentry
     \entry{bach2023}{article}{}{}
@@ -1809,6 +2810,53 @@
       \verb{doi}
       \verb 10.1109/TVCG.2022.3209448
       \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/2205.00757
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/2205.00757
+      \endverb
+    \endentry
+    \entry{bmkg2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=171156bb15536aa154eb78739a67b4cc}{%
+           family={{Badan Meteorologi, Klimatologi, dan Geofisika}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=6556633bb6a4c31fa2ece03c22bdb51f}{%
+           family={BMKG},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{fullhash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{fullhashraw}{171156bb15536aa154eb78739a67b4cc}
+      \strng{bibnamehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{authorbibnamehash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{authornamehash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{authorfullhash}{171156bb15536aa154eb78739a67b4cc}
+      \strng{authorfullhashraw}{171156bb15536aa154eb78739a67b4cc}
+      \strng{shortauthorbibnamehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{shortauthornamehash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{shortauthorfullhash}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \strng{shortauthorfullhashraw}{6556633bb6a4c31fa2ece03c22bdb51f}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Laman Geofisika Potensial BMKG}
+      \field{note}{Diakses 20 November 2026}
+      \field{title}{Sambaran Petir {Real-time}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.bmkg.go.id/geofisika-potensial/petir-realtime
+      \endverb
+      \verb{url}
+      \verb https://www.bmkg.go.id/geofisika-potensial/petir-realtime
+      \endverb
     \endentry
     \entry{bagby2022}{report}{}{}
       \name{author}{2}{}{%
@@ -1854,20 +2902,38 @@
       \verb https://sti.srs.gov/fulltext/SRNL-STI-2022-00364.pdf
       \endverb
     \endentry
-    \entry{budiyanto2026}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=2de232c2abfc6bde5924d33defd3893f}{%
-           family={{Budiyanto}},
-           familyi={B\bibinitperiod}}}%
+    \entry{biornhansen2017}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5c8e112d05da505cd7165215cfa04054}{%
+           family={Bi{ø}rn-Hansen},
+           familyi={B\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3925028a8aaf685ded3c7145910ea018}{%
+           family={Majchrzak},
+           familyi={M\bibinitperiod},
+           given={Tim\bibnamedelima A.},
+           giveni={T\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4bdedc4a344574bd6e841adf103f322e}{%
+           family={Gr{ø}nli},
+           familyi={G\bibinitperiod},
+           given={Tor-Morten},
+           giveni={T\bibinithyphendelim M\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{fullhash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{fullhashraw}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{bibnamehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authorbibnamehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authornamehash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authorfullhash}{2de232c2abfc6bde5924d33defd3893f}
-      \strng{authorfullhashraw}{2de232c2abfc6bde5924d33defd3893f}
+      \list{publisher}{1}{%
+        {SciTePress}%
+      }
+      \strng{namehash}{5e66edb7eb51e12cdf8016225d4ab501}
+      \strng{fullhash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{fullhashraw}{04a9591061bb49f70b1681792fdeb810}
+      \strng{bibnamehash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{authorbibnamehash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{authornamehash}{5e66edb7eb51e12cdf8016225d4ab501}
+      \strng{authorfullhash}{04a9591061bb49f70b1681792fdeb810}
+      \strng{authorfullhashraw}{04a9591061bb49f70b1681792fdeb810}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{extradatescope}{labelyear}
@@ -1875,18 +2941,125 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Jurnal Teknologi Informasi}
-      \field{number}{2}
-      \field{title}{Pengembangan Sistem Informasi Administrasi Desa Menggunakan Metode Waterfall}
-      \field{volume}{20}
-      \field{year}{2026}
-      \field{pages}{83\bibrangedash 89}
-      \range{pages}{7}
+      \field{journaltitle}{Proceedings of the 13th International Conference on Web Information Systems and Technologies (WEBIST)}
+      \field{title}{Progressive Web Apps: The Possible Web-native Unifier for Mobile Development}
+      \field{year}{2017}
+      \field{pages}{344\bibrangedash 351}
+      \range{pages}{8}
       \verb{doi}
-      \verb 10.47111/jti.v20i2.25438
+      \verb 10.5220/0006353703440351
+      \endverb
+      \verb{urlraw}
+      \verb https://www.scitepress.org/Papers/2017/63537/63537.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.scitepress.org/Papers/2017/63537/63537.pdf
       \endverb
     \endentry
-    \entry{denov2025review}{article}{}{}
+    \entry{bozicek2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f6d1f64eef57c03e2ed7d036fbe31a11}{%
+           family={Božiček},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8ec87681029cdd3d6f80843dc034abc4}{%
+           family={Franc},
+           familyi={F\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b6558b847f3a9dcf21f1f6bd8488309}{%
+           family={Filipović-Grčić},
+           familyi={F\bibinithyphendelim G\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d12874f6b73d3d592bcade07e62471f4}
+      \strng{fullhash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{fullhashraw}{4503b05e12c1dba962e019c1796631e9}
+      \strng{bibnamehash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{authorbibnamehash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{authornamehash}{d12874f6b73d3d592bcade07e62471f4}
+      \strng{authorfullhash}{4503b05e12c1dba962e019c1796631e9}
+      \strng{authorfullhashraw}{4503b05e12c1dba962e019c1796631e9}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energies}
+      \field{number}{6}
+      \field{title}{Early Warning Weather Hazard System for Power System Control}
+      \field{volume}{15}
+      \field{year}{2022}
+      \field{pages}{2085}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/en15062085
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/1996-1073/15/6/2085/pdf
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/1996-1073/15/6/2085/pdf
+      \endverb
+    \endentry
+    \entry{denov2023}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=dd71341382d6a69b5cd12940c15ca380}{%
+           family={Denov},
+           familyi={D\bibinitperiod},
+           given={Bryan},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=604af27f510bc056a2a2a7845d0cf2e2}{%
+           family={Hidayat},
+           familyi={H\bibinitperiod},
+           given={Syarif},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d8507a3caf693128d027c971b6756882}{%
+           family={{Suwarno}},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=b3cf55e75aa824bcd5a7529aae83c750}{%
+           family={Zoro},
+           familyi={Z\bibinitperiod},
+           given={Reynaldo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{14f8f7cb3b48cca41f71d540f1dccd4c}
+      \strng{fullhash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{fullhashraw}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{bibnamehash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{authorbibnamehash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{authornamehash}{14f8f7cb3b48cca41f71d540f1dccd4c}
+      \strng{authorfullhash}{21f3a9ce53e4764809a0a8614004db65}
+      \strng{authorfullhashraw}{21f3a9ce53e4764809a0a8614004db65}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energies}
+      \field{number}{17}
+      \field{title}{A Method to Obtain Lightning Peak Current in {Indonesia}}
+      \field{volume}{16}
+      \field{year}{2023}
+      \field{pages}{6342}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/en16176342
+      \endverb
+    \endentry
+    \entry{denov2025}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=dd71341382d6a69b5cd12940c15ca380}{%
            family={Denov},
@@ -1918,7 +3091,7 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Energies}
       \field{number}{15}
-      \field{title}{Review of {NFPA 780} Standard Compliance for Improved Lightning Protection in {Indonesia's} Oil and Gas Industry}
+      \field{title}{Review of {NFPA} 780 Standard Compliance for Improved Lightning Protection in {Indonesia}'s Oil and Gas Industry}
       \field{volume}{18}
       \field{year}{2025}
       \field{pages}{4002}
@@ -1948,7 +3121,7 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Interoperable Europe, European Interoperability Reference Architecture (EIRA)}
+      \field{howpublished}{Interoperable Europe Portal, European Interoperability Reference Architecture (EIRA)}
       \field{title}{Auditability}
       \field{year}{2023}
       \verb{urlraw}
@@ -1958,32 +3131,44 @@
       \verb https://interoperable-europe.ec.europa.eu/taxonomy/term/19433
       \endverb
     \endentry
-    \entry{fette2011websocket}{report}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=cdf249d29ccc7edcf24f6bfef0893ebd}{%
-           family={Fette},
+    \entry{farlen2019}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=c11fa00c17b91eacd123ce23a2f91b04}{%
+           family={Farlen},
            familyi={F\bibinitperiod},
-           given={Ian},
-           giveni={I\bibinitperiod},
+           given={Eki},
+           giveni={E\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=8fa97ca9bca09f72482fe5f985ecef60}{%
-           family={Melnikov},
-           familyi={M\bibinitperiod},
-           given={Alexey},
-           giveni={A\bibinitperiod},
+        {{un=0,uniquepart=base,hash=880939eee5b1b1d82c7db93858a485dd}{%
+           family={Setyawan},
+           familyi={S\bibinitperiod},
+           given={Andhy\bibnamedelima Dharma},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=13c7358a13d1ad0ae8899299c309b312}{%
+           family={Prasetyo},
+           familyi={P\bibinitperiod},
+           given={Didit},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=104061b820c335e7cf87477ed03623bb}{%
+           family={Cahyaningrum},
+           familyi={C\bibinitperiod},
+           given={Devy},
+           giveni={D\bibinitperiod},
            givenun=0}}%
       }
-      \list{institution}{1}{%
-        {Internet Engineering Task Force}%
+      \list{publisher}{1}{%
+        {IEEE}%
       }
-      \strng{namehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{fullhash}{a413dbe318e95f69f8330db28642e805}
-      \strng{fullhashraw}{a413dbe318e95f69f8330db28642e805}
-      \strng{bibnamehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authorbibnamehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authornamehash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authorfullhash}{a413dbe318e95f69f8330db28642e805}
-      \strng{authorfullhashraw}{a413dbe318e95f69f8330db28642e805}
+      \strng{namehash}{bc45f7f4eaee5cf18b113a83e45be2e9}
+      \strng{fullhash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{fullhashraw}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{bibnamehash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{authorbibnamehash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{authornamehash}{bc45f7f4eaee5cf18b113a83e45be2e9}
+      \strng{authorfullhash}{c6a423f6c7186b382cd8a01eb1721c49}
+      \strng{authorfullhashraw}{c6a423f6c7186b382cd8a01eb1721c49}
       \field{sortinit}{F}
       \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{extradatescope}{labelyear}
@@ -1991,15 +3176,96 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{number}{6455}
+      \field{journaltitle}{2019 International Conference on Technologies and Policies in Electric Power \& Energy}
+      \field{title}{Lightning Detection Monitoring System for Identification Transmission Line Fault in {PLN Trans JBT}}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.1109/IEEECONF48524.2019.9102500
+      \endverb
+    \endentry
+    \entry{fette2011}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1057c0ce811151df0862cf5b26064896}{%
+           family={Fette},
+           familyi={F\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2f848d58c5d28e172fbc9ab51a059f6e}{%
+           family={Melnikov},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{fullhash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{fullhashraw}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{bibnamehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authorbibnamehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authornamehash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authorfullhash}{a384119ffa0f3414225b956a30c34bd9}
+      \strng{authorfullhashraw}{a384119ffa0f3414225b956a30c34bd9}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{RFC 6455, Internet Engineering Task Force}
       \field{title}{The {WebSocket} Protocol}
-      \field{type}{RFC}
       \field{year}{2011}
       \verb{urlraw}
       \verb https://www.rfc-editor.org/rfc/rfc6455
       \endverb
       \verb{url}
       \verb https://www.rfc-editor.org/rfc/rfc6455
+      \endverb
+    \endentry
+    \entry{glinz2007}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=31fc7bf87c14555468ed4931596ca491}{%
+           family={Glinz},
+           familyi={G\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Delhi, India}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{fullhash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{fullhashraw}{31fc7bf87c14555468ed4931596ca491}
+      \strng{bibnamehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authorbibnamehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authornamehash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authorfullhash}{31fc7bf87c14555468ed4931596ca491}
+      \strng{authorfullhashraw}{31fc7bf87c14555468ed4931596ca491}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 15th IEEE International Requirements Engineering Conference (RE '07)}
+      \field{title}{On Non-Functional Requirements}
+      \field{year}{2007}
+      \field{pages}{21\bibrangedash 26}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/RE.2007.45
+      \endverb
+      \verb{urlraw}
+      \verb https://files.ifi.uzh.ch/rerg/amadeus/publications/papers/RE07_Glinz.pdf
+      \endverb
+      \verb{url}
+      \verb https://files.ifi.uzh.ch/rerg/amadeus/publications/papers/RE07_Glinz.pdf
       \endverb
     \endentry
     \entry{gooris2022}{article}{}{}
@@ -2040,10 +3306,10 @@
            given={Zeyu},
            giveni={Z\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=8ada8cd244824a05bc9e08b92dfb8f40}{%
+        {{un=0,uniquepart=base,hash=e2e297dee3ed5d0b150f2e74d6a0de91}{%
            family={Jang},
            familyi={J\bibinitperiod},
-           given={Wonhyeok},
+           given={Wonyeok},
            giveni={W\bibinitperiod},
            givenun=0}}%
         {{un=0,uniquepart=base,hash=d33784c66e9e571322c4ca7414748d9e}{%
@@ -2060,13 +3326,13 @@
         {IEEE}%
       }
       \strng{namehash}{b5ed19cd1d522091097cc7091992d088}
-      \strng{fullhash}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{fullhashraw}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{bibnamehash}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{authorbibnamehash}{519d1c16ec7bef80125994d63134cfe1}
+      \strng{fullhash}{af8c127b7bfe67f95b640de405c94332}
+      \strng{fullhashraw}{af8c127b7bfe67f95b640de405c94332}
+      \strng{bibnamehash}{af8c127b7bfe67f95b640de405c94332}
+      \strng{authorbibnamehash}{af8c127b7bfe67f95b640de405c94332}
       \strng{authornamehash}{b5ed19cd1d522091097cc7091992d088}
-      \strng{authorfullhash}{519d1c16ec7bef80125994d63134cfe1}
-      \strng{authorfullhashraw}{519d1c16ec7bef80125994d63134cfe1}
+      \strng{authorfullhash}{af8c127b7bfe67f95b640de405c94332}
+      \strng{authorfullhashraw}{af8c127b7bfe67f95b640de405c94332}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -2084,45 +3350,29 @@
       \verb https://overbye.engr.tamu.edu/wp-content/uploads/sites/146/2022/02/preprint_2022016774_ARCHIVE.pdf
       \endverb
     \endentry
-    \entry{harsono2019overview}{article}{}{}
-      \name{author}{4}{}{%
-        {{un=0,uniquepart=base,hash=535c9ff0df80f39f04260e8b1a5993ac}{%
-           family={Harsono},
+    \entry{hanifan2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ff2adca53ac406492d0767643df536d6}{%
+           family={Hanifan},
            familyi={H\bibinitperiod},
-           given={Brian\bibnamedelimb Bramantyo\bibnamedelimb S.\bibnamedelimi D.\bibnamedelimi A.},
-           giveni={B\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={Hafid},
+           giveni={H\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=911c6712f697dd6ada2ff40a860b94f0}{%
-           family={Jintaka},
-           familyi={J\bibinitperiod},
-           given={Dhandis\bibnamedelima Rito},
-           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=6197b1aea907c8781f0a9b49080fd6c2}{%
-           family={Priambodo},
-           familyi={P\bibinitperiod},
-           given={Nur\bibnamedelima Widi},
-           giveni={N\bibinitperiod\bibinitdelim W\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=f7356049b9b019ea337146066c1ca9b6}{%
-           family={Munir},
-           familyi={M\bibinitperiod},
-           given={Buyung\bibnamedelima Sofiarto},
-           giveni={B\bibinitperiod\bibinitdelim S\bibinitperiod},
+        {{un=0,uniquepart=base,hash=6c570b469fed8d1df07a1dda8cd47bbf}{%
+           family={Fajri},
+           familyi={F\bibinitperiod},
+           given={Ika\bibnamedelima Nur},
+           giveni={I\bibinitperiod\bibinitdelim N\bibinitperiod},
            givenun=0}}%
       }
-      \list{location}{1}{%
-        {Yogyakarta, Indonesia}%
-      }
-      \strng{namehash}{c0796a1297fea28983a8f7a9890e0cb5}
-      \strng{fullhash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{fullhashraw}{3219353e7a8b69a9979718db3ae30870}
-      \strng{bibnamehash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{authorbibnamehash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{authornamehash}{c0796a1297fea28983a8f7a9890e0cb5}
-      \strng{authorfullhash}{3219353e7a8b69a9979718db3ae30870}
-      \strng{authorfullhashraw}{3219353e7a8b69a9979718db3ae30870}
-      \field{extraname}{1}
+      \strng{namehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{fullhash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{fullhashraw}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{bibnamehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authorbibnamehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authornamehash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authorfullhash}{4cbc40a6b24aa1db492e85bd6adddb75}
+      \strng{authorfullhashraw}{4cbc40a6b24aa1db492e85bd6adddb75}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{extradatescope}{labelyear}
@@ -2130,11 +3380,24 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{2019 5th International Conference on Science and Technology (ICST)}
-      \field{title}{An Overview of Lightning Data Evaluation in {Central Java Province} for Transmission Line Management}
-      \field{year}{2019}
+      \field{journaltitle}{Information System Journal (INFOS)}
+      \field{number}{2}
+      \field{title}{Analisis dan Implementasi Progressive Web App ({PWA}) serta Fitur Notifikasi pada Sistem Informasi Pendaftaran Volunteer {VolHub}}
+      \field{volume}{7}
+      \field{year}{2024}
+      \field{pages}{104\bibrangedash 117}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.24076/infosjournal.2024v7i02.1986
+      \endverb
+      \verb{urlraw}
+      \verb https://jurnal.amikom.ac.id/index.php/infos/article/download/1986/705/10020
+      \endverb
+      \verb{url}
+      \verb https://jurnal.amikom.ac.id/index.php/infos/article/download/1986/705/10020
+      \endverb
     \endentry
-    \entry{harsono2017lightning}{article}{}{}
+    \entry{harsono2017}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=535c9ff0df80f39f04260e8b1a5993ac}{%
            family={Harsono},
@@ -2154,6 +3417,12 @@
            given={Nur\bibnamedelima Widi},
            giveni={N\bibinitperiod\bibinitdelim W\bibinitperiod},
            givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Palembang, Indonesia}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
       }
       \strng{namehash}{c0796a1297fea28983a8f7a9890e0cb5}
       \strng{fullhash}{be7af449bf119c981549c291383267ed}
@@ -2163,7 +3432,6 @@
       \strng{authornamehash}{c0796a1297fea28983a8f7a9890e0cb5}
       \strng{authorfullhash}{be7af449bf119c981549c291383267ed}
       \strng{authorfullhashraw}{be7af449bf119c981549c291383267ed}
-      \field{extraname}{2}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{extradatescope}{labelyear}
@@ -2172,40 +3440,46 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{2017 International Conference on Electrical Engineering and Computer Science (ICECOS)}
-      \field{title}{Lightning Data Mapping of {West Java Province}}
+      \field{title}{Lightning Data Mapping of {West Java} Province}
       \field{year}{2017}
       \field{pages}{300\bibrangedash 304}
       \range{pages}{5}
     \endentry
-    \entry{haryanti2024}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=9a0886c472164454053f807a6410a1e2}{%
-           family={Haryanti},
+    \entry{hevner2004}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=e054261c7f1739e1ba1db0a45e385c1b}{%
+           family={Hevner},
            familyi={H\bibinitperiod},
-           given={Tining},
-           giveni={T\bibinitperiod},
+           given={Alan\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=cc8545f36e51df773ca26cfe2f64a2fe}{%
-           family={Rakhmawati},
+        {{un=0,uniquepart=base,hash=5aec260b5b1381edc4b8ff6755f2d543}{%
+           family={March},
+           familyi={M\bibinitperiod},
+           given={Salvatore\bibnamedelima T.},
+           giveni={S\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c518c214dc9e77148493e9ea47f505ab}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Jinsoo},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=65565df90d4793da7a2f20e5e1b07345}{%
+           family={Ram},
            familyi={R\bibinitperiod},
-           given={Nur\bibnamedelima Aini},
-           giveni={N\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=21ac0a677c2824d63186b4d190e0ba6b}{%
-           family={Subriadi},
-           familyi={S\bibinitperiod},
-           given={Apol\bibnamedelima Pribadi},
-           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Sudha},
+           giveni={S\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{8d148a4e1b145cb3bfe30a241108b403}
-      \strng{fullhash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{fullhashraw}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{bibnamehash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{authorbibnamehash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{authornamehash}{8d148a4e1b145cb3bfe30a241108b403}
-      \strng{authorfullhash}{5a937d2f773a9b50c84fc1a68d8711b5}
-      \strng{authorfullhashraw}{5a937d2f773a9b50c84fc1a68d8711b5}
+      \strng{namehash}{77b3350005135e016e7a83431f326d8f}
+      \strng{fullhash}{b163bef761d9a2c79a3d232595321775}
+      \strng{fullhashraw}{b163bef761d9a2c79a3d232595321775}
+      \strng{bibnamehash}{b163bef761d9a2c79a3d232595321775}
+      \strng{authorbibnamehash}{b163bef761d9a2c79a3d232595321775}
+      \strng{authornamehash}{77b3350005135e016e7a83431f326d8f}
+      \strng{authorfullhash}{b163bef761d9a2c79a3d232595321775}
+      \strng{authorfullhashraw}{b163bef761d9a2c79a3d232595321775}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{extradatescope}{labelyear}
@@ -2213,18 +3487,15 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Systems Engineering}
+      \field{journaltitle}{MIS Quarterly}
       \field{number}{1}
-      \field{title}{Measuring the Digital Transformation Maturity Level Independently with the Design Science Research Methodology}
-      \field{volume}{27}
-      \field{year}{2024}
-      \field{pages}{159\bibrangedash 176}
-      \range{pages}{18}
-      \verb{urlraw}
-      \verb https://repository.um-surabaya.ac.id/id/eprint/10029/
-      \endverb
-      \verb{url}
-      \verb https://repository.um-surabaya.ac.id/id/eprint/10029/
+      \field{title}{Design Science in Information Systems Research}
+      \field{volume}{28}
+      \field{year}{2004}
+      \field{pages}{75\bibrangedash 105}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.2307/25148625
       \endverb
     \endentry
     \entry{hoang2025}{article}{}{}
@@ -2267,39 +3538,39 @@
            given={Hiep\bibnamedelima Van},
            giveni={H\bibinitperiod\bibinitdelim V\bibinitperiod},
            givenun=1}}%
-        {{un=0,uniquepart=base,hash=335119222a3c8b1e5ee19486288c9785}{%
+        {{un=0,uniquepart=base,hash=408a608a168c04cd638879f22ed4b299}{%
            family={Do},
            familyi={D\bibinitperiod},
-           given={Ngoc\bibnamedelima Thuy},
+           given={N.\bibnamedelimi T.},
            giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=fdd58894ff3c7279aac5ea9796c1766c}{%
+        {{un=0,uniquepart=base,hash=25ccd90f8295fb8e8479542a7b8fae25}{%
            family={Bui},
            familyi={B\bibinitperiod},
-           given={Ngoc\bibnamedelima Minh},
+           given={N.\bibnamedelimi M.},
            giveni={N\bibinitperiod\bibinitdelim M\bibinitperiod},
            givenun=0}}%
-        {{un=1,uniquepart=given,hash=468030bacdc3da3e2725fd1bdff62665}{%
+        {{un=1,uniquepart=given,hash=363147223bf9f0667fc2a991cfbdd42e}{%
            family={Nguyen},
            familyi={N\bibinitperiod},
-           given={Nhu\bibnamedelima Vinh},
+           given={N.\bibnamedelimi V.},
            giveni={N\bibinitperiod\bibinitdelim V\bibinitperiod},
            givenun=1}}%
-        {{un=0,uniquepart=base,hash=45f9f563e6be3f7d28089984a0e11ec8}{%
+        {{un=0,uniquepart=base,hash=d994d9707d36e9ef318fcd9b833b3d75}{%
            family={Duong},
            familyi={D\bibinitperiod},
-           given={Quang\bibnamedelima Ve},
+           given={Q.\bibnamedelimi V.},
            giveni={Q\bibinitperiod\bibinitdelim V\bibinitperiod},
            givenun=0}}%
       }
       \strng{namehash}{f0b1e6f61e5c9006300e3a00a2d9ead3}
-      \strng{fullhash}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{fullhashraw}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{bibnamehash}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{authorbibnamehash}{7664e74bdb2e60775254ddea1d9acfad}
+      \strng{fullhash}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{fullhashraw}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{bibnamehash}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{authorbibnamehash}{e6d948f01100c50d154edb02f2a8fa61}
       \strng{authornamehash}{f0b1e6f61e5c9006300e3a00a2d9ead3}
-      \strng{authorfullhash}{7664e74bdb2e60775254ddea1d9acfad}
-      \strng{authorfullhashraw}{7664e74bdb2e60775254ddea1d9acfad}
+      \strng{authorfullhash}{e6d948f01100c50d154edb02f2a8fa61}
+      \strng{authorfullhashraw}{e6d948f01100c50d154edb02f2a8fa61}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{extradatescope}{labelyear}
@@ -2318,66 +3589,89 @@
       \verb 10.3390/atmos16121335
       \endverb
     \endentry
-    \entry{iec2020thunderstorm}{report}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=1bfbc8812fd493bd4a6c196b196d1291}{%
-           family={{International Electrotechnical Commission}},
-           familyi={I\bibinitperiod}}}%
+    \entry{jiang2023}{article}{}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=1090edf76e866982a274014a19ee1489}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Ruijiao},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b41c39b9cc03a4c3a04d9983957c7b4b}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Guoping},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd282429914677b6b7283131273503b2}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shudong},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5ef459c2d19ba2eb901e63e3eb6e2d20}{%
+           family={Xue},
+           familyi={X\bibinitperiod},
+           given={Bing},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=41c20d0ad19028ddfc8607b3ab50df48}{%
+           family={Xie},
+           familyi={X\bibinitperiod},
+           given={Zhengshuai},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=84c506b137a5faf9909ed1a1c90115bc}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Tingzhao},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2c48170a0744251d8d391ec6f5c0f859}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Kuoyin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d8aa4a54823e715b8d80330ecb16c899}{%
+           family={Ding},
+           familyi={D\bibinitperiod},
+           given={Jin},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d5abc2bb8b63e34f5900d20b76d168e}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Xiaoxiang},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
       }
-      \list{institution}{1}{%
-        {International Electrotechnical Commission}%
-      }
-      \strng{namehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{bibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorbibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authornamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \field{extraname}{1}
-      \field{sortinit}{I}
-      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \strng{namehash}{accfdbfdc5e4cc75e3d15a7d427657f4}
+      \strng{fullhash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{fullhashraw}{324c704aefd7d386bd67bba415a34e93}
+      \strng{bibnamehash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{authorbibnamehash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{authornamehash}{accfdbfdc5e4cc75e3d15a7d427657f4}
+      \strng{authorfullhash}{324c704aefd7d386bd67bba415a34e93}
+      \strng{authorfullhashraw}{324c704aefd7d386bd67bba415a34e93}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{{IEC 62793:2020} Thunderstorm Warning Systems -- Protection Against Lightning}
-      \field{type}{Standar}
-      \field{year}{2020}
+      \field{journaltitle}{Natural Hazards and Earth System Sciences}
+      \field{title}{Characteristics of Cloud-to-Ground Lightning ({CG}) and Differences between +{CG} and −{CG} Strokes in {China} regarding the {China National Lightning Detection Network}}
+      \field{volume}{23}
+      \field{year}{2023}
+      \field{pages}{3747\bibrangedash 3759}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.5194/nhess-23-3747-2023
+      \endverb
     \endentry
-    \entry{iec62305_2024}{report}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=1bfbc8812fd493bd4a6c196b196d1291}{%
-           family={{International Electrotechnical Commission}},
-           familyi={I\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {International Electrotechnical Commission}%
-      }
-      \strng{namehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{fullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{bibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorbibnamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authornamehash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhash}{1bfbc8812fd493bd4a6c196b196d1291}
-      \strng{authorfullhashraw}{1bfbc8812fd493bd4a6c196b196d1291}
-      \field{extraname}{2}
-      \field{sortinit}{I}
-      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{edition}{Edisi ke-3}
-      \field{title}{{IEC 62305-1:2024} Protection Against Lightning -- {Part 1}: General Principles}
-      \field{type}{Standar}
-      \field{year}{2024}
-    \endentry
-    \entry{mangili2026analisis}{article}{}{}
+    \entry{mangili2026}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=5d3867eac418f51415b10fbafa4b69f5}{%
            family={Mangili},
@@ -2419,14 +3713,78 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{issn}{2775-8583}
       \field{journaltitle}{Magnetic: Research Journal of Physics and It's Application}
       \field{number}{2}
-      \field{title}{Analisis Spasiotemporal Kerapatan Sambaran Petir Jenis Cloud To Ground Berdasarkan Ketinggian dan Kepadatan Bangunan di {Kota Kupang} Tahun 2023-2025}
+      \field{title}{Analisis Spasiotemporal Kerapatan Sambaran Petir Jenis Cloud to Ground Berdasarkan Ketinggian dan Kepadatan Bangunan di {Kota Kupang} Tahun 2023--2025}
       \field{volume}{6}
       \field{year}{2026}
       \field{pages}{597\bibrangedash 609}
       \range{pages}{13}
+    \endentry
+    \entry{mialdeaflor2019}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=1bad21d1c2b528e07c404b7b41963e67}{%
+           family={Mialdea-Flor},
+           familyi={M\bibinithyphendelim F\bibinitperiod},
+           given={Ismael},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16a0758bded86a3cba4cbf77b82fec78}{%
+           family={Segura-Garcia},
+           familyi={S\bibinithyphendelim G\bibinitperiod},
+           given={Jaume},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05e71d484da78cd9e607eb66f16d7f5b}{%
+           family={Felici-Castell},
+           familyi={F\bibinithyphendelim C\bibinitperiod},
+           given={Santiago},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3609a8677eafd9ab6978e5ad07c4f8f3}{%
+           family={Garcia-Pineda},
+           familyi={G\bibinithyphendelim P\bibinitperiod},
+           given={Miguel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=83f4ad074d7238b5a1bd9b34f5971cf6}{%
+           family={Alcaraz-Calero},
+           familyi={A\bibinithyphendelim C\bibinitperiod},
+           given={Jose\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=309ac210ac2653face467f0b6e8b3f09}{%
+           family={Navarro-Camba},
+           familyi={N\bibinithyphendelim C\bibinitperiod},
+           given={Enrique},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ec89ddb462401805fec22540e8f5f609}
+      \strng{fullhash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{fullhashraw}{086ae6b917da4d344550386255d6cc9c}
+      \strng{bibnamehash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{authorbibnamehash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{authornamehash}{ec89ddb462401805fec22540e8f5f609}
+      \strng{authorfullhash}{086ae6b917da4d344550386255d6cc9c}
+      \strng{authorfullhashraw}{086ae6b917da4d344550386255d6cc9c}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Electronics}
+      \field{number}{12}
+      \field{title}{Development of a Low-Cost {IoT} System for Lightning Strike Detection and Location}
+      \field{volume}{8}
+      \field{year}{2019}
+      \field{pages}{1512}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/electronics8121512
+      \endverb
     \endentry
     \entry{nielsen1993}{book}{}{}
       \name{author}{1}{}{%
@@ -2540,44 +3898,39 @@
       \field{type}{techreport}
       \field{year}{2014}
       \verb{urlraw}
-      \verb https://www.omg.org/spec/BPMN/2.0.2/PDF
+      \verb https://www.omg.org/spec/BPMN/2.0.2/
       \endverb
       \verb{url}
-      \verb https://www.omg.org/spec/BPMN/2.0.2/PDF
+      \verb https://www.omg.org/spec/BPMN/2.0.2/
       \endverb
     \endentry
-    \entry{osha2021lightning}{report}{}{}
-      \name{author}{2}{}{%
+    \entry{osha2016}{report}{}{}
+      \name{author}{1}{}{%
         {{hash=4c494074a916bd3af06330ce20c4a84c}{%
            family={{Occupational Safety and Health Administration}},
            familyi={O\bibinitperiod}}}%
-        {{hash=a3c099e4dce8cbc85550fb626412d882}{%
-           family={{National Oceanic and Atmospheric Administration}},
-           familyi={N\bibinitperiod}}}%
       }
-      \name{shortauthor}{2}{}{%
+      \name{shortauthor}{1}{}{%
         {{un=0,uniquepart=base,hash=7b95917312740e2be161a373be1bdce9}{%
-           family={{OSHA}},
+           family={OSHA},
            familyi={O\bibinitperiod}}}%
-        {{un=0,uniquepart=base,hash=ccf4fedea4dc4f2f8d4b497515012150}{%
-           family={{NOAA}},
-           familyi={N\bibinitperiod}}}%
       }
-      \list{institution}{1}{%
-        {U.S. Department of Labor}%
+      \list{institution}{2}{%
+        {U.S. Department of Labor, Occupational Safety}%
+        {Health Administration}%
       }
-      \strng{namehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{fullhash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{fullhashraw}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{bibnamehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{authorbibnamehash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{authornamehash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{authorfullhash}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{authorfullhashraw}{8d5b593ebf4c8601b7f247232f284548}
-      \strng{shortauthorbibnamehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{shortauthornamehash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{shortauthorfullhash}{7f05389b28f3059a135ebeab1af84a9f}
-      \strng{shortauthorfullhashraw}{7f05389b28f3059a135ebeab1af84a9f}
+      \strng{namehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{fullhash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{fullhashraw}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{bibnamehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{authorbibnamehash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{authornamehash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{authorfullhash}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{authorfullhashraw}{4c494074a916bd3af06330ce20c4a84c}
+      \strng{shortauthorbibnamehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{shortauthornamehash}{7b95917312740e2be161a373be1bdce9}
+      \strng{shortauthorfullhash}{7b95917312740e2be161a373be1bdce9}
+      \strng{shortauthorfullhashraw}{7b95917312740e2be161a373be1bdce9}
       \field{sortinit}{O}
       \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
       \field{extradatescope}{labelyear}
@@ -2585,12 +3938,48 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{number}{FS-3863}
+      \field{month}{5}
+      \field{number}{OSHA FS-3863}
       \field{title}{Lightning Safety When Working Outdoors}
       \field{type}{Fact Sheet}
-      \field{year}{2021}
+      \field{year}{2016}
     \endentry
-    \entry{peffers2007design}{article}{}{}
+    \entry{owasp2021}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b0d7a4bf1a0878d4e92cdd7461e48710}{%
+           family={{OWASP Foundation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {OWASP Foundation}%
+      }
+      \strng{namehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{fullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{bibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorbibnamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authornamehash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhash}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \strng{authorfullhashraw}{b0d7a4bf1a0878d4e92cdd7461e48710}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{10}
+      \field{title}{Application Security Verification Standard 4.0.3}
+      \field{type}{techreport}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://github.com/OWASP/ASVS/raw/v4.0.3/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0.3-en.pdf
+      \endverb
+      \verb{url}
+      \verb https://github.com/OWASP/ASVS/raw/v4.0.3/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0.3-en.pdf
+      \endverb
+    \endentry
+    \entry{peffers2007}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=3127efe8cdd4557b7228a8724f568529}{%
            family={Peffers},
@@ -2617,9 +4006,6 @@
            giveni={S\bibinitperiod},
            givenun=0}}%
       }
-      \list{publisher}{1}{%
-        {Taylor \& Francis}%
-      }
       \strng{namehash}{4ccaed1d47a4875e5f027cdf2d20bbca}
       \strng{fullhash}{0d82c455b50c2b184d97697dac2e8660}
       \strng{fullhashraw}{0d82c455b50c2b184d97697dac2e8660}
@@ -2642,42 +4028,137 @@
       \field{year}{2007}
       \field{pages}{45\bibrangedash 77}
       \range{pages}{33}
+      \verb{doi}
+      \verb 10.2753/MIS0742-1222240302
+      \endverb
     \endentry
-    \entry{santis1989lightning}{article}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=05272633e75e1b78ced67e39209781ba}{%
-           family={Santis},
-           familyi={S\bibinitperiod},
-           given={L.\bibnamedelimi D.},
-           giveni={L\bibinitperiod\bibinitdelim D\bibinitperiod},
+    \entry{perezperez2013}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=43b8fc09b5dfda9f4f9e0094029163cf}{%
+           family={Pérez-Pérez},
+           familyi={P\bibinithyphendelim P\bibinitperiod},
+           given={Diego\bibnamedelimb de\bibnamedelima Jesús},
+           giveni={D\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92fc1a7890e4ff9793a20014bfc24e90}{%
+           family={Herrera-Murcia},
+           familyi={H\bibinithyphendelim M\bibinitperiod},
+           given={Javier\bibnamedelima Gustavo},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=838207d12c3ecbbebcd0388541608d41}{%
+           family={Pérez-González},
+           familyi={P\bibinithyphendelim G\bibinitperiod},
+           given={Ernesto},
+           giveni={E\bibinitperiod},
            givenun=0}}%
       }
       \list{location}{1}{%
-        {Washington, DC}%
+        {Belo Horizonte, Brazil}%
       }
       \list{publisher}{1}{%
-        {U.S. Bureau of Mines}%
+        {IEEE}%
       }
-      \strng{namehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{fullhash}{05272633e75e1b78ced67e39209781ba}
-      \strng{fullhashraw}{05272633e75e1b78ced67e39209781ba}
-      \strng{bibnamehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authorbibnamehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authornamehash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authorfullhash}{05272633e75e1b78ced67e39209781ba}
-      \strng{authorfullhashraw}{05272633e75e1b78ced67e39209781ba}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \strng{namehash}{9479d868d8c1ff303a6488f6e74c8c0b}
+      \strng{fullhash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{fullhashraw}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{bibnamehash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{authorbibnamehash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{authornamehash}{9479d868d8c1ff303a6488f6e74c8c0b}
+      \strng{authorfullhash}{2c8a3b7c0381cacb74531862a69328b4}
+      \strng{authorfullhashraw}{2c8a3b7c0381cacb74531862a69328b4}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Proceedings of the 23rd International Conference of Safety in Mines Research Institutes}
-      \field{title}{Lightning Warning for Explosives Handlers}
-      \field{year}{1989}
+      \field{journaltitle}{2013 International Symposium on Lightning Protection (XII SIPDA)}
+      \field{title}{Experimental Detection Efficiency Evaluation for a Lightning Location System on a Mountainous Region}
+      \field{year}{2013}
+      \field{pages}{73\bibrangedash 78}
+      \range{pages}{6}
     \endentry
-    \entry{shubri2023seasonal}{article}{}{}
+    \entry{roszkowska2013}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6b8eea4d6a506e741541ddf2df4fbed4}{%
+           family={Roszkowska},
+           familyi={R\bibinitperiod},
+           given={Ewa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{fullhash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{fullhashraw}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{bibnamehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authorbibnamehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authornamehash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authorfullhash}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \strng{authorfullhashraw}{6b8eea4d6a506e741541ddf2df4fbed4}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Optimum. Studia Ekonomiczne}
+      \field{number}{5(65)}
+      \field{title}{Rank Ordering Criteria Weighting Methods -- A Comparative Overview}
+      \field{year}{2013}
+      \field{pages}{14\bibrangedash 33}
+      \range{pages}{20}
+      \verb{urlraw}
+      \verb https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2189/1/02_Ewa%20ROSZKOWSKA.pdf
+      \endverb
+      \verb{url}
+      \verb https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2189/1/02_Ewa%20ROSZKOWSKA.pdf
+      \endverb
+    \endentry
+    \entry{rozikan2025}{report}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e1576b1aa48f0fb4633360eafe28e60c}{%
+           family={{Rozikan}},
+           familyi={R\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=0807a2c94b3eeaa6e1f551a8a0b90b01}{%
+           family={{Suwarto}},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=8c0719abfd15d815a553ec1b37f365ce}{%
+           family={Hendrastuti},
+           familyi={H\bibinitperiod},
+           given={Novita},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Stasiun Geofisika Kelas II Pasuruan, Badan Meteorologi, Klimatologi, dan Geofisika}%
+      }
+      \list{location}{1}{%
+        {Pasuruan}%
+      }
+      \strng{namehash}{038f41d76ceac3bd19bb2b5e88b50b99}
+      \strng{fullhash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{fullhashraw}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{bibnamehash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{authorbibnamehash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{authornamehash}{038f41d76ceac3bd19bb2b5e88b50b99}
+      \strng{authorfullhash}{0fbcb0094f7d8731e517dda9c98240dd}
+      \strng{authorfullhashraw}{0fbcb0094f7d8731e517dda9c98240dd}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{2}
+      \field{title}{Monitoring dan Analisis Sambaran Petir di {Stasiun Geofisika Kelas II Pasuruan} Tahun 2024}
+      \field{type}{techreport}
+      \field{year}{2025}
+    \endentry
+    \entry{shubri2023}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=9f6efe55bca27553137ad760edf0609c}{%
            family={Shubri},
@@ -2715,7 +4196,7 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{Jurnal Penelitian Pendidikan IPA}
       \field{number}{11}
-      \field{title}{Seasonal and Diurnal Variation of Lightning Over {Java} Region and Its Relationship with Aerosol}
+      \field{title}{Seasonal and Diurnal Variation of Lightning over {Java} Region and Its Relationship with Aerosol}
       \field{volume}{9}
       \field{year}{2023}
       \field{pages}{9516\bibrangedash 9523}
@@ -2724,7 +4205,51 @@
       \verb 10.29303/jppipa.v9i11.4784
       \endverb
     \endentry
-    \entry{siswanto2022analisis}{article}{}{}
+    \entry{sidauruk2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=39b0219601a17b75f92b9e5d175547ab}{%
+           family={Sidauruk},
+           familyi={S\bibinitperiod},
+           given={Petrick\bibnamedelima Mikhael},
+           giveni={P\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5122f90a7d0e8d78d7edfd9939500de}{%
+           family={Sumaryo},
+           familyi={S\bibinitperiod},
+           given={Sony},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1689dd18d3cd57fbf54d01e65cb3a24a}{%
+           family={Kurniawan},
+           familyi={K\bibinitperiod},
+           given={Ekki},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5ed3dcd42d151113f01741a1c5129f65}
+      \strng{fullhash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{fullhashraw}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{bibnamehash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{authorbibnamehash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{authornamehash}{5ed3dcd42d151113f01741a1c5129f65}
+      \strng{authorfullhash}{68ef6fd132d9501de1eea4828a377c1b}
+      \strng{authorfullhashraw}{68ef6fd132d9501de1eea4828a377c1b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{e-Proceeding of Engineering}
+      \field{number}{4}
+      \field{title}{Sistem Pendeteksi Dini Petir}
+      \field{volume}{11}
+      \field{year}{2024}
+      \field{pages}{2535\bibrangedash 2540}
+      \range{pages}{6}
+    \endentry
+    \entry{siswanto2022}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=8d873fef34473a32481665ecac727d30}{%
            family={Siswanto},
@@ -2733,7 +4258,7 @@
            giveni={A\bibinitperiod},
            givenun=0}}%
         {{un=0,uniquepart=base,hash=ce6f85cb2dd240faadc712db52b57358}{%
-           family={Junaedi},
+           family={{Junaedi}},
            familyi={J\bibinitperiod}}}%
         {{un=0,uniquepart=base,hash=cb06c9913c5a9c1b8994cb05d0200111}{%
            family={Soleh},
@@ -2763,19 +4288,13 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{MESTRO JURNAL}
+      \field{journaltitle}{MESTRO Jurnal Ilmiah}
       \field{number}{01}
-      \field{title}{Analisis Efek Sambaran Petir Pada Sistem Proteksi Tanki Tampung Crude Oil Di {PT. Pertamina Balongan Indramayu}}
+      \field{title}{Analisis Efek Sambaran Petir pada Sistem Proteksi Tanki Tampung Crude Oil di {PT. Pertamina Balongan Indramayu}}
       \field{volume}{4}
       \field{year}{2022}
-      \verb{urlraw}
-      \verb https://jurnal.publikasi-untagcirebon.ac.id/index.php/mestro/article/view/367
-      \endverb
-      \verb{url}
-      \verb https://jurnal.publikasi-untagcirebon.ac.id/index.php/mestro/article/view/367
-      \endverb
     \endentry
-    \entry{sommerville2011software}{book}{}{}
+    \entry{sommerville2011}{book}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=70341b3bfcce7026902f4eb1e4111b58}{%
            family={Sommerville},
@@ -2785,7 +4304,7 @@
            givenun=0}}%
       }
       \list{location}{1}{%
-        {Boston}%
+        {Boston, MA}%
       }
       \list{publisher}{1}{%
         {Addison-Wesley}%
@@ -2809,7 +4328,178 @@
       \field{title}{Software Engineering}
       \field{year}{2011}
     \endentry
-    \entry{tofani2018lightning}{article}{}{}
+    \entry{stageofpasuruan2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e03dc4bd76153847b25a57ecabaa4a5f}{%
+           family={{Stasiun Geofisika Pasuruan}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Badan Meteorologi, Klimatologi, dan Geofisika}%
+      }
+      \list{location}{1}{%
+        {Pasuruan}%
+      }
+      \strng{namehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{fullhash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{fullhashraw}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{bibnamehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authorbibnamehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authornamehash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authorfullhash}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \strng{authorfullhashraw}{e03dc4bd76153847b25a57ecabaa4a5f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Buletin Geofisika {Juni} 2026}
+      \field{type}{techreport}
+      \field{year}{2026}
+    \endentry
+    \entry{stillwell1981}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7a3eba5dc5f94b25195ab10b677678d7}{%
+           family={Stillwell},
+           familyi={S\bibinitperiod},
+           given={William\bibnamedelima G.},
+           giveni={W\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4e9a506cc0d6b55a3c5f649a0a165a9c}{%
+           family={Seaver},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=79a605bf085b35da9b81b07c324cc8f2}{%
+           family={Edwards},
+           familyi={E\bibinitperiod},
+           given={Ward},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{390620fde4c9d2cd8200a1203b6085aa}
+      \strng{fullhash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{fullhashraw}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{bibnamehash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{authorbibnamehash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{authornamehash}{390620fde4c9d2cd8200a1203b6085aa}
+      \strng{authorfullhash}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \strng{authorfullhashraw}{d460dc5b1fd734fac70a3bdcc13a46f2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Organizational Behavior and Human Performance}
+      \field{number}{1}
+      \field{title}{A Comparison of Weight Approximation Techniques in Multiattribute Utility Decision Making}
+      \field{volume}{28}
+      \field{year}{1981}
+      \field{pages}{62\bibrangedash 77}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1016/0030-5073(81)90015-5
+      \endverb
+    \endentry
+    \entry{suharyono2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=8894a8bfa776d17de28cf1a82b347b85}{%
+           family={Suharyono},
+           familyi={S\bibinitperiod},
+           given={Farra\bibnamedelimb Wardah\bibnamedelima Gracillaria},
+           giveni={F\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7024d4d0b0ffbe7c1c391e7e398ad73b}{%
+           family={{Kartini}},
+           familyi={K\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=b73e84b5b811ad35e78d74ee183ba48c}{%
+           family={Junaidi},
+           familyi={J\bibinitperiod},
+           given={Achmad},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1884dc0948b871141c784c4af9d872ec}
+      \strng{fullhash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{fullhashraw}{d695b520ac46bd91b81996e398e6769e}
+      \strng{bibnamehash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{authorbibnamehash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{authornamehash}{1884dc0948b871141c784c4af9d872ec}
+      \strng{authorfullhash}{d695b520ac46bd91b81996e398e6769e}
+      \strng{authorfullhashraw}{d695b520ac46bd91b81996e398e6769e}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{JATI (Jurnal Mahasiswa Teknik Informatika)}
+      \field{number}{1}
+      \field{title}{Penerapan Metode Boundary Value Analysis dan Equivalence Partitioning dalam Pengujian Black Box untuk Aplikasi {SIADITA}}
+      \field{volume}{8}
+      \field{year}{2024}
+      \field{pages}{1013\bibrangedash 1020}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://ejournal.itn.ac.id/jati/article/download/8921/5144
+      \endverb
+      \verb{url}
+      \verb https://ejournal.itn.ac.id/jati/article/download/8921/5144
+      \endverb
+    \endentry
+    \entry{thomson2016}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=633ddec4da4af3fe3e181d564a4f7203}{%
+           family={Thomson},
+           familyi={T\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d997881e75419742a203b11dceb9b2df}{%
+           family={Damaggio},
+           familyi={D\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=098a8b8e352607997c11a6bde52c1462}{%
+           family={Raymor},
+           familyi={R\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{435e02406fcad908a53fd4d64b3633eb}
+      \strng{fullhash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{fullhashraw}{68881060553a8b403d5a4af7676b47d7}
+      \strng{bibnamehash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{authorbibnamehash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{authornamehash}{435e02406fcad908a53fd4d64b3633eb}
+      \strng{authorfullhash}{68881060553a8b403d5a4af7676b47d7}
+      \strng{authorfullhashraw}{68881060553a8b403d5a4af7676b47d7}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{RFC 8030, Internet Engineering Task Force}
+      \field{title}{Generic Event Delivery Using {HTTP} Push}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://www.rfc-editor.org/rfc/rfc8030
+      \endverb
+      \verb{url}
+      \verb https://www.rfc-editor.org/rfc/rfc8030
+      \endverb
+    \endentry
+    \entry{tofani2018}{article}{}{}
       \name{author}{5}{}{%
         {{un=0,uniquepart=base,hash=b1343d64efef983df013190058603d00}{%
            family={Tofani},
@@ -2842,6 +4532,12 @@
            giveni={B\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
       }
+      \list{location}{1}{%
+        {Balikpapan, Indonesia}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
       \strng{namehash}{4128a9cb0fa1d40b096b9f68153c90bc}
       \strng{fullhash}{cc9497ce4d74fb32bb17f3158b90b732}
       \strng{fullhashraw}{cc9497ce4d74fb32bb17f3158b90b732}
@@ -2860,92 +4556,44 @@
       \field{journaltitle}{2018 2nd Borneo International Conference on Applied Mathematics and Engineering (BICAME)}
       \field{title}{Lightning Activity Evaluation in {South Sumatera} Region}
       \field{year}{2018}
+      \field{pages}{313\bibrangedash 316}
+      \range{pages}{4}
       \verb{doi}
       \verb 10.1109/BICAME45512.2018.1570505913
       \endverb
     \endentry
-    \entry{utama2019dampak}{article}{}{}
+    \entry{veness2022}{misc}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=111e043a03293108a3662bca5b73e655}{%
-           family={Utama},
-           familyi={U\bibinitperiod},
-           given={Budi},
-           giveni={B\bibinitperiod},
+        {{un=0,uniquepart=base,hash=d6401e75c61e6630661820cb19e3d460}{%
+           family={Veness},
+           familyi={V\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{111e043a03293108a3662bca5b73e655}
-      \strng{fullhash}{111e043a03293108a3662bca5b73e655}
-      \strng{fullhashraw}{111e043a03293108a3662bca5b73e655}
-      \strng{bibnamehash}{111e043a03293108a3662bca5b73e655}
-      \strng{authorbibnamehash}{111e043a03293108a3662bca5b73e655}
-      \strng{authornamehash}{111e043a03293108a3662bca5b73e655}
-      \strng{authorfullhash}{111e043a03293108a3662bca5b73e655}
-      \strng{authorfullhashraw}{111e043a03293108a3662bca5b73e655}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \strng{namehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{fullhash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{fullhashraw}{d6401e75c61e6630661820cb19e3d460}
+      \strng{bibnamehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authorbibnamehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authornamehash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authorfullhash}{d6401e75c61e6630661820cb19e3d460}
+      \strng{authorfullhashraw}{d6401e75c61e6630661820cb19e3d460}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{issn}{1907-5995}
-      \field{journaltitle}{Prosiding Nasional Rekayasa Teknologi Industri dan Informasi XIV Tahun 2019 (ReTII)}
-      \field{title}{Dampak Tegangan Induksi Petir pada Tangki Penyimpanan Bahan Bakar Cair Flammable}
-      \field{year}{2019}
-      \field{pages}{306\bibrangedash 316}
-      \range{pages}{11}
-      \verb{urlraw}
-      \verb https://journal.itny.ac.id/index.php/ReTII/article/view/1187
-      \endverb
-      \verb{url}
-      \verb https://journal.itny.ac.id/index.php/ReTII/article/view/1187
-      \endverb
-    \endentry
-    \entry{utama2022analisis}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=111e043a03293108a3662bca5b73e655}{%
-           family={Utama},
-           familyi={U\bibinitperiod},
-           given={Budi},
-           giveni={B\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=1c0c6b6aca0a29ab5d3a60e70e355b2f}{%
-           family={Suparta},
-           familyi={S\bibinitperiod},
-           given={Wayan},
-           giveni={W\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=1c4a2e530958a60f0ad3c7444c93aa49}{%
-           family={Dulhadi},
-           familyi={D\bibinitperiod}}}%
-      }
-      \strng{namehash}{80b276444d9a53b520bd932453775892}
-      \strng{fullhash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{fullhashraw}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{bibnamehash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{authorbibnamehash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{authornamehash}{80b276444d9a53b520bd932453775892}
-      \strng{authorfullhash}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \strng{authorfullhashraw}{3dbdee964fcb65a8ddb83616ccb33d69}
-      \field{sortinit}{U}
-      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{KURVATEK}
-      \field{number}{1}
-      \field{title}{Analisis Awal Kebakaran Tangki {36 T-102 Pertalite} Pada Kawasan {Refinery Unit IV Cilacap} - {Jawa Tengah}}
-      \field{volume}{7}
+      \field{howpublished}{Movable Type Scripts}
+      \field{title}{Calculate Distance, Bearing and More between Latitude/Longitude Points}
       \field{year}{2022}
-      \field{pages}{1\bibrangedash 12}
-      \range{pages}{12}
       \verb{urlraw}
-      \verb https://journal.itny.ac.id/index.php/krvtk/article/view/3129
+      \verb https://www.movable-type.co.uk/scripts/latlong.html
       \endverb
       \verb{url}
-      \verb https://journal.itny.ac.id/index.php/krvtk/article/view/3129
+      \verb https://www.movable-type.co.uk/scripts/latlong.html
       \endverb
     \endentry
     \entry{wan2023}{article}{}{}
@@ -3017,6 +4665,12 @@
       \verb{doi}
       \verb 10.3389/fenrg.2023.1220867
       \endverb
+      \verb{urlraw}
+      \verb https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2023.1220867/pdf
+      \endverb
+      \verb{url}
+      \verb https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2023.1220867/pdf
+      \endverb
     \endentry
     \entry{wandi2023}{article}{}{}
       \name{author}{2}{}{%
@@ -3026,21 +4680,21 @@
            given={Ivander\bibnamedelima Achmad},
            giveni={I\bibinitperiod\bibinitdelim A\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=795f611cbaed212ef4d7f7aef855a588}{%
+        {{un=0,uniquepart=base,hash=85358e2413759f9fb4f31396d31ebe19}{%
            family={Ashari},
            familyi={A\bibinitperiod},
-           given={Ahmad},
+           given={A.},
            giveni={A\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{fullhash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{fullhashraw}{1983c2edc79049b4c68002cc7592b740}
-      \strng{bibnamehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authorbibnamehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authornamehash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authorfullhash}{1983c2edc79049b4c68002cc7592b740}
-      \strng{authorfullhashraw}{1983c2edc79049b4c68002cc7592b740}
+      \strng{namehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{fullhash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{fullhashraw}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{bibnamehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authorbibnamehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authornamehash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authorfullhash}{aafe95b14b4f061b087dffde68da0d36}
+      \strng{authorfullhashraw}{aafe95b14b4f061b087dffde68da0d36}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
       \field{extradatescope}{labelyear}
@@ -3056,6 +4710,85 @@
       \verb{doi}
       \verb 10.22146/ijeis.83569
       \endverb
+      \verb{urlraw}
+      \verb https://jurnal.ugm.ac.id/ijeis/article/download/83569/36335
+      \endverb
+      \verb{url}
+      \verb https://jurnal.ugm.ac.id/ijeis/article/download/83569/36335
+      \endverb
+    \endentry
+    \entry{webkit2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c8a2a7ea1bdd4b64ba1bb76a04340d07}{%
+           family={{WebKit}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{fullhash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{fullhashraw}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{bibnamehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authorbibnamehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authornamehash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authorfullhash}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \strng{authorfullhashraw}{c8a2a7ea1bdd4b64ba1bb76a04340d07}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{WebKit Blog}
+      \field{title}{Web Push for Web Apps on {iOS} and {iPadOS}}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://webkit.org/?p=13878
+      \endverb
+      \verb{url}
+      \verb https://webkit.org/?p=13878
+      \endverb
+    \endentry
+    \entry{wibowo2019}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=31b699abb5da2783752a50e025db7b1d}{%
+           family={Wibowo},
+           familyi={W\bibinitperiod},
+           given={Ari\bibnamedelima Mukti},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3cf55e75aa824bcd5a7529aae83c750}{%
+           family={Zoro},
+           familyi={Z\bibinitperiod},
+           given={Reynaldo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Bandung, Indonesia}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{fullhash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{fullhashraw}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{bibnamehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authorbibnamehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authornamehash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authorfullhash}{a6352a58d08a75e00e67256e94fefee3}
+      \strng{authorfullhashraw}{a6352a58d08a75e00e67256e94fefee3}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2019 International Conference on Electrical Engineering and Informatics (ICEEI)}
+      \field{title}{{Jakarta} Lightning Detection System}
+      \field{year}{2019}
+      \field{pages}{678\bibrangedash 681}
+      \range{pages}{4}
     \endentry
     \entry{wicaksana2026}{article}{}{}
       \name{author}{3}{}{%
@@ -3095,7 +4828,7 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{JATI (Jurnal Mahasiswa Teknik Informatika)}
       \field{number}{4}
-      \field{title}{Implementasi Metode Rule-Based untuk Penentuan Status pada Early Warning System Banjir Berbasis {Internet of Things}}
+      \field{title}{Implementasi Metode Rule-Based untuk Penentuan Status pada Early Warning System Banjir Berbasis Internet of Things}
       \field{volume}{10}
       \field{year}{2026}
       \field{pages}{7191\bibrangedash 7198}
@@ -3107,23 +4840,60 @@
       \verb https://ejournal.itn.ac.id/jati/article/download/18834/9954/
       \endverb
     \endentry
-    \entry{wmo2022}{report}{}{}
+    \entry{wmo2018}{report}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=a0976dd5c26a3096c852635be8d95c80}{%
+        {{hash=a0976dd5c26a3096c852635be8d95c80}{%
            family={{World Meteorological Organization}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=6a138dcc5fa8e6c023943659c38b4e09}{%
+           family={WMO},
            familyi={W\bibinitperiod}}}%
       }
       \list{institution}{1}{%
         {World Meteorological Organization}%
       }
-      \strng{namehash}{a0976dd5c26a3096c852635be8d95c80}
+      \list{location}{1}{%
+        {Geneva}%
+      }
+      \strng{namehash}{6a138dcc5fa8e6c023943659c38b4e09}
       \strng{fullhash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{fullhashraw}{a0976dd5c26a3096c852635be8d95c80}
-      \strng{bibnamehash}{a0976dd5c26a3096c852635be8d95c80}
+      \strng{bibnamehash}{6a138dcc5fa8e6c023943659c38b4e09}
       \strng{authorbibnamehash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{authornamehash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{authorfullhash}{a0976dd5c26a3096c852635be8d95c80}
       \strng{authorfullhashraw}{a0976dd5c26a3096c852635be8d95c80}
+      \strng{shortauthorbibnamehash}{6a138dcc5fa8e6c023943659c38b4e09}
+      \strng{shortauthornamehash}{6a138dcc5fa8e6c023943659c38b4e09}
+      \strng{shortauthorfullhash}{6a138dcc5fa8e6c023943659c38b4e09}
+      \strng{shortauthorfullhashraw}{6a138dcc5fa8e6c023943659c38b4e09}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Multi-hazard Early Warning Systems: A Checklist. Outcome of the First Multi-hazard Early Warning Conference, 22 to 23 May 2017, {Cancún}, {Mexico}}
+      \field{type}{techreport}
+      \field{year}{2018}
+    \endentry
+    \entry{w3c2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bdea812935506778c291249971f80655}{%
+           family={{World Wide Web Consortium}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{bdea812935506778c291249971f80655}
+      \strng{fullhash}{bdea812935506778c291249971f80655}
+      \strng{fullhashraw}{bdea812935506778c291249971f80655}
+      \strng{bibnamehash}{bdea812935506778c291249971f80655}
+      \strng{authorbibnamehash}{bdea812935506778c291249971f80655}
+      \strng{authornamehash}{bdea812935506778c291249971f80655}
+      \strng{authorfullhash}{bdea812935506778c291249971f80655}
+      \strng{authorfullhashraw}{bdea812935506778c291249971f80655}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
       \field{extradatescope}{labelyear}
@@ -3131,14 +4901,14 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{{Early Warnings for All}: Executive Action Plan 2023-2027}
-      \field{type}{techreport}
-      \field{year}{2022}
+      \field{howpublished}{W3C Candidate Recommendation Draft, 17 November 2026}
+      \field{title}{Service Workers}
+      \field{year}{2026}
       \verb{urlraw}
-      \verb https://library.wmo.int/doc_num.php?explnum_id=11426
+      \verb https://www.w3.org/TR/service-workers/
       \endverb
       \verb{url}
-      \verb https://library.wmo.int/doc_num.php?explnum_id=11426
+      \verb https://www.w3.org/TR/service-workers/
       \endverb
     \endentry
     \entry{wulandari2022}{article}{}{}
@@ -3202,10 +4972,88 @@
       \verb{doi}
       \verb 10.32493/jtsi.v5i2.17561
       \endverb
+      \verb{urlraw}
+      \verb https://openjournal.unpam.ac.id/index.php/JTSI/article/download/17561/pdf/52300
+      \endverb
+      \verb{url}
+      \verb https://openjournal.unpam.ac.id/index.php/JTSI/article/download/17561/pdf/52300
+      \endverb
+    \endentry
+    \entry{yates2021}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=c78f34ff8d2829884341633a371c9eaf}{%
+           family={Yates},
+           familyi={Y\bibinitperiod},
+           given={Roy\bibnamedelima D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28cad7753b180615a51ae31ed528cd09}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Yin},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=44dd3a545179d3f62b4462d4fe3e07c3}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={D.\bibnamedelimi Richard},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0,
+           suffix={III},
+           suffixi={I\bibinitperiod},
+           suffixun=0}}%
+        {{un=0,uniquepart=base,hash=6c47564f9b82af378b5a68fe125a5f28}{%
+           family={Kaul},
+           familyi={K\bibinitperiod},
+           given={Sanjit\bibnamedelima K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49353c700bada22fe887ad63758946b1}{%
+           family={Modiano},
+           familyi={M\bibinitperiod},
+           given={Eytan},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66a4fd77a0cff6ec008fde578d16c268}{%
+           family={Ulukus},
+           familyi={U\bibinitperiod},
+           given={Sennur},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f2576e5fa6060dec2789548ec3fa9d38}
+      \strng{fullhash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{fullhashraw}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{bibnamehash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{authorbibnamehash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{authornamehash}{f2576e5fa6060dec2789548ec3fa9d38}
+      \strng{authorfullhash}{49bc7cf4cc883bc50d9467884437cc02}
+      \strng{authorfullhashraw}{49bc7cf4cc883bc50d9467884437cc02}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Journal on Selected Areas in Communications}
+      \field{number}{5}
+      \field{title}{Age of Information: An Introduction and Survey}
+      \field{volume}{39}
+      \field{year}{2021}
+      \field{pages}{1183\bibrangedash 1210}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1109/JSAC.2021.3065072
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/2007.08564
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/2007.08564
+      \endverb
     \endentry
   \enddatalist
-  \missing{laudon2020}
-  \missing{pressman2019}
 \endrefsection
 \endinput
 

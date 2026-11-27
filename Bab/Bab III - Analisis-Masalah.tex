@@ -1,24 +1,243 @@
 % ============================================================================================
 % BAB III ANALISIS MASALAH
-% Pembagian subbab tidak rigid dan dapat bervariasi. Bab ini minimal berisi analisis kebutuhan
-% fungsional dan nonfungsional, analisis berbagai alternatif solusi yang dapat ditawarkan, dan
-% metode pemilihan solusi yang diusulkan.
 % ============================================================================================
 \chapter{ANALISIS MASALAH}
 \label{chap:analisis-masalah}
-\section{Analisis Kondisi Saat Ini}
-Menurut \textcite{laudon2020}, gambarkan terlebih dahulu model konseptual sistem yang ada saat ini. Model konseptual ini berisi berbagai komponen atau subsitem dan interaksi antarsubsistem tersebut. Setelah itu, berikan penjelasan tentang masalah yang ada pada sistem tersebut. Paragraf berikut berisi contoh penjabaran masalah sistem informasi fasilitas kesehatan untuk pasien \autocite{pressman2019}. 
-\section{Analisis Kebutuhan}
-\lipsum[4]
-\subsection{Identifikasi Masalah Pengguna}
-\lipsum[5]
-\subsection{Kebutuhan Fungsional}
-\lipsum[6]
-\subsection{Kebutuhan Nonfungsional}
-\lipsum[7]
 
+% =====================================================================
+\section{Analisis Kondisi Saat Ini}
+\label{sec:analisis-kondisi}
+
+Analisis kondisi saat ini bertujuan memahami cara fasilitas di area terbuka menentukan penghentian dan kelanjutan aktivitas saat ada ancaman petir, serta sejauh mana informasi petir yang tersedia di Indonesia mendukung keputusan tersebut. Mengacu pada Subbab \ref{subsec:problem-identification}, analisis menggunakan tiga sumber: (1) kajian literatur mengenai dampak petir dan pedoman keselamatan petir; (2) penelusuran sistem informasi petir di Indonesia, yaitu layanan publik, jaringan deteksi, dan hasil penelitian; serta (3) wawancara semiterstruktur dengan narasumber dari PT PLN (Persero), yang mengoperasikan jaringan deteksi petir, dan praktisi proteksi petir dari PT Anaya Berkah Cemerlang.
+
+Wawancara menggali pemanfaatan data sambaran dalam praktik dan proses pengambilan keputusan keselamatan, yang belum banyak dibahas dalam literatur. Transkrip lengkap disajikan pada Lampiran \ref{lampiran:wawancara}. Narasumber PT PLN (Persero) selanjutnya disebut N1 dan narasumber PT Anaya Berkah Cemerlang disebut N2. Rujukan seperti (N1, No.~3) menunjukkan jawaban N1 atas pertanyaan nomor 3. Setiap temuan disusun dalam tiga bagian, yaitu hasil wawancara, pembanding dari literatur atau penelusuran sistem, dan interpretasi penulis.
+
+\subsection{Temuan Berdasarkan Wawancara}
+\label{subsec:temuan-wawancara}
+Wawancara menghasilkan empat temuan utama.
+
+\textbf{Temuan 1: Data sambaran tersedia secara \textit{real-time}, tetapi tidak disampaikan secara aktif kepada pengguna.}
+
+\textit{Hasil wawancara.} Menurut N1, sambaran tampil secara \textit{real-time} pada \textit{dashboard} peta yang hanya dapat diakses melalui jaringan internal dan tidak mengirim notifikasi, sehingga sistem tersebut baru mendokumentasikan kejadian dan belum berfungsi sebagai peringatan dini (N1, No.~3 hingga 5). N2 menyebut adanya sirene di lokasi yang dibunyikan berdasarkan jumlah titik sambaran (N2, No.~4 dan 5).
+
+\textit{Pembanding.} Laman sambaran petir BMKG menampilkan sambaran 30 menit terakhir untuk seluruh Indonesia, tetapi baru diketahui apabila laman dibuka sendiri oleh pengguna \autocite{bmkg2026}.
+
+\textit{Interpretasi.} Peringatan saat ini berupa tampilan yang harus dibuka sendiri atau tanda bunyi di lokasi, dan belum sampai ke perangkat orang yang bertanggung jawab beserta arahan tindakannya.
+
+\textbf{Temuan 2: Data sambaran baru dimanfaatkan setelah kejadian.}
+
+\textit{Hasil wawancara.} N1 menjelaskan bahwa data sambaran dipakai setelah gangguan terjadi, misalnya untuk menetapkan menara yang terdampak dalam investigasi (N1, No.~1, 7, dan 8). N2 menyampaikan bahwa alat yang hanya mendeteksi akan menghasilkan data historis (N2, No.~11).
+
+\textit{Pembanding.} Data jaringan deteksi petir di Pulau Jawa digunakan untuk rekomendasi pemeliharaan menara \autocite{farlen2019}, dan data \textit{lightning detector} BMKG diolah menjadi peta kerawanan \autocite{mangili2026}.
+
+\textit{Interpretasi.} Pemanfaatan data masih bersifat evaluasi dan perencanaan, belum untuk memperingatkan orang yang sedang berada di lapangan.
+
+\textbf{Temuan 3: Peringatan yang dibutuhkan memuat posisi sambaran dan arahan, serta tersedia sebelum petir mendekat.}
+
+\textit{Hasil wawancara.} N1 mengharapkan peringatan berupa notifikasi ke ponsel yang memuat jarak atau koordinat sambaran terhadap instalasi beserta arahan, seperti segera melakukan pengecekan atau waspada pada jalur tertentu. Pesan bagi petugas pemeliharaan lebih banyak berupa data, sedangkan bagi masyarakat umum berupa pesan keselamatan. Peringatan juga dinilai lebih bermanfaat apabila diberikan sebelum petir menyambar di sekitar lokasi, dan ke depan satu supervisor direncanakan mengawasi lebih dari satu gardu induk tanpa operator (N1, No.~6, 8, 10, 11, dan 12). N2 lebih mengharapkan alat yang dapat memprediksi, dengan toleransi ketepatan sekitar 50\% untuk prototipe (N2, No.~8 dan 9).
+
+\textit{Pembanding.} \textcite{wmo2018} menekankan bahwa peringatan harus sampai kepada pihak yang berisiko melalui pesan yang jelas agar dapat ditindaklanjuti.
+
+\textit{Interpretasi.} Peringatan perlu datang lebih awal, memuat posisi sambaran terhadap lokasi dan arahan tindakan, serta langsung sampai kepada penanggung jawab tanpa harus membuka \textit{dashboard}. Satu orang yang memantau beberapa lokasi membuat pemantauan yang mengandalkan \textit{dashboard} makin sulit.
+
+\textbf{Temuan 4: Keputusan penghentian aktivitas mengikuti SOP yang berbeda antarorganisasi.}
+
+\textit{Hasil wawancara.} Menurut N2, penghentian operasional bergantung pada SOP masing-masing fasilitas dan disampaikan kepada pekerja melalui bunyi tanda tertentu, yang menandakan pekerjaan harus dihentikan (N2, No.~6 dan 7).
+
+\textit{Pembanding.} \textcite{osha2016} menganjurkan setiap pemberi kerja memiliki protokol keselamatan petir tertulis yang mengatur cara pekerja menerima peringatan, kapan pekerjaan dihentikan, dan kapan boleh dilanjutkan.
+
+\textit{Interpretasi.} Batas bahaya dan tindakan berbeda antarorganisasi, sehingga parameter peringatan dan rekomendasi tindakan tidak dapat ditetapkan seragam oleh sistem.
+
+\subsection{Penjelasan Komponen}
+\label{subsec:komponen}
+Keputusan keselamatan petir pada kondisi saat ini melibatkan tiga komponen, yaitu pengguna, sistem yang digunakan, dan objek yang dilindungi. Ketiganya menjadi dasar model pada Subbab \ref{subsec:model-asis}.
+
+\subsubsection{Pengguna}
+\label{subsubsec:pengguna-asis}
+Pengelola fasilitas menetapkan prosedur keselamatan, termasuk protokol keselamatan petir tertulis \autocite{osha2016}, dan mengevaluasi kejadian setelah gangguan. Operator K3 memantau kondisi lapangan dan memutuskan kapan aktivitas dihentikan atau dilanjutkan. Peran ini digeneralisasi dari peran supervisor yang disebutkan N1 (N1, No.~8). Tanpa sistem deteksi di lokasi, keputusan bertumpu pada pengamatan langsung dan SOP, sehingga satu operator tidak dapat mengamati beberapa lokasi sekaligus. Pekerja berada di area terbuka dan paling terpapar bahaya. Pekerja menerima arahan melalui tanda yang ditetapkan SOP, misalnya sirene, atau menilai sendiri tanda badai yang diamati.
+
+\subsubsection{Sistem yang Digunakan}
+\label{subsubsec:sistem-digunakan}
+Terdapat tiga cara untuk mengetahui ancaman petir. Pertama, pengamatan langsung oleh personel, mengikuti anjuran \textcite{osha2016} untuk segera berlindung begitu guntur terdengar. Cara ini tidak membutuhkan perangkat, tetapi guntur umumnya hanya terdengar hingga sekitar 20~km \autocite{hoang2025} dan pengamatannya tidak tercatat. Kedua, layanan informasi petir BMKG, yang menyajikan sambaran 30 menit terakhir \autocite{bmkg2026} serta peta sebaran dan kerawanan petir \autocite{stageofpasuruan2026, mangili2026}, tetapi harus dibuka sendiri oleh pengguna. Ketiga, jaringan deteksi milik pengelola infrastruktur yang dirancang untuk wilayah luas dengan jarak antarsensor sekitar 350~km \autocite{farlen2019}. \textit{Dashboard} jaringan tersebut hanya dapat diakses melalui jaringan internal dan datanya dimanfaatkan setelah kejadian (N1, No.~1 dan 5).
+
+Ketiga cara tersebut, bersama prototipe penelitian pada Subbab \ref{subsec:nugraha} dan Subbab \ref{subsec:sidauruk}, dianalisis sebagai satu rantai informasi sejak sambaran dideteksi hingga digunakan untuk mengambil keputusan, mengikuti elemen sistem peringatan dini menurut \textcite{wmo2018}. Elemen pengetahuan risiko tidak dianalisis karena sudah diuraikan pada Subbab \ref{sec:latar-belakang}. Tahap pengolahan dipisahkan dari tahap deteksi, karena keterbatasan utama justru ada pada bentuk hasil pengolahan, bukan pada ketersediaan sensor. Hasilnya disajikan pada Tabel \ref{tab:rantai-informasi}.
+
+\input{tables/bab3-rantai-informasi.tex}
+
+Tabel \ref{tab:rantai-informasi} menunjukkan bahwa tahap deteksi sudah tersedia di Indonesia. Keterbatasannya terletak pada tahap setelahnya, yaitu data belum diolah menjadi status bahaya untuk lokasi tertentu, belum disampaikan secara aktif kepada penanggung jawab, dan belum terhubung dengan keputusan serta tindakan di lapangan.
+
+\subsubsection{Objek yang Dilindungi}
+\label{subsubsec:objek-dilindungi}
+Objek yang dilindungi adalah manusia di area terbuka dan kelangsungan aktivitas operasi. Manusia menjadi objek paling mendesak karena tidak ada tempat di luar ruangan yang aman ketika badai petir berada di sekitar lokasi \autocite{osha2016}, dan satu dari empat kematian akibat sambaran petir di Amerika Serikat pada 1995--2002 berkaitan dengan pekerjaan \autocite{adekoya2005}. Kelangsungan operasi bergantung pada ketepatan keputusan, karena penghentian yang terlambat membahayakan keselamatan, sedangkan penghentian berlebihan menimbulkan jeda yang tidak perlu. Aset fisik umumnya telah ditangani melalui proteksi struktural \autocite{denov2025}, sehingga hanya menjadi konteks dampak.
+
+\subsection{Model Konseptual Kondisi Saat Ini}
+\label{subsec:model-asis}
+Model konseptual kondisi saat ini menggambarkan alur keputusan keselamatan petir sebelum tersedianya sistem peringatan dini. Model disusun dari temuan wawancara dan komponen pada subbab sebelumnya menggunakan notasi BPMN 2.0 \autocite{omg2014bpmn}, sebagaimana disajikan pada Gambar \ref{fig:model-asis}.
+
+\gambarlandscape{images/diagram/gambar-III-1-model-kondisi-saat-ini.pdf}{Model Konseptual Kondisi Saat Ini}{Model Konseptual Kondisi Saat Ini}{fig:model-asis}
+
+Model terdiri atas satu \textit{pool} fasilitas dan dua \textit{pool} eksternal. \textit{Pool} fasilitas dibagi menjadi tiga \textit{lane} sesuai pengguna pada Subbab \ref{subsubsec:pengguna-asis}. Layanan informasi petir publik dan jaringan deteksi regional digambarkan sebagai \textit{pool} tertutup (\textit{black box}) yang interaksinya hanya ditunjukkan melalui \textit{message flow}.
+
+Alur utama dimulai ketika pekerja beraktivitas di area terbuka sambil mengamati tanda badai, seperti guntur dan awan gelap. Begitu tanda badai teramati, operator K3 dapat memeriksa informasi petir yang tersedia, lalu menilai bahaya secara manual menurut SOP karena tidak ada status bahaya untuk lokasi tersebut. Apabila kondisi dinilai berbahaya, operator menginstruksikan penghentian melalui tanda yang ditetapkan SOP dan pekerja menuju tempat aman. Aktivitas dilanjutkan setelah sedikitnya 30 menit sejak guntur terakhir terdengar \autocite{osha2016} dan kondisi dinilai kembali. Pada \textit{lane} pengelola fasilitas, alur terpisah dimulai ketika terjadi gangguan akibat petir. Pengelola menelusuri data jaringan deteksi regional untuk evaluasi pascakejadian, lalu memperbarui SOP.
+
+Model ini memperlihatkan lima celah yang ditandai dengan \textit{text annotation} berkode masalah dari Tabel \ref{tab:masalah-umum}, yaitu ancaman baru diketahui ketika guntur sudah terdengar (P-01), penilaian bahaya secara manual tanpa status dan rekomendasi tindakan (P-02), informasi publik yang mencakup seluruh wilayah dan harus dibuka sendiri (P-03 dan P-04), data jaringan regional yang baru dimanfaatkan setelah kejadian (P-03 dan P-05), serta keputusan yang tidak tercatat (P-05).
+
+\subsection{Identifikasi Masalah Umum}
+\label{subsec:identifikasi-masalah}
+Berdasarkan temuan wawancara, penjelasan komponen, dan celah pada Gambar \ref{fig:model-asis}, permasalahan kondisi saat ini dirumuskan menjadi lima masalah yang merinci permasalahan pada Subbab \ref{sec:latar-belakang} dan Subbab \ref{sec:rumusan-masalah}, sehingga setiap kebutuhan sistem dapat dipetakan ke masalah yang dijawabnya. Kelima masalah tersebut disajikan pada Tabel \ref{tab:masalah-umum}.
+
+\input{tables/bab3-masalah-umum.tex}
+
+Penggunaan perangkat deteksi lokal sebagai sumber data juga menimbulkan dua kebutuhan turunan. Pertama, sistem harus membedakan kondisi tanpa sambaran dari kondisi ketika perangkat berhenti mengirim data (KT-1\label{sgk:kt}), agar ketiadaan data tidak disalahartikan sebagai kondisi aman. Kedua, sistem harus dapat memantau banyak lokasi sekaligus (KT-2), karena setiap lokasi memiliki perangkat sendiri dan satu operator dapat bertanggung jawab atas beberapa lokasi (Temuan 3). Keduanya tidak dicatat sebagai masalah kondisi saat ini karena baru muncul ketika solusi diterapkan, tetapi tetap dirumuskan sebagai kebutuhan pada Subbab \ref{sec:analisis-kebutuhan}.
+
+% =====================================================================
+\section{Analisis Kebutuhan}
+\label{sec:analisis-kebutuhan}
+
+Kebutuhan sistem diturunkan dari empat sumber, yaitu (1) masalah dan kebutuhan turunan pada Tabel \ref{tab:masalah-umum}, (2) harapan narasumber terhadap isi peringatan (Temuan 3) dan keragaman SOP (Temuan 4), (3) elemen sistem peringatan dini \autocite{wmo2018} dan protokol keselamatan petir \autocite{osha2016}, serta (4) spesifikasi keluaran perangkat deteksi lokal pada Subbab \ref{subsec:perangkat-lokal}. Keluaran perangkat sudah memuat jarak dan arah sambaran, sehingga sistem tidak perlu menghitung keduanya. Setiap kebutuhan fungsional dikaitkan dengan kode masalah agar setiap fitur memiliki dasar yang jelas.
+
+\subsection{Pengguna Sistem}
+\label{subsec:pengguna-sistem}
+Sistem ditujukan bagi tiga peran dengan hak akses berbeda, sehingga diperlukan autentikasi dan pembatasan akses berdasarkan peran.
+\begin{enumerate}
+    \item \textbf{Pengelola fasilitas} mengelola konfigurasi organisasi, yaitu lokasi, perangkat, pengguna, parameter peringatan (radius zona, waktu tunggu, dan batas kesegaran data), serta rekomendasi tindakan sesuai SOP, dan menelusuri riwayat peringatan serta jejak audit.
+    \item \textbf{Operator K3} memantau status seluruh lokasi, menerima peringatan beserta rekomendasi tindakan, mengonfirmasi peringatan, dan melaporkan tindak lanjut beserta kesesuaiannya dengan rekomendasi.
+    \item \textbf{Pekerja} terdaftar sebagai penerima peringatan pada lokasi penugasannya dan menerima peringatan serta rekomendasi tindakan secara langsung.
+\end{enumerate}
+
+\subsection{Kebutuhan Fungsional}
+\label{subsec:kebutuhan-fungsional}
+Kebutuhan fungsional menjelaskan layanan yang harus disediakan sistem serta cara sistem merespons masukan tertentu \autocite{sommerville2011}. Setiap kebutuhan diberi kode FR\label{sgk:fr} (\textit{Functional Requirement}) dan dipetakan ke kode masalah yang dijawabnya, sebagaimana disajikan pada Tabel \ref{tab:kebutuhan-fungsional}.
+
+\input{tables/bab3-kebutuhan-fungsional.tex}
+
+KT-1 dipenuhi oleh FR-01 dan FR-03, sedangkan KT-2 dipenuhi oleh FR-02, FR-05, dan FR-08. Konfirmasi peringatan dilakukan oleh operator K3 sebagai penanggung jawab tindak lanjut di lokasi, sedangkan FR-09 memastikan peringatan yang gagal sampai ke ponsel tetap terpantau.
+
+\subsection{Kebutuhan Nonfungsional}
+\label{subsec:kebutuhan-nonfungsional}
+Kebutuhan nonfungsional menentukan atribut kualitas dan batasan sistem secara keseluruhan \autocite{sommerville2011}. Mengacu pada klasifikasi \textcite{glinz2007} pada Subbab \ref{subsec:rekayasa-kebutuhan}, kebutuhan nonfungsional mencakup kinerja (\textit{performance}) serta kualitas \textit{reliability}, \textit{safety}, \textit{security}, \textit{flexibility}, dan \textit{portability}. Hanya aspek yang berkaitan langsung dengan masalah pada Tabel \ref{tab:masalah-umum} yang dirumuskan, secara spesifik dan terukur agar dapat diuji dengan data simulasi. Setiap kebutuhan diberi kode NFR (\textit{Non-Functional Requirement}).
+
+Target dibatasi pada bagian yang berada dalam kendali aplikasi. Waktu respons diukur sejak data diterima \textit{server} hingga tampil pada \textit{dashboard} atau diteruskan ke layanan penyampaian. Spesifikasi lingkungan ujinya dicantumkan pada Bab \ref{chap:rencana-selanjutnya}. Jaringan antara perangkat dan \textit{server}, waktu kirim layanan \textit{push}, dan ketersediaan sistem selama 24 jam tidak dijadikan target, karena bergantung pada infrastruktur organisasi dan penyedia layanan. Risiko yang ditangani adalah ketidaktersediaan data atau koneksi yang disalahartikan sebagai kondisi aman (NFR-02). Aspek \textit{usability} tidak dirumuskan karena evaluasi tidak melibatkan penilaian pengguna. Daftar kebutuhan nonfungsional disajikan pada Tabel \ref{tab:kebutuhan-nonfungsional}.
+
+\input{tables/bab3-kebutuhan-nonfungsional.tex}
+
+% =====================================================================
 \section{Analisis Pemilihan Solusi}
-\subsection{Alternatif Solusi}
-\lipsum[8]
-\subsection{Analisis Penentuan Solusi}
-\lipsum[9]
+\label{sec:pemilihan-solusi}
+
+Pemilihan solusi dilakukan pada dua tingkat, sesuai metode pada Subbab \ref{subsec:metode-pemilihan}. Tingkat pertama memilih metode penentuan peringatan dari penelitian terdahulu pada Tabel \ref{tab:perbandingan} melalui penyaringan kelayakan. Metode terpilih lalu dilengkapi dengan parameter, aturan perubahan status, dan analisis risiko peringatan keliru. Tingkat kedua memilih platform aplikasi dan cara peringatan sampai ke pengguna melalui matriks keputusan berbobot. Parameter penilaian keduanya diturunkan dari Tabel \ref{tab:masalah-umum}, Tabel \ref{tab:kebutuhan-fungsional}, dan Tabel \ref{tab:kebutuhan-nonfungsional}.
+
+\subsection{Pemilihan Metode Penentuan Peringatan}
+\label{subsec:pemilihan-metode}
+Dari penelitian terdahulu pada Subbab \ref{sec:penelitian-terkait} diperoleh lima alternatif metode, yaitu ambang jarak berjenjang berbasis aturan (M-1), jumlah sambaran terkonfirmasi di sekitar lokasi (M-2), zona statis dari geometri bangunan (M-3), indeks ambang gabungan faktor meteorologi (M-4), dan ambang medan listrik atmosfer (M-5).
+
+Setiap metode diuji terhadap lima syarat berikut.
+\begin{itemize}
+    \item S-01: data yang dibutuhkan tersedia dari keluaran perangkat deteksi lokal (FR-01).
+    \item S-02: keputusan bersifat deterministik dan dapat ditelusuri ke aturan pemicunya (FR-03, NFR-04).
+    \item S-03: parameter dapat disesuaikan dengan prosedur setiap organisasi (FR-02, NFR-05).
+    \item S-04: metode berada pada lapisan aplikasi, sehingga tidak memerlukan validasi akurasi prediksi (Subbab \ref{subsec:pemisahan-lapisan}).
+    \item S-05: peringatan dapat diberikan sebelum ancaman mencapai lokasi (P-01).
+\end{itemize}
+
+Tabel \ref{tab:penyaringan-metode} hanya mencantumkan syarat yang tidak terpenuhi atau terpenuhi sebagian (dengan penyesuaian), sedangkan syarat yang tidak disebutkan berarti terpenuhi. Metode yang tidak memenuhi S-01 atau S-04 dinyatakan gugur, sedangkan metode yang lolos keduanya tetapi tidak memenuhi syarat lain dinyatakan tidak dipilih.
+
+\input{tables/bab3-penyaringan-metode.tex}
+
+M-3, M-4, dan M-5 gugur karena tidak memenuhi syarat ketersediaan data. M-3 tidak memanfaatkan data sambaran, sedangkan M-4 dan M-5 memerlukan data medan listrik atmosfer, dan M-4 juga data radar, yang tidak dihasilkan perangkat deteksi lokal. Keduanya juga berada pada lapisan prediksi yang memerlukan validasi akurasi di luar cakupan penelitian. M-2 dapat dijalankan, tetapi peringatannya baru muncul setelah beberapa sambaran terjadi di dalam area lokasi, sehingga ancaman sudah dekat \autocite{bagby2022}.
+
+M-1 memenuhi seluruh syarat. Radius waspada yang lebih besar daripada radius bahaya memungkinkan status waspada muncul ketika sambaran masih jauh, dan kedua radius dapat disesuaikan dengan SOP organisasi. Metode ini hanya membandingkan jarak yang dilaporkan perangkat dengan parameter radius, sehingga sesuai dengan batasan bahwa sistem tidak menghitung jarak maupun arah sambaran. Harapan narasumber akan peringatan sebelum petir menyambar (Temuan 3) dijawab melalui radius waspada tersebut, bukan melalui prediksi yang tidak memenuhi S-04. Dengan demikian, M-1 dipilih sebagai metode penentuan peringatan.
+
+\subsection{Penetapan Parameter Peringatan}
+\label{subsec:penetapan-parameter}
+Metode M-1 membutuhkan empat parameter, yaitu radius bahaya, radius waspada, waktu tunggu pencabutan status, dan batas kesegaran data, dengan konsep yang telah diuraikan pada Subbab \ref{subsec:pedoman-zona} dan Subbab \ref{subsec:data-usang}. Nilai awal berfungsi sebagai konfigurasi bawaan dan tetap dapat diubah pengelola fasilitas sesuai SOP (FR-02; Temuan 4). Tingkatan status beserta kriterianya disusun bersama tim pengembang perangkat deteksi lokal berdasarkan spesifikasi perangkat, sesuai Subbab \ref{sec:batasan-masalah}.
+
+\subsubsection{Nilai Awal Parameter}
+\label{subsubsec:nilai-awal}
+Tabel \ref{tab:nilai-awal} menyajikan nilai awal parameter beserta dasar dan batasannya. Radius waspada perlu disesuaikan dengan jangkauan perangkat, karena sambaran di luar jangkauan tidak pernah dilaporkan sehingga radius yang lebih luas hanya memberi kesan cakupan tanpa pernah terpicu.
+
+\input{tables/bab3-nilai-awal.tex}
+
+\subsubsection{Aturan Perubahan Status}
+\label{subsubsec:aturan-status}
+Status setiap lokasi ditentukan oleh aturan pada Tabel \ref{tab:aturan-status}, yang diperiksa berurutan dari atas, dan aturan pertama yang terpenuhi menentukan status.
+
+\input{tables/bab3-aturan-status.tex}
+
+Status langsung naik begitu sambaran yang memenuhi kondisi diterima. Sebaliknya, status baru turun setelah waktu tunggu berlalu tanpa sambaran baru di radius terkait. Setiap sambaran baru mengulang hitungan waktu tunggu. Status bahaya turun ke waspada apabila masih ada sambaran di radius waspada, dan turun ke aman apabila tidak ada. Status gangguan juga tidak langsung kembali aman ketika sinyal aktif diterima lagi, tetapi dihitung ulang dari sambaran dalam waktu tunggu terakhir. Perhitungan memakai waktu kejadian sambaran, bukan waktu data diterima, agar data yang terlambat tidak mengubah status secara keliru. Setiap perubahan status, termasuk kembali ke aman, memicu peringatan kepada penerima pada lokasi tersebut (FR-04).
+
+\subsubsection{Risiko \textit{False Alarm} dan \textit{Missed Alarm}}
+\label{subsubsec:risiko-alarm}
+\textit{False alarm} terjadi ketika peringatan muncul padahal ancaman tidak nyata atau tidak cukup dekat, sedangkan \textit{missed alarm} terjadi ketika ancaman nyata tidak menghasilkan peringatan. Peringatan yang baik perlu menyeimbangkan kemampuan mendeteksi ancaman dengan jumlah alarm palsu \autocite{hoang2025}, karena peringatan terlambat mengorbankan keselamatan, sedangkan peringatan berlebihan menimbulkan jeda operasi yang tidak perlu. Tabel \ref{tab:risiko-alarm} memetakan risiko, lapisan tempat risiko muncul, dan penanganannya.
+
+\input{tables/bab3-risiko-alarm.tex}
+
+Risiko pada lapisan perangkat, yaitu akurasi deteksi sambaran, berada di luar cakupan penelitian sesuai pemisahan lapisan pada Subbab \ref{subsec:pemisahan-lapisan}. Risiko pada lapisan aplikasi ditangani melalui kebutuhan yang dapat diuji, sehingga ketepatan aplikasi dinilai dari kesesuaian status dengan aturan pada Tabel \ref{tab:aturan-status}, bukan dari akurasi deteksi petir.
+
+\subsection{Identifikasi Alternatif Platform}
+\label{subsec:alternatif-platform}
+Tiga alternatif platform dibedakan berdasarkan platform aplikasi dan cara peringatan disampaikan, mencerminkan penelitian terdahulu yang menggunakan notifikasi ke ponsel \autocite{nugraha2025}, \textit{dashboard} web \autocite{wicaksana2026}, dan \textit{chatbot} pesan instan \autocite{wandi2023}.
+
+\subsubsection{Aplikasi \textit{Native Desktop} dan \textit{Mobile} dengan \textit{Push Notification}}
+\label{subsubsec:native}
+Sistem dikembangkan sebagai aplikasi terpisah untuk \textit{desktop} dan \textit{mobile} yang dipasang melalui \textit{installer} atau toko aplikasi. Peringatan dikirim melalui layanan notifikasi sistem operasi, seperti Firebase Cloud Messaging pada Android dan Apple Push Notification service pada iOS, sehingga tetap muncul meskipun aplikasi tidak dibuka. Kekurangannya, pengembangan memerlukan basis kode terpisah untuk setiap platform, akun pengembang, dan distribusi melalui toko aplikasi, yang kurang sebanding dengan cakupan prototipe.
+
+\subsubsection{\textit{Progressive Web App} Responsif dengan \textit{Web Push Notification}}
+\label{subsubsec:pwa}
+Sistem dikembangkan sebagai satu aplikasi web responsif yang dapat digunakan pada \textit{desktop} maupun ponsel dan ditambahkan ke layar utama tanpa toko aplikasi. Peringatan dikirim melalui layanan \textit{push} milik \textit{browser} dengan bantuan \textit{service worker} dan ditampilkan sebagai \textit{pop-up} ketika \textit{dashboard} dibuka. Notifikasi langsung mengarahkan pengguna ke detail peringatan, rekomendasi tindakan, dan formulir tindak lanjut dalam aplikasi yang sama, dengan satu basis kode. Keterbatasannya terletak pada dukungan notifikasi antarplatform. Pada iOS, \textit{web push} hanya dapat diterima oleh aplikasi web yang telah ditambahkan ke layar utama sejak iOS 16.4 \autocite{webkit2023}. Konsep PWA telah diuraikan pada Subbab \ref{subsec:pwa-push}.
+
+\subsubsection{\textit{Dashboard} Ruang Pemantauan dengan Notifikasi melalui Bot Pesan Instan}
+\label{subsubsec:bot}
+\textit{Dashboard} dikembangkan sebagai aplikasi web untuk ruang pemantauan, sedangkan peringatan dikirim melalui bot pesan instan seperti Telegram atau WhatsApp. Pengguna tidak perlu memasang aplikasi baru dan pengembangan notifikasi relatif cepat. Namun, pengalaman pengguna terbagi antara bot dan \textit{dashboard}, rekomendasi tindakan terbatas pada pesan teks, dan pengiriman bergantung pada platform publik pihak ketiga yang perlu disesuaikan dengan kebijakan keamanan informasi organisasi. Pesan otomatis melalui WhatsApp juga memerlukan WhatsApp Business Platform yang berbayar.
+
+\subsection{Penilaian Alternatif Platform}
+\label{subsec:penilaian-platform}
+Penilaian dilakukan melalui empat tahap, yaitu penentuan parameter dan bobot, penyusunan kriteria penilaian, penilaian setiap alternatif dengan matriks keputusan berbobot, dan analisis hasil.
+
+\subsubsection{Penentuan Parameter dan Bobot}
+\label{subsubsec:parameter-bobot}
+Terdapat lima parameter, yaitu keandalan notifikasi (K-01), integrasi fungsional (K-02), aksesibilitas lintas perangkat (K-03), kelayakan pengembangan (K-04), dan kesesuaian dengan kebijakan jaringan organisasi (K-05). Bobot ditentukan dalam dua langkah. Pertama, parameter diurutkan berdasarkan jumlah masalah pada Tabel \ref{tab:masalah-umum} yang diwakilinya. Apabila jumlahnya sama, urutan mengikuti prinsip \textcite{wmo2018} bahwa peringatan harus sampai terlebih dahulu sebelum dapat ditindaklanjuti.
+
+K-01 mewakili P-01 dan P-04 melalui FR-04 dan NFR-01. Nilai utama sistem terletak pada peringatan yang sampai tepat waktu, karena peringatan yang lebih awal memungkinkan reaksi yang lebih cepat \autocite{bozicek2022}. K-02 mewakili P-02 dan P-05 melalui FR-04, FR-06, dan FR-07. Peringatan, rekomendasi, dan laporan tindak lanjut perlu berada dalam satu alur agar keputusan dapat ditelusuri. K-02 ditempatkan setelah K-01 karena respons baru dapat dilakukan setelah peringatan sampai.
+
+K-03 mewakili P-04 melalui FR-04 dan FR-05. Pekerja berada di lapangan dan operator memantau beberapa lokasi, sehingga peringatan perlu dapat diterima tanpa membuka \textit{dashboard} (Temuan 3). K-04 dan K-05 tidak mewakili masalah, tetapi batasan penelitian. K-04 ditempatkan di atas K-05 karena menentukan apakah prototipe dapat selesai dalam waktu tugas akhir. K-05 berada di urutan terakhir karena hanya membedakan seberapa banyak data peringatan yang melewati platform pihak ketiga.
+
+Kedua, urutan tersebut diubah menjadi bobot dengan metode \textit{rank sum} (\citeauthor{stillwell1981}, \citeyear{stillwell1981}, dalam \citeauthor{roszkowska2013}, \citeyear{roszkowska2013}). Bobot sebanding dengan $(n - r + 1)$, dengan $n$ jumlah parameter dan $r$ peringkatnya, lalu dinormalisasi hingga berjumlah 100\%. Hasilnya disajikan pada Tabel \ref{tab:bobot-platform}.
+
+\input{tables/bab3-bobot-platform.tex}
+
+\subsubsection{Kriteria Penilaian}
+\label{subsubsec:kriteria}
+Setiap alternatif dinilai pada skala 1 sampai 5. Nilai 1 berarti tidak memenuhi, nilai 3 berarti cukup memenuhi dengan keterbatasan yang berarti, dan nilai 5 berarti memenuhi secara penuh. Nilai 2 dan 4 dipakai untuk kondisi di antaranya, kecuali dirumuskan tersendiri. Acuan nilai setiap parameter disajikan pada Tabel \ref{tab:acuan-nilai}. Karena seluruh alternatif memakai layanan penyampaian pihak ketiga, acuan K-01 dibedakan berdasarkan syarat yang harus dipenuhi pengguna agar notifikasi diterima. Nilai akhir adalah jumlah perkalian nilai dan bobot setiap parameter.
+
+\input{tables/bab3-acuan-nilai.tex}
+
+\subsubsection{Hasil Penilaian}
+\label{subsubsec:hasil-penilaian}
+Hasil penilaian disajikan pada Tabel \ref{tab:hasil-penilaian}, sedangkan alasan setiap nilai disajikan pada Tabel \ref{tab:alasan-penilaian}.
+
+\input{tables/bab3-hasil-penilaian.tex}
+
+\input{tables/bab3-alasan-penilaian.tex}
+
+\subsubsection{Analisis Alternatif Platform Terpilih}
+\label{subsubsec:analisis-terpilih}
+\textit{Progressive Web App} responsif dengan \textit{web push notification} memperoleh nilai tertinggi, yaitu 4,40. Alternatif ini unggul pada aksesibilitas lintas perangkat dan integrasi fungsional karena \textit{dashboard}, notifikasi, rekomendasi tindakan, dan pelaporan tindak lanjut berada dalam satu aplikasi yang dapat diakses tanpa toko aplikasi. Aplikasi \textit{native} memperoleh 4,07 dan unggul pada keandalan notifikasi, tetapi memerlukan instalasi pada setiap perangkat dan beberapa basis kode. Bot pesan instan memperoleh nilai terendah, yaitu 2,87, karena fungsinya terbagi antara bot dan \textit{dashboard} serta bergantung pada platform publik pihak ketiga.
+
+Ketahanan hasil diperiksa dengan dua cara. Pertama, dengan bobot langsung 30\%, 25\%, 20\%, 15\%, dan 10\%, diperoleh nilai 3,95 untuk \textit{native}, 4,35 untuk PWA, dan 2,85 untuk bot, sehingga urutannya tidak berubah. Kedua, nilai K-01 PWA adalah nilai yang paling menentukan. Apabila nilai ini diturunkan menjadi 3, nilai akhir PWA menjadi 4,07 dan setara dengan \textit{native}. Nilai 4 tetap dipertahankan karena keterbatasan PWA hanya terjadi pada satu sistem operasi dan hanya memerlukan satu langkah pemasangan, sesuai Tabel \ref{tab:acuan-nilai}.
+
+Keterbatasan notifikasi pada iOS diatasi dengan panduan pemasangan aplikasi ke layar utama, \textit{pop-up} pada \textit{dashboard}, dan daftar peringatan yang belum dikonfirmasi (FR-09). Oleh karena itu, sistem dikembangkan sebagai \textit{Progressive Web App} responsif dengan \textit{web push notification}.
+
+\subsection{Solusi yang Dipilih}
+\label{subsec:solusi-dipilih}
+Solusi yang dipilih adalah aplikasi \textit{Early Warning System} sambaran petir berbasis \textit{Progressive Web App} responsif dengan metode ambang jarak berjenjang berbasis aturan beserta parameter dan aturan pada Subbab \ref{subsec:penetapan-parameter}. Aplikasi menerima data sambaran dari perangkat deteksi lokal secara \textit{real-time} dan menentukan status bahaya setiap lokasi. Peringatan beserta rekomendasi tindakan dikirim sebagai \textit{web push notification} ke ponsel operator K3 dan pekerja serta ditampilkan sebagai \textit{pop-up} pada \textit{dashboard}, dan status pengirimannya dicatat. Operator K3 memantau banyak lokasi, mengonfirmasi peringatan, dan melaporkan tindak lanjut, sedangkan pengelola fasilitas mengatur konfigurasi dan menelusuri jejak audit. Bersama perangkat deteksi lokal, aplikasi ini membentuk solusi peringatan dini di tingkat lokasi yang dapat digunakan lintas sektor untuk menjawab kelima masalah pada Subbab \ref{subsec:identifikasi-masalah}.
+
+Aplikasi tidak diintegrasikan dengan jaringan deteksi regional maupun layanan BMKG. Keduanya memantau wilayah yang luas dan berhenti pada penyajian serta pencatatan data. Sebaliknya, aplikasi ini menentukan status di tingkat lokasi, menyampaikannya secara aktif, dan mencatat tindak lanjutnya. Integrasi dengan sumber data regional, misalnya melalui API jaringan deteksi (N1, No.~9), dapat menjadi pengembangan lanjutan.
+
+% =====================================================================
+\section{Model Konseptual Solusi}
+\label{sec:model-solusi}
+
+Model konseptual solusi (\textit{to-be}) menggambarkan alur keputusan keselamatan petir setelah sistem diterapkan. Data sambaran dari perangkat deteksi lokal langsung diubah menjadi status bahaya berdasarkan jaraknya terhadap lokasi dan konfigurasi organisasi, sesuai Tabel \ref{tab:aturan-status}. Sinyal aktif perangkat juga dipantau agar ketiadaan data tidak ditampilkan sebagai kondisi aman. Rancangan rincinya disajikan pada Bab \ref{chap:desain-konsep} melalui Gambar \ref{fig:konseptual-sistem}, Gambar \ref{fig:alur-usulan-1}, dan Gambar \ref{fig:alur-usulan-2}.
+
+Model ini menjawab kelima masalah. P-01 dijawab dengan status waspada yang dipicu sambaran di dalam radius waspada tanpa bergantung pada guntur yang terdengar. P-02 dijawab dengan status berjenjang dan rekomendasi tindakan sesuai SOP. P-03 dijawab dengan data perangkat di setiap lokasi beserta posisi sambaran terhadap zona bahaya. P-04 dijawab dengan peringatan aktif melalui notifikasi dan \textit{pop-up}, sementara peringatan yang gagal terkirim tetap terlihat pada daftar peringatan belum dikonfirmasi. P-05 dijawab dengan konfirmasi dan laporan tindak lanjut yang terhubung dengan sambaran serta peringatan pemicunya. Dengan demikian, keputusan keselamatan petir menjadi lebih proaktif, objektif, berbasis data lokal, dan dapat diaudit.

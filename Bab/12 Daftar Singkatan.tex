@@ -9,20 +9,55 @@
 \setcounter{section}{0}
 \vspace{2em}
 
-
-
-
-\begin{longtable}{@{} l >{\raggedright\arraybackslash}p{7.5cm} c @{}}
-\multicolumn{1}{l}{\textbf{Singkatan}} & \multicolumn{1}{l}{\textbf{Deskripsi}} & \multicolumn{1}{l}{\parbox[c]{3.5cm}{\raggedright \textbf{Pemakaian pertama kali}}} \\
+% Nomor halaman pada kolom terakhir diambil otomatis dari \label{sgk:...}
+% yang diletakkan pada pemakaian pertama setiap singkatan di naskah.
+{\setstretch{1.15}
+\begin{longtable}{@{} l >{\raggedright\arraybackslash}p{7cm} c @{}}
+\multicolumn{1}{l}{\textbf{Singkatan}} & \multicolumn{1}{l}{\textbf{Kepanjangan}} & \multicolumn{1}{l}{\parbox[c]{3.5cm}{\raggedright \textbf{Pemakaian pertama kali}}} \\[1ex]
+\endhead
 
 % ============================================================
 % DATA SINGKATAN (URUT ABJAD A-Z)
 % ============================================================
-
-AI & \textit{Artificial Intelligence} & 1 \\
-CNN & \textit{Convolutional Neural Network} & 2 \\
-GPU & \textit{Graphics Processing Unit} & 14 \\
-
-
+AoI & \textit{Age of Information} & \pageref{sgk:aoi} \\
+ASVS & \textit{Application Security Verification Standard} & \pageref{sgk:asvs} \\
+BMKG & Badan Meteorologi, Klimatologi, dan Geofisika & \pageref{sgk:bmkg} \\
+BPMN & \textit{Business Process Model and Notation} & \pageref{sgk:bpmn} \\
+CG & \textit{Cloud-to-Ground} & \pageref{sgk:cg} \\
+CSI & \textit{Critical Success Index} & \pageref{sgk:csi} \\
+DSRM & \textit{Design Science Research Methodology} & \pageref{sgk:dsrm} \\
+DSS & \textit{Decision Support System} & \pageref{sgk:dss} \\
+ERD & \textit{Entity Relationship Diagram} & \pageref{sgk:erd} \\
+EWS & \textit{Early Warning System} & \pageref{sgk:ews} \\
+FAR & \textit{False Alarm Ratio} & \pageref{sgk:far} \\
+FR & \textit{Functional Requirement} & \pageref{sgk:fr} \\
+GLM & \textit{Geostationary Lightning Mapper} & \pageref{sgk:glm} \\
+GPS & \textit{Global Positioning System} & \pageref{sgk:gps} \\
+HT & \textit{Handy Talky} & \pageref{sgk:ht} \\
+IoT & \textit{Internet of Things} & \pageref{sgk:iot} \\
+K3 & Keselamatan dan Kesehatan Kerja & \pageref{sgk:k3} \\
+KT & Kebutuhan Turunan & \pageref{sgk:kt} \\
+LDS & \textit{Lightning Detection System} & \pageref{sgk:lds} \\
+LF & \textit{Low Frequency} & \pageref{sgk:lf} \\
+MDF & \textit{Magnetic Direction Finding} & \pageref{sgk:mdf} \\
+MPU & \textit{Motion Processing Unit} & \pageref{sgk:mpu} \\
+MQTT & \textit{Message Queuing Telemetry Transport} & \pageref{sgk:mqtt} \\
+NFPA & \textit{National Fire Protection Association} & \pageref{sgk:nfpa} \\
+NFR & \textit{Non-Functional Requirement} & \pageref{sgk:nfr} \\
+NLDN & \textit{National Lightning Detection Network} & \pageref{sgk:nldn} \\
+OSHA & \textit{Occupational Safety and Health Administration} & \pageref{sgk:osha} \\
+OWASP & \textit{Open Worldwide Application Security Project} & \pageref{sgk:owasp} \\
+PIC & \textit{Person in Charge} & \pageref{sgk:pic} \\
+PLN & Perusahaan Listrik Negara & \pageref{sgk:pln} \\
+POD & \textit{Probability of Detection} & \pageref{sgk:pod} \\
+PWA & \textit{Progressive Web App} & \pageref{sgk:pwa} \\
+REST API & \textit{Representational State Transfer Application Programming Interface} & \pageref{sgk:api} \\
+SOP & \textit{Standard Operating Procedure} (prosedur operasi standar) & \pageref{sgk:sop} \\
+TOA & \textit{Time of Arrival} & \pageref{sgk:toa} \\
+UML & \textit{Unified Modeling Language} & \pageref{sgk:uml} \\
+VHF & \textit{Very High Frequency} & \pageref{sgk:vhf} \\
+VLF & \textit{Very Low Frequency} & \pageref{sgk:vlf} \\
+W3C & \textit{World Wide Web Consortium} & \pageref{sgk:w3c} \\
+WMO & \textit{World Meteorological Organization} & \pageref{sgk:wmo} \\
 \end{longtable}
-
+}

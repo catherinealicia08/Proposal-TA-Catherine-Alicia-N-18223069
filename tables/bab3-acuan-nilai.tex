@@ -1,0 +1,44 @@
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} >{\raggedright\arraybackslash}p{0.26\textwidth} c >{\raggedright\arraybackslash}p{0.62\textwidth} @{}}
+\caption{Acuan Nilai Kriteria Penilaian} \label{tab:acuan-nilai} \\
+\toprule
+\textbf{Parameter} & \textbf{Nilai} & \textbf{Acuan} \\
+\midrule
+\endfirsthead
+
+\multicolumn{3}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Acuan Nilai Kriteria Penilaian (lanjutan)}} \\
+\toprule
+\textbf{Parameter} & \textbf{Nilai} & \textbf{Acuan} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{3}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+K-01 Keandalan Notifikasi & 5 & Notifikasi diterima ketika aplikasi tidak dibuka, pada semua sistem operasi, tanpa langkah tambahan dari pengguna \\
+ & 4 & Notifikasi diterima ketika aplikasi tidak dibuka, tetapi pada salah satu sistem operasi memerlukan langkah tambahan dari pengguna \\
+ & 3 & Notifikasi hanya diterima apabila aplikasi pihak ketiga terpasang, terhubung, dan notifikasinya aktif \\
+ & 1 & Peringatan hanya terlihat ketika aplikasi sedang dibuka \\
+\midrule
+K-02 Integrasi Fungsional & 5 & \textit{Dashboard}, notifikasi, rekomendasi tindakan, dan pelaporan tindak lanjut berada dalam satu aplikasi \\
+ & 3 & Sebagian fungsi berada di kanal terpisah, tetapi masih dapat dihubungkan \\
+ & 1 & Fungsi-fungsi tersebut terpisah dan tidak saling terhubung \\
+\midrule
+K-03 Aksesibilitas Lintas Perangkat & 5 & Seluruh fungsi dapat diakses dari \textit{desktop} dan ponsel tanpa instalasi khusus \\
+ & 3 & Seluruh fungsi dapat diakses, tetapi memerlukan instalasi per perangkat, atau sebagian fungsi hanya tersedia di satu jenis perangkat \\
+ & 1 & Hanya dapat diakses dari satu jenis perangkat \\
+\midrule
+K-04 Kelayakan Pengembangan & 5 & Satu basis kode dengan kompleksitas rendah dan dapat diselesaikan dalam waktu tugas akhir \\
+ & 3 & Memerlukan beberapa komponen terpisah, tetapi masih dapat diselesaikan \\
+ & 1 & Memerlukan beberapa basis kode dan proses distribusi yang kompleks \\
+\midrule
+K-05 Kesesuaian dengan Kebijakan Jaringan Organisasi & 5 & Data peringatan sepenuhnya tersimpan pada \textit{server} sistem tanpa melewati platform pihak ketiga \\
+ & 3 & Hanya pemicu notifikasi yang melewati layanan pihak ketiga, sedangkan isi peringatan tetap tersimpan pada \textit{server} sistem \\
+ & 1 & Isi peringatan tersimpan dan dikirim melalui platform publik pihak ketiga \\
+\end{longtable}
+}

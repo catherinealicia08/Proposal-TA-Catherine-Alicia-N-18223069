@@ -1,6 +1,134 @@
+% ============================================================================================
+% LAMPIRAN A DOKUMENTASI DAN TRANSKRIP WAWANCARA NARASUMBER
+% Foto dokumentasi: simpan sebagai images/lampiran/dokumentasi-pln.jpg dan
+% images/lampiran/dokumentasi-anaya.jpg (boleh .png). Selama berkas belum ada,
+% yang tampil adalah bingkai kosong agar PDF tetap dapat di-build.
+% ============================================================================================
 \cleardoublepage
-\chapter{\textit{SOURCE CODE}}
-\section{Perangkat Lunak untuk Akuisisi Data dari Sensor Ultrasonik}
-\lstinputlisting[language=Python, caption=Binary search code]{listings/binary-search-python.tex}  
-\section{Perangkat Lunak untuk Pengolahan Data Akuisisi dan Visualisasi Hasil Pengukuran Jarak} 
-asdjfkjashdkjfas
+\chapter[DOKUMENTASI DAN TRANSKRIP WAWANCARA NARASUMBER]{DOKUMENTASI DAN TRANSKRIP WAWANCARA\\NARASUMBER}
+\label{lampiran:wawancara}
+
+% \fotowawancara{nama berkas tanpa ekstensi}{judul gambar}{label}
+% Dipakai di dalam minipage, sehingga dua foto tampil berdampingan.
+\newcommand{\fotowawancara}[3]{%
+    \centering
+    \IfFileExists{images/lampiran/#1.jpg}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/lampiran/#1.jpg}}{%
+    \IfFileExists{images/lampiran/#1.png}{\includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{images/lampiran/#1.png}}{%
+      \fbox{\parbox[c][5cm][c]{0.95\linewidth}{\centering\color{gray}\small Dokumentasi wawancara}}}}
+    \captionof{figure}{#2}
+    \label{#3}%
+}
+
+% Tabel transkrip: format mengikuti contoh (No., Pertanyaan, Jawaban), kepala tabel
+% diulang dengan keterangan "(lanjutan)" pada halaman berikutnya.
+\newenvironment{transkrip}[2]{%
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{longtable}{@{} >{\centering\arraybackslash}p{0.04\textwidth} >{\raggedright\arraybackslash}p{0.30\textwidth} >{\raggedright\arraybackslash}p{0.62\textwidth} @{}}
+  \caption{#1} \label{#2} \\
+  \toprule
+  \textbf{No.} & \textbf{Pertanyaan} & \textbf{Jawaban} \\
+  \midrule
+  \endfirsthead
+  \caption[]{#1 (lanjutan)} \\
+  \toprule
+  \textbf{No.} & \textbf{Pertanyaan} & \textbf{Jawaban} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \bottomrule
+  \endlastfoot
+}{%
+  \end{longtable}
+}
+
+Lampiran ini memuat dokumentasi dan transkrip wawancara semiterstruktur pada tahap identifikasi masalah (Subbab \ref{subsec:problem-identification}). Wawancara bertujuan memahami cara data sambaran petir dimanfaatkan dalam praktik dan cara keputusan keselamatan terkait petir diambil saat ini. Hasilnya menjadi dasar temuan pada Subbab \ref{subsec:temuan-wawancara}. Kedua narasumber dipilih dari organisasi dan posisi yang berbeda agar temuan tidak bergantung pada praktik satu organisasi saja.
+
+% =====================================================================
+\section{Dokumentasi Pelaksanaan}
+\label{lamp:dokumentasi}
+
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+  \fotowawancara{dokumentasi-pln}{Dokumentasi Wawancara dengan Narasumber PT PLN (Persero)}{fig:dok-pln}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \fotowawancara{dokumentasi-anaya}{Dokumentasi Wawancara dengan Narasumber PT Anaya Berkah Cemerlang}{fig:dok-anaya}
+\end{minipage}
+\par\bigskip
+
+% =====================================================================
+\section{Narasumber PT PLN (Persero)}
+\label{lamp:pln}
+
+\textbf{Narasumber:} Rizally P., PT PLN (Persero), Indonesia Transmisi Jawa Bagian Timur. \textbf{Bidang:} pemeliharaan jaringan transmisi. \textbf{Keterkaitan dengan topik:} menangani gangguan jaringan transmisi, termasuk gangguan akibat sambaran petir, dan menggunakan aplikasi \textit{lightning detection system} (LDS\label{sgk:lds}) dalam pekerjaannya. \textbf{Waktu:} Minggu, 11 Oktober 2026, pukul 10.00--11.00.
+
+\begin{transkrip}{Transkrip Wawancara dengan Narasumber PT PLN (Persero)}{tab:transkrip-pln}
+1 & Bagaimana PLN mendeteksi petir saat ini, dan seperti apa mekanismenya? & Saat ini PLN belum memiliki \textit{early warning system}. Untuk deteksi, PLN menggunakan aplikasi \textit{lightning detection system} yang disediakan oleh Vaisala, perusahaan yang mengembangkan teknologi sensor dan aplikasi untuk mendeteksi aktivitas petir secara \textit{real-time} sekaligus mendokumentasikan kejadian petir. Di bagian pemeliharaan, aplikasi tersebut digunakan setelah terjadi gangguan. \\
+2 & Bagaimana cara sistem Vaisala mendeteksi petir? & Sistem tersebut menggunakan sensor elektromagnetik yang terpasang di beberapa lokasi di Indonesia, antara lain di Sumatra, Jawa, dan Kalimantan. Dengan demikian, unit PLN yang membutuhkan, khususnya bidang transmisi, sudah tercakup oleh sensor tersebut. \\
+3 & Apakah sistem tersebut termasuk \textit{early warning system}? & Belum. Sistem tersebut memang bekerja secara \textit{real-time}, tetapi belum memberikan peringatan dini. Misalnya, sistem belum langsung memberi tahu pengguna bahwa terdapat kejadian petir di daerah A yang berpotensi menimbulkan gangguan. Sistem hanya mendokumentasikan kejadian secara \textit{real-time} dan tidak mengirim notifikasi kepada pengguna. \\
+4 & Apakah informasi tersebut ditampilkan dalam bentuk \textit{dashboard}? & Ya. Tampilannya berupa peta Indonesia, dan setiap kali ada kejadian petir, titik sambarannya langsung muncul. Misalnya, terlihat sekumpulan sambaran petir di suatu pulau karena sedang terjadi hujan. \\
+5 & Siapa saja yang dapat mengakses \textit{dashboard} tersebut? Apakah hanya operator? & \textit{Dashboard} dapat diakses oleh semua pegawai melalui \textit{website}. Pengguna diberi kata sandi, tetapi tampilannya juga dapat dilihat tanpa \textit{login}. Aksesnya khusus melalui jaringan internal PLN dan tidak dapat dibuka melalui internet. Pengguna dapat melihat aktivitas petir beserta parameter karakteristiknya, seperti besar arus. Pengguna juga dapat melihat dan memutar ulang kejadian petir selama satu jam ke belakang untuk mengetahui lokasi sambarannya. \\
+6 & Apa harapan Bapak terhadap alat atau sistem deteksi petir, baik dari sisi informasi yang ditangkap, proteksi, maupun fiturnya? & Sistem yang dikembangkan dapat diarahkan pada integrasi dengan LDS yang sudah ada atau pengembangan lebih lanjut di sekitar instalasi. Menurut analisis, sambaran petir dengan arus di atas 100~kA memiliki probabilitas gangguan yang besar sehingga perlu menjadi perhatian. Sambaran sebesar itu bersifat merusak. Penghantar sering kali terlepas sehingga pasokan listrik ke pelanggan terputus, dan proteksi PLN sering gagal bekerja sebagaimana mestinya, misalnya \textit{trip} tetapi gagal \textit{reclose}. Sambaran juga menimbulkan \textit{voltage dip} yang membuat peralatan pelanggan gagal bertahan (gagal \textit{ride-through}). Peringatan dini akan bermanfaat apabila dapat dikirim sebagai notifikasi ke \textit{smartphone} pengguna dan menyebutkan jarak sambaran dalam kilometer. \\
+7 & Selain besar arus, informasi apa lagi yang penting? & Jarak juga penting karena digunakan untuk investigasi setelah gangguan. Lokasi gangguan perlu ditetapkan, misalnya pada menara X. Sambaran sering memecahkan isolator sehingga perlu dilakukan penggantian segera. \\
+8 & Jika sistem memberikan rekomendasi tindakan, misalnya kapan boleh keluar dan masuk area, serta mendokumentasikannya secara rapi untuk investigasi lanjutan, apakah fitur tersebut layak dikembangkan? & Hal itu sangat bagus, karena saat ini gangguan terjadi lebih dahulu baru kemudian diperiksa. Notifikasi yang diharapkan memuat informasi bahwa akan terjadi atau telah terjadi sambaran petir pada koordinat tertentu atau pada jarak sekian kilometer dari instalasi. Notifikasi itu disertai arahan, misalnya segera melakukan pengecekan atau waspada pada jalur tertentu karena ada kemungkinan gangguan akibat sambaran petir. Ke depan, PLN memiliki program gardu induk tanpa operator, dengan satu \textit{supervisor} mengawasi lebih dari satu gardu induk. Sistem seperti ini akan sangat bermanfaat karena meningkatkan kewaspadaan ketika terjadi gangguan. Informasi tersebut juga dapat menjadi informasi awal bagi pelanggan tegangan tinggi. \\
+9 & Biasanya alat deteksi petir dipasang di mana? & Di PLN, alat dipasang di gardu induk, dengan jumlah sekitar 20 sensor di seluruh Indonesia. Sistem informasi yang dikembangkan berpeluang diintegrasikan dengan aplikasi PLN yang ada saat ini, misalnya melalui API LDS atau Vaisala maupun duplikasi informasi. Dengan begitu, aplikasi memiliki dua masukan, yaitu dari alat yang dikembangkan dan dari API yang sudah ada. Perizinannya perlu dikoordinasikan dengan dosen pembimbing dan pihak penelitian dan pengembangan PLN. Untuk melihat secara langsung, tim dapat berkunjung ke Indonesia Transmisi di Bandung, dan narasumber akan membagikan kontak PIC\label{sgk:pic} yang dapat membantu. \\
+10 & Alat yang kami rancang mendeteksi petir secara visual dan elektromagnetik. Kamera dan mikrofon digunakan untuk menghitung jarak berdasarkan perbedaan kecepatan cahaya dan suara. Karena alat perlu dipasang di tempat tinggi dengan pandangan ke langit yang tidak terhalang, apakah alat perlu dilengkapi proteksi petir sendiri? & Hal itu bergantung pada ketinggiannya. Gardu induk biasanya sudah memiliki infrastruktur pendukung, tetapi akan lebih aman apabila alat memiliki sistem proteksi sendiri agar tetap aman jika tiang tempat pemasangannya tersambar. Narasumber kemudian menegaskan bahwa jarak dihitung dari cahaya, yaitu sekian meter atau kilometer dari lokasi. Setelah tim menjelaskan bahwa alat juga dilengkapi GPS, narasumber menyimpulkan bahwa informasi lokasi yang dihasilkan masih berupa lokasi alat, belum koordinat sambaran. Menurutnya, alat akan lebih optimal untuk peringatan dini, yaitu memberi peringatan beserta jangkauan jaraknya dalam kilometer sebelum petir menyambar. \\
+11 & Untuk \textit{push notification}, apakah lebih baik menampilkan data atau tindakan yang perlu dilakukan? & Di PLN, notifikasi lebih diarahkan ke pemeliharaan sehingga lebih banyak menampilkan data. Pesannya diarahkan pada kewaspadaan operator, misalnya \enquote{Waspada terhadap gangguan pada ruas penghantar X, pastikan \ldots}. Untuk masyarakat umum, isi notifikasi sebaiknya berupa pesan keselamatan. \\
+12 & Informasi tambahan dari narasumber & Hingga saat ini petir masih menjadi penyebab gangguan terbesar, yaitu sekitar 60 hingga 70\% gangguan pada jaringan transmisi. Gangguan akibat petir bersifat temporer, dan kerugian utamanya saat ini adalah \textit{voltage dip} yang menghentikan operasi peralatan pelanggan. Proyek ini dapat melengkapi sistem yang ada dengan menginformasikan jangkauan radius dari lokasi serta memberi informasi sebelum petir terjadi, karena sistem saat ini baru mendeteksi lokasi sambaran. Dengan demikian, kewaspadaan petugas dapat meningkat, terutama karena gardu induk ke depan tidak lagi memiliki operator dan informasi akan langsung diterima bagian pemeliharaan. Alat ini juga berpotensi dikomersialkan apabila harganya lebih terjangkau. \\
+\end{transkrip}
+
+% =====================================================================
+\section{Narasumber PT Anaya Berkah Cemerlang}
+\label{lamp:anaya}
+
+\textbf{Narasumber:} Ikhwan, PT Anaya Berkah Cemerlang. \textbf{Jabatan:} praktisi proteksi petir. \textbf{Waktu:} Sabtu, 3 Oktober 2026, pukul 13.00--14.00.
+
+\begin{transkrip}{Transkrip Wawancara dengan Narasumber PT Anaya Berkah Cemerlang}{tab:transkrip-anaya}
+1 & Alat pendeteksi petir apa saja yang sudah ada, dan apa kekurangannya? & Sepengetahuan narasumber, alat deteksi petir baru terdapat di PLN dan hanya digunakan untuk deteksi. Objek seperti gedung umumnya belum memiliki alat deteksi petir, dan pengguna alat deteksi petir di Indonesia masih sedikit. \\
+2 & Menurut Bapak, mengapa hanya PLN yang menggunakannya? & Penyebabnya lebih pada pengetahuan. Petir masih dianggap bukan ancaman yang serius, dan masih banyak orang yang belum mengetahui lokasi terjadinya petir. Edukasinya masih sedikit, sehingga pengguna sistem deteksi petir yang memadai di Indonesia masih sedikit. \\
+3 & Secara garis besar, bagaimana sistem deteksi di PLN bekerja? & Pengetahuan narasumber mengenai sistem di PLN terbatas. Sepengetahuannya, sistem tersebut menggunakan semacam sensor elektromagnetik, tetapi narasumber belum pernah melihatnya secara langsung. \\
+4 & Untuk saat ini, apakah peringatan petir hanya berupa tampilan \textit{dashboard} atau sudah ada alarm? Apakah sudah ada rekomendasi tindakan selanjutnya? & Peringatan yang ada berupa sirene. Penentuannya dilakukan dengan menghitung jumlah titik koordinat sambaran. \\
+5 & Saat ini, keluaran sistem deteksi petir berbentuk apa? Apakah hanya \textit{dashboard} atau ada sirene dan lainnya? & Sudah terdapat peringatan. \\
+6 & Berarti peringatan tersebut digunakan untuk menghindar dan menghentikan operasional di sekitar lokasi? & Penghentian operasional bergantung pada SOP masing-masing, misalnya apakah ditandai dengan bunyi sirene atau cara lain. \\
+7 & Setelah keputusan dibuat, bagaimana keputusan tersebut disampaikan kepada pekerja lain? Apakah melalui HT\label{sgk:ht}, sirene, telepon, \textit{email}, atau cara lain? & Penyampaiannya hanya berupa pemberitahuan. SOP menetapkan bahwa apabila terdengar bunyi tanda tertentu, pekerjaan harus dihentikan. \\
+8 & Sebaiknya alat hanya mendeteksi, misalnya jarak sambaran ke lokasi, atau juga memprediksi akan terjadi petir dalam beberapa menit ke depan, meskipun prediksinya tidak selalu benar? & Lebih baik apabila alat juga dapat memprediksi. \\
+9 & Apakah ada gambaran batas toleransi akurasi prediksi yang dapat diterima untuk sebuah prototipe? & Karena tidak ditujukan untuk industri, tingkat ketepatan 50\% atau lebih sudah tergolong baik karena prediksinya sudah mendekati wilayah yang ingin diprediksi. \\
+10 & Kami ingin membuat alat deteksi petir dengan kamera 360 derajat dan mikrofon. Karena proyek ini merupakan kolaborasi, kami juga telah mewawancarai calon pengguna, dan saat ini masih menimbang apakah alat cukup mendeteksi atau juga memprediksi. Apakah Bapak memiliki pengetahuan mengenai petir di dalam awan? & Narasumber kurang mengetahui proses terjadinya secara rinci, tetapi menjelaskan bahwa petir di dalam awan memang tidak sampai ke permukaan tanah. \\
+11 & Apa saran atau masukan Bapak untuk ide kami? & Narasumber menanyakan tujuan alat. Tim menjelaskan bahwa tim masih menjajaki apakah ada atau tidaknya petir dapat diprediksi dengan alat yang digunakan, dan bila sulit, alat akan difokuskan pada deteksi. Menanggapi hal itu, narasumber menyampaikan bahwa apabila alat hanya mendeteksi, hasilnya akan menjadi data historis. \\
+\end{transkrip}
+
+% =====================================================================
+\section{Keterkaitan Temuan Kedua Narasumber}
+\label{lamp:keterkaitan}
+
+Jawaban kedua narasumber dibandingkan berdasarkan tema yang sama untuk menunjukkan bagian yang saling menguatkan dan bagian yang berbeda. Hasilnya disajikan pada Tabel \ref{tab:keterkaitan-narasumber} dan dikaitkan dengan temuan pada Subbab \ref{subsec:temuan-wawancara} serta masalah pada Tabel \ref{tab:masalah-umum}.
+
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} >{\centering\arraybackslash}p{0.04\textwidth} >{\raggedright\arraybackslash}p{0.15\textwidth} >{\raggedright\arraybackslash}p{0.23\textwidth} >{\raggedright\arraybackslash}p{0.23\textwidth} >{\raggedright\arraybackslash}p{0.24\textwidth} @{}}
+\caption{Keterkaitan Jawaban Kedua Narasumber} \label{tab:keterkaitan-narasumber} \\
+\toprule
+\textbf{No.} & \textbf{Tema} & \textbf{PT PLN (Persero)} & \textbf{PT Anaya Berkah Cemerlang} & \textbf{Keterkaitan dengan Analisis} \\
+\midrule
+\endfirsthead
+\caption[]{Keterkaitan Jawaban Kedua Narasumber (lanjutan)} \\
+\toprule
+\textbf{No.} & \textbf{Tema} & \textbf{PT PLN (Persero)} & \textbf{PT Anaya Berkah Cemerlang} & \textbf{Keterkaitan dengan Analisis} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+1 & Ketersediaan sistem deteksi & PLN menggunakan LDS Vaisala dengan sensor elektromagnetik yang mencakup Sumatra, Jawa, dan Kalimantan (Tabel \ref{tab:transkrip-pln} No.~1 dan 2) & Sistem deteksi baru dikenal di PLN, gedung umumnya belum memiliki alat, dan penggunanya di Indonesia masih sedikit (Tabel \ref{tab:transkrip-anaya} No.~1 dan 2) & Deteksi berskala wilayah sudah tersedia, tetapi deteksi di tingkat lokasi masih jarang (P-03) \\
+2 & Bentuk peringatan saat ini & Hanya berupa \textit{dashboard} peta tanpa notifikasi kepada pengguna, dengan akses terbatas pada jaringan internal (Tabel \ref{tab:transkrip-pln} No.~3 hingga 5) & Peringatan berupa sirene yang ditentukan dari jumlah titik sambaran (Tabel \ref{tab:transkrip-anaya} No.~4 dan 5) & Informasi belum disampaikan secara aktif ke perangkat pengguna beserta arahan tindakan (Temuan 1, P-04) \\
+3 & Pemanfaatan data & Data digunakan setelah gangguan, sehingga gangguan terjadi lebih dahulu baru diperiksa (Tabel \ref{tab:transkrip-pln} No.~1 dan 8) & Apabila alat hanya mendeteksi, hasilnya menjadi data historis (Tabel \ref{tab:transkrip-anaya} No.~11) & Pemanfaatan data masih bersifat reaktif (Temuan 2, P-05) \\
+4 & Keputusan dan penyampaian kepada pekerja & Tidak dibahas & Penghentian operasional mengikuti SOP masing-masing dan disampaikan melalui bunyi tanda tertentu (Tabel \ref{tab:transkrip-anaya} No.~6 dan 7) & Keputusan bergantung pada SOP yang berbeda antarorganisasi, sehingga rekomendasi dan parameter perlu dapat dikonfigurasi (Temuan 4, P-02, FR-02) \\
+5 & Isi peringatan yang diharapkan & Jarak atau koordinat sambaran terhadap instalasi disertai arahan kewaspadaan, dengan pesan yang berbeda bagi operator dan masyarakat umum (Tabel \ref{tab:transkrip-pln} No.~7, 8, dan 11) & Tidak dibahas & Dasar Temuan 3 serta kebutuhan rekomendasi tindakan untuk setiap status sesuai SOP organisasi (FR-04) \\
+6 & Deteksi atau prediksi & Lebih optimal apabila peringatan diberikan sebelum petir menyambar, lengkap dengan jangkauan jarak dalam kilometer (Tabel \ref{tab:transkrip-pln} No.~10) & Prediksi lebih diharapkan, dengan toleransi ketepatan sekitar 50\% untuk prototipe (Tabel \ref{tab:transkrip-anaya} No.~8 dan 9) & Kebutuhan peringatan lebih awal dijawab melalui radius waspada yang lebih luas daripada radius bahaya tanpa memprediksi petir, sesuai pemisahan lapisan pada Subbab \ref{subsec:pemisahan-lapisan} (P-01) \\
+7 & Pemantauan banyak lokasi & Satu \textit{supervisor} akan mengawasi lebih dari satu gardu induk tanpa operator (Tabel \ref{tab:transkrip-pln} No.~8 dan 12) & Tidak dibahas & Dasar kebutuhan pemantauan banyak lokasi dalam satu \textit{dashboard} (KT-2) \\
+8 & Integrasi dengan sistem lain & Berpeluang diintegrasikan dengan API LDS sebagai masukan kedua (Tabel \ref{tab:transkrip-pln} No.~9) & Tidak dibahas & Dicatat sebagai pengembangan lanjutan (Subbab \ref{subsec:solusi-dipilih}) \\
+\end{longtable}
+}

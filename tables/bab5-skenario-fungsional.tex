@@ -1,0 +1,33 @@
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} c >{\raggedright\arraybackslash}p{0.18\textwidth} >{\raggedright\arraybackslash}p{0.36\textwidth} >{\raggedright\arraybackslash}p{0.31\textwidth} @{}}
+\caption{Rencana Skenario Pengujian Fungsional} \label{tab:skenario-fungsional} \\
+\toprule
+\textbf{Kode} & \textbf{Kebutuhan} & \textbf{Skenario Pengujian} & \textbf{Kriteria Keberhasilan} \\
+\midrule
+\endfirsthead
+
+\multicolumn{4}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Rencana Skenario Pengujian Fungsional (lanjutan)}} \\
+\toprule
+\textbf{Kode} & \textbf{Kebutuhan} & \textbf{Skenario Pengujian} & \textbf{Kriteria Keberhasilan} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+FR-01 & Menerima dan memeriksa data perangkat, lalu mengaitkannya dengan lokasi & Kirim data sambaran dan sinyal aktif yang sesuai spesifikasi. Kirim data dengan atribut tidak lengkap, format salah, perangkat tidak terdaftar, dan identitas kejadian yang sama dua kali (negatif) & Data yang lolos pemeriksaan tersimpan satu kali dan terkait dengan lokasi perangkat. Data yang tidak lolos ditolak dan dicatat beserta alasannya \\
+FR-02 & Mengelola konfigurasi organisasi & Pengelola mengubah parameter dan rekomendasi. Isi radius waspada lebih kecil daripada radius bahaya atau nilai kosong (negatif) & Perubahan tersimpan dan berlaku pada data berikutnya. Isian yang tidak sah ditolak dengan pesan yang jelas \\
+FR-03 & Menentukan status berjenjang berbasis aturan & Kirim sambaran pada setiap partisi dan tepat pada nilai radius (batas). Hentikan sambaran hingga waktu tunggu berakhir. Hentikan sinyal aktif hingga melewati batas kesegaran. Kirim sambaran yang diterima terlambat dari waktu kejadiannya (batas) & Status sesuai tabel keputusan pada setiap kasus. Status turun hanya setelah waktu tunggu berakhir. Status gangguan muncul ketika batas kesegaran terlampaui \\
+FR-04 & Menyampaikan peringatan aktif beserta rekomendasi & Picu setiap perubahan status, termasuk kembali aman dan menjadi gangguan. Kirim sambaran tambahan yang tidak mengubah status (batas). Picu perubahan status di lokasi lain (negatif) & Peringatan dengan rekomendasi yang sesuai status dikirim ke operator K3 dan pekerja di lokasi terkait. Tidak ada peringatan berulang ketika status tidak berubah. Pengguna di lokasi lain tidak menerima peringatan \\
+FR-05 & Menyajikan status seluruh lokasi dan posisi sambaran & Buat status berbeda pada beberapa lokasi. Kirim sambaran dengan jarak dan arah tertentu & Status setiap lokasi tampil sesuai kondisi terkini. Posisi sambaran tampil sesuai jarak dan arah yang dilaporkan terhadap kedua radius. Peringatan yang belum dikonfirmasi diberi tanda \\
+FR-06 & Mencatat konfirmasi dan laporan tindak lanjut & Konfirmasi peringatan. Laporkan tindakan yang sesuai rekomendasi. Laporkan tindakan yang tidak sesuai tanpa mengisi alasan (negatif) & Konfirmasi dan laporan tersimpan beserta waktu, pelapor, dan peringatan terkait. Laporan tanpa alasan ditolak \\
+FR-07 & Menyajikan jejak audit yang dapat disaring & Buka halaman Jejak Audit. Saring berdasarkan lokasi dan rentang waktu & Sambaran, status, peringatan beserta penerimanya, konfirmasi, laporan, dan perubahan konfigurasi tampil lengkap, terhubung dengan sambaran pemicunya, dan sesuai filter \\
+FR-08 & Autentikasi dan pembatasan akses berdasarkan peran & \textit{Login} dengan kredensial valid untuk setiap peran. Operator K3 membuka halaman Konfigurasi (negatif). Pekerja membuka peringatan lokasi lain (negatif). Akses halaman tanpa sesi (negatif) & \textit{Login} berhasil sesuai peran. Seluruh akses di luar peran, di luar lokasi penugasan, dan tanpa sesi ditolak \\
+FR-09 & Mencatat status pengiriman dan menampilkan peringatan belum dikonfirmasi & Picu peringatan ke penerima dengan langganan notifikasi valid. Picu peringatan ke penerima dengan langganan tidak valid atau kedaluwarsa (negatif) & Status pengiriman setiap penerima tercatat. Kegagalan tercatat beserta alasannya, dan peringatan tetap tampil pada daftar belum dikonfirmasi sampai operator K3 mengonfirmasinya \\
+\end{longtable}
+}

@@ -1,21 +1,15 @@
 {\footnotesize
-\setlength{\tabcolsep}{3pt}
-\begin{longtable}{@{} >{\raggedright\arraybackslash}p{0.11\textwidth}
-                  >{\raggedright\arraybackslash}p{0.10\textwidth}
-                  >{\raggedright\arraybackslash}p{0.13\textwidth}
-                  >{\raggedright\arraybackslash}p{0.13\textwidth}
-                  >{\raggedright\arraybackslash}p{0.13\textwidth}
-                  >{\raggedright\arraybackslash}p{0.12\textwidth}
-                  >{\raggedright\arraybackslash}p{0.15\textwidth} @{}}
-\caption{Perbandingan Penelitian Terdahulu} \label{tab:perbandingan} \\
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} >{\raggedright\arraybackslash}p{0.11\linewidth} >{\raggedright\arraybackslash}p{0.09\linewidth} >{\raggedright\arraybackslash}p{0.14\linewidth} >{\raggedright\arraybackslash}p{0.17\linewidth} >{\raggedright\arraybackslash}p{0.15\linewidth} >{\raggedright\arraybackslash}p{0.10\linewidth} >{\raggedright\arraybackslash}p{0.16\linewidth} @{}}
+\caption{Perbandingan Penelitian Terkait} \label{tab:perbandingan} \\
 \toprule
-\textbf{Penelitian} & \textbf{Domain} & \textbf{Sumber data} & \textbf{Penentuan peringatan} & \textbf{Penyajian dan penyampaian} & \textbf{Penyim\-panan data} & \textbf{Hasil utama} \\
+\textbf{Penelitian} & \textbf{Domain} & \textbf{Sumber Data} & \textbf{Metode Penentuan Peringatan} & \textbf{Penyajian dan Penyampaian} & \textbf{Pencatatan Respons} & \textbf{Hasil Utama} \\
 \midrule
 \endfirsthead
 
-\multicolumn{7}{c}{\tablename\ \thetable\ Perbandingan Penelitian Terdahulu (lanjutan)} \\
+\multicolumn{7}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Perbandingan Penelitian Terkait (lanjutan)}} \\
 \toprule
-\textbf{Penelitian} & \textbf{Domain} & \textbf{Sumber data} & \textbf{Penentuan peringatan} & \textbf{Penyajian dan penyampaian} & \textbf{Penyim\-panan data} & \textbf{Hasil utama} \\
+\textbf{Penelitian} & \textbf{Domain} & \textbf{Sumber Data} & \textbf{Metode Penentuan Peringatan} & \textbf{Penyajian dan Penyampaian} & \textbf{Pencatatan Respons} & \textbf{Hasil Utama} \\
 \midrule
 \endhead
 
@@ -26,10 +20,14 @@
 \bottomrule
 \endlastfoot
 
-\textcite{wandi2023} & Banjir & Sensor ketinggian air dan curah hujan berbasis IoT & Batas ketinggian air dan curah hujan, tiga jenis peringatan & \textit{Dashboard} dan \textit{chatbot} Telegram kepada warga & Data sensor di basis data \textit{cloud} & Rata-rata waktu tunda notifikasi 0,561 detik \\
-\textcite{wan2023} & Petir pada jaringan distribusi listrik & Medan listrik atmosfer dan data radar meteorologi & Indeks ambang gabungan beberapa faktor dengan bobot entropi & Tidak dibahas & Tidak dibahas & Keberhasilan 0,91, \textit{false alarm} 0,11, indeks keberhasilan kritis 0,80 \\
-\textcite{bagby2022} & Petir di fasilitas industri & \textit{Electric field mill}, NLDN, dan GLM & Ambang medan listrik 500 V/m, dengan rencana peringatan dua tingkat & Tidak dibahas & Tidak dibahas & \textit{Lead time} minimal 6 menit pada 95\% kejadian, rata-rata 55,8 menit, \textit{false alarm} 23\% dan 34\% \\
-\textcite{nugraha2025} & Petir di area terbuka & Sensor GPS dan MPU & Zona aman dan zona bahaya statis dari metode \textit{rolling sphere} & Notifikasi \textit{smartphone} kepada individu & Tidak dibahas & Notifikasi berhasil pada 80\% skenario, waktu tunda 2 hingga 4 detik \\
-\textcite{hoang2025} & Petir di wilayah perkotaan & Strike Guard dan EFM-100C & Gabungan pengukuran medan listrik dan \textit{alert states} & Tidak dibahas & Tidak dibahas & \textit{Lead time} rata-rata 15 menit, tingkat deteksi 82,22\%, \textit{false alarm} 8,26\% \\
+\textcite{wandi2023} & Banjir & Sensor ketinggian air dan curah hujan berbasis IoT & Batas ketinggian air dan curah hujan, tiga jenis peringatan & \textit{Dashboard} dan \textit{chatbot} kepada warga & Tidak dibahas & Rata-rata waktu tunda notifikasi 0,561 detik \\
+\textcite{wicaksana2026} & Banjir & Sensor ultrasonik dan sensor hujan & Aturan \textit{if-then} berjenjang (Aman, Waspada, Bahaya) & \textit{Dashboard} dan notifikasi Telegram saat status berubah & Tidak dibahas & Status sesuai aturan yang dirancang \\
+\textcite{wan2023} & Petir pada jaringan distribusi & Medan listrik atmosfer dan radar meteorologi & Indeks ambang gabungan dengan bobot entropi & Tidak dibahas & Tidak dibahas & Keberhasilan 0,91, alarm palsu 0,11, CSI\label{sgk:csi} 0,80 \\
+\textcite{bagby2022} & Petir di fasilitas industri & \textit{Electric field mill}, NLDN, dan GLM & Jumlah sambaran terkonfirmasi, rencana ambang medan listrik dua tingkat & Tidak dibahas & Tidak dibahas & 95\% kejadian memiliki \textit{lead time} minimal 6 menit, alarm palsu 23\% dan 34\% \\
+\textcite{nugraha2025} & Petir di area terbuka & Sensor GPS dan MPU & Zona statis dari metode \textit{rolling sphere} & Notifikasi ponsel kepada individu & Tidak dibahas & Notifikasi berhasil pada 80\% skenario, waktu tunda 2 hingga 4 detik \\
+\textcite{sidauruk2024} & Petir & Sensor AS3935 & Deteksi jarak petir oleh sensor & Tampilan di ponsel tanpa riwayat & Tidak ada riwayat & Petir terdeteksi pada sekitar 1, 5, dan 10~km \\
+\textcite{hoang2025} & Petir di wilayah perkotaan & Strike Guard dan EFM-100C & Gabungan medan listrik dan status zona 8, 16, dan 32~km & Tidak dibahas & Tidak dibahas & \textit{Lead time} 15 menit, POD 82,22\%, FAR 8,26\% \\
+\midrule
+\textbf{Penelitian ini} & Petir di area terbuka lintas sektor & Perangkat deteksi lokal (kamera, mikrofon, dan sensor elektromagnetik) & Aturan berjenjang berbasis radius dan waktu tunggu, termasuk status gangguan & \textit{Dashboard} banyak lokasi, \textit{web push}, dan \textit{pop-up} beserta rekomendasi sesuai SOP & Konfirmasi, laporan tindak lanjut, dan jejak audit & Diisi setelah evaluasi \\
 \end{longtable}
 }

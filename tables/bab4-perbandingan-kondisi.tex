@@ -1,0 +1,31 @@
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{} c >{\raggedright\arraybackslash}p{0.33\textwidth} >{\raggedright\arraybackslash}p{0.34\textwidth} >{\raggedright\arraybackslash}p{0.15\textwidth} @{}}
+\caption{Perbandingan Kondisi Saat Ini dan Sistem yang Diusulkan} \label{tab:perbandingan-kondisi} \\
+\toprule
+\textbf{Kode} & \textbf{Kondisi Saat Ini} & \textbf{Sistem yang Diusulkan} & \textbf{Kebutuhan} \\
+\midrule
+\endfirsthead
+
+\multicolumn{4}{c}{\parbox{0.9\linewidth}{\centering\tablename\ \thetable\ Perbandingan Kondisi Saat Ini dan Sistem yang Diusulkan (lanjutan)}} \\
+\toprule
+\textbf{Kode} & \textbf{Kondisi Saat Ini} & \textbf{Sistem yang Diusulkan} & \textbf{Kebutuhan} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{\textit{Bersambung ke halaman berikutnya.}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+P-01 & Ancaman baru diketahui dari tanda yang teramati langsung, sedangkan guntur hanya terdengar hingga sekitar 20~km & Status waspada dipicu ketika perangkat mendeteksi sambaran di dalam radius waspada, tanpa bergantung pada personel yang mendengar guntur & FR-03, FR-04 \\
+P-02 & Keputusan dinilai secara manual menurut SOP masing-masing, tanpa status bahaya maupun rekomendasi tindakan untuk lokasi tersebut & Status ditentukan dengan aturan yang sama untuk setiap lokasi dan disertai rekomendasi tindakan yang disusun dari SOP organisasi & FR-02, FR-03, FR-04 \\
+P-03 & Data sambaran yang tersedia mencakup wilayah luas dan tidak spesifik untuk satu lokasi & Setiap sambaran dari perangkat lokal dikaitkan dengan lokasinya dan ditampilkan posisinya terhadap zona bahaya & FR-01, FR-05 \\
+P-04 & Informasi baru diketahui apabila laman atau \textit{dashboard} dibuka sendiri & Peringatan dikirim secara aktif melalui \textit{web push notification} ke ponsel operator K3 dan pekerja serta ditampilkan sebagai \textit{pop-up}. Peringatan yang gagal terkirim tetap tercatat dan tampil pada \textit{dashboard} & FR-04, FR-09 \\
+P-05 & Data dipakai setelah kejadian, dan keputusan di lapangan tidak tercatat dalam sistem & Konfirmasi dan laporan tindak lanjut tercatat dan terhubung dengan peringatan serta sambaran pemicunya sebagai jejak audit & FR-06, FR-07, FR-08 \\
+KT-1 & Tidak relevan pada kondisi saat ini, karena belum ada perangkat deteksi lokal & Perangkat yang berhenti mengirim data menghasilkan status gangguan dan tidak pernah terbaca sebagai kondisi aman & FR-01, FR-03 \\
+KT-2 & Satu operator tidak dapat mengamati kondisi beberapa lokasi secara bersamaan & Status seluruh lokasi tersaji dalam satu \textit{dashboard}, dan setiap pengguna menerima peringatan sesuai lokasi penugasannya & FR-02, FR-05, FR-08 \\
+\end{longtable}
+}
