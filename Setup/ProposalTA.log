@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.9.12)  24 NOV 2026 15:24
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.9.12)  27 NOV 2026 17:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2423,66 +2423,85 @@ Underfull \hbox (badness 2435) in paragraph at lines 66--67
 mpil pada Jejak Audit.
  []
 
-(tables/bab5-skenario-fungsional.tex
-ignored error: Infinite glue shrinkage found in box being split [76]
+(tables/bab5-skenario-fungsional.tex [76]
 ignored error: Infinite glue shrinkage found in box being split [77])
-(tables/bab5-pengujian-nonfungsional.tex
-ignored error: Infinite glue shrinkage found in box being split [78]
-ignored error: Infinite glue shrinkage found in box being split [79])
-Underfull \hbox (badness 1515) in paragraph at lines 84--86
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [78]
+Underfull \hbox (badness 1377) in paragraph at lines 87--88
+\TU/TimesNewRoman(0)/m/n/12 dalam nilai minimum, median, persentil ke-95, dan m
+aksimum untuk setiap
+ []
+
+(tables/bab5-pengujian-nonfungsional.tex [79]
+ignored error: Infinite glue shrinkage found in box being split [80]
+ignored error: Infinite glue shrinkage found in box being split [81])
+Underfull \hbox (badness 1515) in paragraph at lines 97--99
 []\TU/TimesNewRoman(0)/m/n/12 Fase \TU/TimesNewRoman(0)/m/it/12 Demonstration \
 TU/TimesNewRoman(0)/m/n/12 ([]Peffers dkk., [][]2007[][]) menunjukkan bahwa apl
 ikasi dapat
  []
 
 
-Underfull \hbox (badness 2237) in paragraph at lines 87--88
+Underfull \hbox (badness 2237) in paragraph at lines 100--101
 []\TU/TimesNewRoman(0)/b/n/12 Badai menjauh dan pencabutan status. \TU/TimesNew
 Roman(0)/m/n/12 Status turun bertahap dan
  []
 
 
-Underfull \hbox (badness 1852) in paragraph at lines 88--89
+Underfull \hbox (badness 1852) in paragraph at lines 101--102
 \TU/TimesNewRoman(0)/m/n/12 status berubah menjadi gangguan dan operator K3 dim
 inta memeriksa
  []
 
-
-Underfull \hbox (badness 2521) in paragraph at lines 91--92
+[82]
+Underfull \hbox (badness 2521) in paragraph at lines 104--105
 \TU/TimesNewRoman(0)/m/n/12 sama pada Organisasi A dan B (Tabel [][]V.1[][]) me
 nghasilkan status dan
  []
 
-[80]
-Underfull \hbox (badness 1552) in paragraph at lines 92--93
+
+Underfull \hbox (badness 1552) in paragraph at lines 105--106
 []\TU/TimesNewRoman(0)/b/n/12 Kontrol akses. \TU/TimesNewRoman(0)/m/n/12 Operat
 or K3 membuka halaman Konfigurasi, pekerja
  []
 
 
-Underfull \hbox (badness 2486) in paragraph at lines 93--94
+Underfull \hbox (badness 2486) in paragraph at lines 106--107
 []\TU/TimesNewRoman(0)/b/n/12 Notifikasi gagal terkirim. \TU/TimesNewRoman(0)/m
 /n/12 Salah satu penerima memiliki langganan
  []
 
-(tables/bab5-metrik-evaluasi.tex
-ignored error: Infinite glue shrinkage found in box being split [81])
-Underfull \hbox (badness 3536) in paragraph at lines 112--113
+(tables/bab5-metrik-evaluasi.tex [83])
+Underfull \hbox (badness 3838) in paragraph at lines 125--126
+\TU/TimesNewRoman(0)/m/n/12 pengujian sistem, \TU/TimesNewRoman(0)/m/it/12 log 
+\TU/TimesNewRoman(0)/m/n/12 pengukuran waktu, serta rekaman layar, yang akan
+ []
+
+[84]
+Underfull \hbox (badness 3536) in paragraph at lines 129--130
 []\TU/TimesNewRoman(0)/m/n/12 Proses pada Gambar [][]III.1[][] dibandingkan den
 gan hasil skenario demonstrasi
  []
 
-(tables/bab5-kerangka-perbandingan.tex)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [82]
-(tables/bab5-pemenuhan-masalah.tex) [83]
-Underfull \hbox (badness 1939) in paragraph at lines 124--125
+(tables/bab5-kerangka-perbandingan.tex) [85] (tables/bab5-pemenuhan-masalah.tex
+)
+Underfull \hbox (badness 1939) in paragraph at lines 141--142
 \TU/TimesNewRoman(0)/m/n/12 terjawab, aplikasi diperbaiki dan pengujian atau de
 monstrasi terkait diulang,
  []
 
-(tables/bab5-linimasa.tex [84]) (tables/bab5-risiko.tex [85])) [86]
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [86]
+(tables/bab5-linimasa.tex
+ignored error: Infinite glue shrinkage found in box being split [87])
+(tables/bab5-risiko.tex
+ignored error: Infinite glue shrinkage found in box being split [88])) [89]
+[90
+
+]
 Underfull \hbox (badness 3068) in paragraph at lines 131--131
 \TU/TimesNewRoman(0)/m/n/12 of decision support system, analytics, business int
 elligence, artificial
@@ -2506,8 +2525,7 @@ Underfull \hbox (badness 2809) in paragraph at lines 131--131
  344–351. [][]$[][][][][] [] [] [] [][][] [] [][][] [] [][] [] [][][][] []
  []
 
-[87
-
+[91
 
 ]
 Underfull \hbox (badness 1163) in paragraph at lines 131--131
@@ -2515,7 +2533,7 @@ Underfull \hbox (badness 1163) in paragraph at lines 131--131
 using near-real-time
  []
 
-[88]
+[92]
 Underfull \hbox (badness 10000) in paragraph at lines 131--131
 [][]\TU/TimesNewRoman(0)/m/n/12 Mialdea-Flor, I., Segura-Garcia, J., Felici-Cas
 tell, S., Garcia-Pineda, M.,
@@ -2546,7 +2564,7 @@ Underfull \hbox (badness 2600) in paragraph at lines 131--131
  Pérez-González, E. (2013).
  []
 
-[89]
+[93]
 Underfull \hbox (badness 3536) in paragraph at lines 131--131
 \TU/TimesNewRoman(0)/m/n/12 overview. \TU/TimesNewRoman(0)/m/it/12 Optimum. Stu
 dia Ekonomiczne\TU/TimesNewRoman(0)/m/n/12 , (5(65)), 14–33. [][]$[][][][][] []
@@ -2565,7 +2583,7 @@ Underfull \hbox (badness 2401) in paragraph at lines 131--131
 (1981). A comparison of
  []
 
-[90]
+[94]
 Underfull \hbox (badness 5403) in paragraph at lines 131--131
 \TU/TimesNewRoman(0)/m/it/12 International Conference on Electrical Engineering
  and Informatics
@@ -2577,7 +2595,7 @@ Underfull \hbox (badness 1303) in paragraph at lines 131--131
  Sudesi, Z., Saifudin, A., &
  []
 
-(Lampiran/Lampiran-A.tex [91] [92
+(Lampiran/Lampiran-A.tex [95] [96
 
 ]
 Lampiran A.
@@ -2611,19 +2629,19 @@ Underfull \hbox (badness 10000) in paragraph at lines 57--57
 \TU/TimesNewRoman(0)/m/n/12 dengan Narasumber PT
  []
 
-[93
+[97
 
 ]
-ignored error: Infinite glue shrinkage found in box being split [94]
-ignored error: Infinite glue shrinkage found in box being split [95] [96]
-ignored error: Infinite glue shrinkage found in box being split [97]
+ignored error: Infinite glue shrinkage found in box being split [98]
+ignored error: Infinite glue shrinkage found in box being split [99] [100]
+ignored error: Infinite glue shrinkage found in box being split [101]
 Underfull \hbox (badness 1137) in paragraph at lines 106--107
 []\TU/TimesNewRoman(0)/m/n/12 Jawaban kedua narasumber dibandingkan berdasarkan
  tema yang sama untuk
  []
 
-[98]
-ignored error: Infinite glue shrinkage found in box being split [99]) [100]
+[102]
+ignored error: Infinite glue shrinkage found in box being split [103]) [104]
 
 Package caption Warning: Unused \captionsetup[lstlisting] on input line 246.
 See the caption package documentation for explanation.
@@ -2648,11 +2666,11 @@ Package logreq Info: Writing requests to 'ProposalTA.run.xml'.
 Here is how much of TeX's memory you used:
  33981 strings out of 402987
  663714 string characters out of 5449145
- 1875316 words of memory out of 5000000
+ 1875352 words of memory out of 5000000
  62174 multiletter control sequences out of 15000+600000
  636277 words of font info for 111 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  90i,10n,141p,1416b,7223s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on C:\Users\Hp\Documents\Tugas Akhir\Proposal\Proposal-TA-Cather
-ine-Alicia-N-18223069\Setup\ProposalTA.xdv (118 pages, 2209832 bytes).
+ine-Alicia-N-18223069\Setup\ProposalTA.xdv (122 pages, 2245020 bytes).

@@ -1,19 +1,19 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'Setup/ProposalTA.blg'
-[129] biber-MSWIN64:342> INFO - === 
-[168] Biber.pm:421> INFO - Reading 'Setup/ProposalTA.bcf'
-[406] Biber.pm:1002> INFO - Found 51 citekeys in bib section 0
-[436] Biber.pm:4487> INFO - Processing section 0
-[451] Biber.pm:4678> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
-[504] bibtex.pm:1713> INFO - LaTeX decoding ...
-[598] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
-[1028] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1035] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1035] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
-[1035] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
-[1184] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1184] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1184] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
-[1184] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
-[1278] bbl.pm:676> INFO - Writing 'Setup/ProposalTA.bbl' with encoding 'UTF-8'
-[1370] bbl.pm:779> INFO - Output to Setup/ProposalTA.bbl
+[305] biber-MSWIN64:342> INFO - === 
+[362] Biber.pm:421> INFO - Reading 'Setup/ProposalTA.bcf'
+[714] Biber.pm:1002> INFO - Found 51 citekeys in bib section 0
+[740] Biber.pm:4487> INFO - Processing section 0
+[752] Biber.pm:4678> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
+[810] bibtex.pm:1713> INFO - LaTeX decoding ...
+[895] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
+[1275] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1275] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1275] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[1275] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[1426] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1426] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1426] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'indonesian'
+[1426] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[1503] bbl.pm:676> INFO - Writing 'Setup/ProposalTA.bbl' with encoding 'UTF-8'
+[1592] bbl.pm:779> INFO - Output to Setup/ProposalTA.bbl

@@ -59,7 +59,7 @@ Pengujian unit menggunakan Jest pada modul berlogika kritis, terutama mesin atur
 
 \subsection{Pengujian Sistem}
 \label{subsec:pengujian-sistem}
-Pengujian sistem mencakup pengujian integrasi, fungsional, dan nonfungsional menggunakan data simulasi sesuai spesifikasi antarmuka data.
+Pengujian sistem mencakup pengujian integrasi, fungsional, dan nonfungsional menggunakan data simulasi sesuai spesifikasi antarmuka data. Setiap kasus uji memiliki masukan, keluaran yang diharapkan, dan hasil berupa lulus atau gagal. Hasil tersebut dicatat dalam laporan pengujian beserta buktinya, yaitu laporan uji otomatis, \textit{log} sistem, dan rekaman layar.
 
 \subsubsection{Pengujian Integrasi}
 \label{subsubsec:pengujian-integrasi}
@@ -67,13 +67,26 @@ Pengujian integrasi memastikan data mengalir dengan benar antarmodul, mulai dari
 
 \subsubsection{Pengujian Fungsional}
 \label{subsubsec:pengujian-fungsional}
-Pengujian fungsional menggunakan \textit{black box testing} dengan teknik \textit{equivalence partitioning} dan pengujian nilai batas untuk memverifikasi FR-01 hingga FR-09 \autocite{wulandari2022, suharyono2024}. Partisi masukan logika peringatan meliputi sambaran di dalam radius bahaya, di antara radius bahaya dan radius waspada, di luar radius waspada, serta sinyal aktif yang melewati batas kesegaran. Rencana skenario pengujian dirangkum pada Tabel \ref{tab:skenario-fungsional}.
+Pengujian fungsional menggunakan \textit{black box testing} dengan teknik \textit{equivalence partitioning} dan pengujian nilai batas untuk memverifikasi FR-01 hingga FR-09 \autocite{wulandari2022, suharyono2024}. Partisi masukan logika peringatan meliputi sambaran di dalam radius bahaya, di antara radius bahaya dan radius waspada, di luar radius waspada, serta sinyal aktif yang melewati batas kesegaran. Dari partisi dan nilai batas tersebut disusun 28 kasus uji fungsional. Kasus FR-03 dijalankan pada konfigurasi Organisasi A, sedangkan perbandingan dengan Organisasi B diuji pada NFR-05. Rencana skenario beserta jumlah kasus setiap kebutuhan dirangkum pada Tabel \ref{tab:skenario-fungsional}.
 
 \input{tables/bab5-skenario-fungsional.tex}
 
 \subsubsection{Pengujian Nonfungsional}
 \label{subsubsec:pengujian-nonfungsional}
-Pengujian nonfungsional memverifikasi target NFR-01 hingga NFR-07 pada Tabel \ref{tab:kebutuhan-nonfungsional}, dengan rencana pada Tabel \ref{tab:pengujian-nonfungsional}.
+Pengujian nonfungsional memverifikasi target NFR-01 hingga NFR-07 pada Tabel \ref{tab:kebutuhan-nonfungsional}. Pengujian waktu respons (NFR-01) dirancang dengan variasi beban, variasi jaringan, dan titik pengukuran waktu yang jelas.
+
+\textbf{Variasi beban.} Simulator mengirim data pada dua tingkat beban, masing-masing minimal 100 data sambaran.
+\begin{itemize}
+    \item Normal: satu lokasi dengan satu sambaran setiap 5 detik.
+    \item Puncak: sepuluh lokasi dengan total 20 sambaran per detik selama 60 detik, atau 1.200 data.
+\end{itemize}
+Tingkat puncak sengaja dibuat jauh di atas laju yang diharapkan dari satu perangkat, agar kemampuan sistem saat sambaran beruntun terjadi di banyak lokasi sekaligus dapat diketahui.
+
+\textbf{Variasi jaringan.} Setiap tingkat beban dijalankan pada dua kondisi jaringan klien, yaitu Wi-Fi tanpa pembatasan dan profil Fast 4G. Profil Fast 4G dibuat dengan fitur pembatasan jaringan (\textit{network throttling}) pada Chrome DevTools untuk mewakili koneksi seluler di lapangan. Dengan demikian, NFR-01 diuji pada empat kombinasi beban dan jaringan. Kondisi koneksi yang terputus lalu tersambung kembali diuji pada NFR-02.
+
+\textbf{Pengukuran waktu.} Waktu dicatat pada tiga titik, yaitu saat data diterima \textit{server} (t\textsubscript{0}), saat \textit{dashboard} selesai menampilkan pembaruan (t\textsubscript{1}), dan saat permintaan notifikasi diterima layanan \textit{push} (t\textsubscript{2}). Jam \textit{server} dan klien disinkronkan melalui NTP sebelum pengujian. Waktu respons NFR-01 dihitung sebagai t\textsubscript{1}~$-$~t\textsubscript{0} untuk tampilan \textit{dashboard} dan t\textsubscript{2}~$-$~t\textsubscript{0} untuk penerusan peringatan. Hasilnya dilaporkan dalam nilai minimum, median, persentil ke-95, dan maksimum untuk setiap kombinasi. Waktu hingga notifikasi tampil di ponsel juga dicatat sebagai informasi tambahan, tetapi tidak dijadikan target karena bergantung pada layanan \textit{push} pihak ketiga.
+
+Rencana pengujian nonfungsional secara keseluruhan disajikan pada Tabel \ref{tab:pengujian-nonfungsional}, dengan total 17 kasus uji.
 
 \input{tables/bab5-pengujian-nonfungsional.tex}
 
@@ -106,6 +119,10 @@ Setiap kriteria penerimaan H\textsubscript{1} pada Subbab \ref{sec:hipotesis} di
 \input{tables/bab5-metrik-evaluasi.tex}
 
 H\textsubscript{1} diterima apabila M-1 hingga M-4 mencapai target pada setiap skenario. Apabila minimal satu tidak tercapai, H\textsubscript{0} diterima. M-5 tidak menentukan hipotesis, tetapi menunjukkan apakah seluruh kebutuhan pada Bab \ref{chap:analisis-masalah} telah terimplementasi.
+
+Target 100\% dihitung sebagai jumlah kasus yang lulus dibagi jumlah seluruh kasus pada Tabel \ref{tab:skenario-fungsional} dan Tabel \ref{tab:pengujian-nonfungsional}. Target ini dipakai karena fungsi yang diuji bersifat deterministik, yaitu masukan yang sama selalu menghasilkan keluaran yang sama. Artinya, satu kasus yang gagal menunjukkan kesalahan logika yang harus diperbaiki, bukan variasi acak. Pada M-1, waktu respons dapat bervariasi, sehingga target 100\% berarti nilai maksimum dari seluruh data yang diukur pada setiap kombinasi beban dan jaringan tidak melebihi 1 detik. Median dan persentil ke-95 dilaporkan untuk menggambarkan sebarannya.
+
+Ketercapaian target dibuktikan melalui laporan uji otomatis dari Jest dan skrip pengujian sistem, \textit{log} pengukuran waktu, serta rekaman layar, yang akan dilampirkan pada Laporan Tugas Akhir. Apabila ada kasus yang gagal, aplikasi diperbaiki, lalu seluruh kasus diuji ulang (uji regresi) agar perbaikan tidak merusak fungsi lain. Target dinyatakan tercapai hanya apabila seluruh kasus lulus pada putaran pengujian yang sama.
 
 \subsection{Perbandingan Kondisi Saat Ini dan Kondisi Usulan}
 \label{subsec:perbandingan-usulan}
